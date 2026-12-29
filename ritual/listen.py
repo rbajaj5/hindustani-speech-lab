@@ -9,8 +9,11 @@ from scipy.signal import resample_poly
 from .blind import inputs, trials, read_pcm
 
 AFTER={"blind_source":"human_repeat","blind_single":"human_word","blind_copy":"human_retry",
-       "dtw_audio":"human_stretch","dtw_false":"human_false","embedding_pair":"human_compare"}
+       "dtw_audio":"human_stretch","dtw_false":"human_false","embedding_pair":"human_compare",
+       "fusion_intro":"human_1015"}
 EXAMPLES={
+    "human_1015":("natural","1015","The sound that triggered review","प्रतितिष्ठति प्रतितिष्ठति",
+                  "[Unedited ending] pratitiṣṭhati, pratitiṣṭhati • no inserted audio"),
     "human_repeat":("natural_repeat","4023","Bhāgavata Purāṇa 1.10.19","तत्र तत्र",
                     "[Human reading] tatra tatra • here and there"),
     "human_word":("single_original","662","Bhagavad Gītā 4.40","विनश्यति",
@@ -57,5 +60,12 @@ def build():
     mix=resample_poly(np.r_[first,np.zeros(12800),second],3,1)
     samples["human_compare"]=({**hit,"seconds":len(mix)/48000,"first_end":len(first)/16000},
                               mix*min(.88/np.abs(mix).max(),.14/np.sqrt(np.mean(mix**2))))
+    replay=json.loads((here/"fusion_replay.json").read_text("utf8"))
+    hit=next(r for r in replay["rows"] if (r["source"],r["ratio"])==(1015,100))
+    x=read_pcm(here/"check_audio"/"train_1015.wav")
+    assert hashlib.sha256(x.astype("<f8").tobytes()).hexdigest()==hit["input_sha256"]
+    mix=resample_poly(x[8*16000:],3,1)
+    samples["human_1015"]=({**hit,"seconds":len(mix)/48000},
+                           mix*min(.88/np.abs(mix).max(),.14/np.sqrt(np.mean(mix**2))))
     assert set(samples)==set(EXAMPLES)
     return samples

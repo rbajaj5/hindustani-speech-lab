@@ -621,12 +621,84 @@ def embedding_panel(im,d,key,elapsed):
         new_comparison(d)
 
 
+fusion=read(HERE/"fusion_result.json")
+assert all(sha(HERE/src)==value for src,value in fusion["provenance"].items())
+replay_counts=fusion["replay"]["counts"]
+assert replay_counts["fused"]==dict(flagged=24,located=24,false_alarms=0)
+assert replay_counts["both"]["flagged"]==17 and fusion["config"]["minimum_median"]==.70
+untouched=next(r for r in fusion["replay"]["rows"] if r["source"]==1015 and r["ratio"]==100)
+hardest=min((r for r in fusion["replay"]["rows"] if r["ratio"]!=100),key=lambda r:r["median"])
+assert untouched["input_sha256"]==human["human_1015"][0]["input_sha256"]
+
+
+def fusion_scores(d,elapsed):
+    heading(d,"How similar are the two passages?","Seven overlapping 60 ms pieces    /    Higher correlation means a closer match")
+    duration=next(e-s for s,e,k in events if k=="fusion_scores")
+    for j,(r,tag) in enumerate(((untouched,"Original"),(hardest,"Edited copy"))):
+        y=536+j*251
+        txt(d,82,y-98,tag,43,WHITE,SEMI,350)
+        txt(d,82,y-39,"Train "+str(r["source"]),32,SUB,MONO)
+        for i,score in enumerate(r["peaks"]):
+            x=475+i*134
+            u=min(1,max(0,(elapsed/duration-.22*j-.028*i)*12))
+            line(d,x,y,x+98,y,EDGE,4)
+            if u:
+                col=A if score>=.70 else SUB
+                d.rectangle((x,y-155*score*u,x+98,y),fill=col)
+                txt(d,x+48,y+37,f"{score:.2f}",31,WHITE,MONO,112,"mm")
+        line(d,444,y-108.5,1410,y-108.5,GOLD,4)
+        if u==1:
+            txt(d,1480,y-113,f"Median  {r['median']:.3f}",39,WHITE,MONO,365)
+            txt(d,1480,y-42,"REVIEW" if r["decisions"]["fused"] else "PASS",42,GOLD if j else A,BOLD)
+    txt(d,82,877,"Gold line: 0.70   /   Cutoff chosen on this replay   /   Whisper flagged both clips",30,GOLD)
+
+
+def fusion_counts(d,fresh):
+    results=fusion["fresh" if fresh else "replay"]["counts"]
+    title="Eight more readings, same rule" if fresh else "Can we keep all 24 copies in review?"
+    note="Separate recordings   /   No further tuning" if fresh else "Replay of the previous set   /   Cutoff tuned here"
+    heading(d,title,note+"   /   Three pitch-preserving edits per recording")
+    for x,label in ((82,"Review rule"),(1100,"Edits flagged"),(1490,"False alarms")):
+        txt(d,x,386,label,34,SUB,SEMI)
+    for j,(method,label) in enumerate([("wave","Waveform alone"),("embedding","Whisper features alone"),
+                                       ("both","Both original flags required"),("fused","Whisper, then local waveform")]):
+        y=478+101*j
+        line(d,82,y-49,1837,y-49)
+        val=results[method]
+        txt(d,82,y,label,41,GOLD if j==3 else WHITE,SEMI,945)
+        txt(d,1100,y,f"{val['flagged']} / 24",43,A if j==3 else WHITE,MONO)
+        txt(d,1490,y,f"{val['false_alarms']} / 8",43,ALERT if val["false_alarms"] else A,MONO)
+    txt(d,82,872,"Review holds the whole clip. No words are automatically removed.",32,SUB)
+
+
+def fusion_panel(im,d,key,elapsed):
+    if key in ("fusion_intro","human_1015"):
+        heading(d,"Why did Whisper flag this reading?","Unedited ending   /   Su-śrotā train 1015   /   Prathosh A P, IISc   /   CC BY 4.0")
+        hindi(im,82,435,"प्रतितिष्ठति प्रतितिष्ठति",79,GOLD,1150)
+        txt(d,1837,432,"LISTEN NEXT" if key=="fusion_intro" else "ORIGINAL AUDIO",35,A,MONO,510,"rm")
+        t=0 if key=="fusion_intro" else min(1,max(0,(elapsed-.35)/human["human_1015"][0]["seconds"]))
+        draw_wave(d,envelope("human_1015"),86,626,1728,249,A,t)
+        txt(d,82,832,f"Embedding cost {untouched['embedding']:.4f}   /   Review at 0.0500 or less   /   No copy was inserted",35,WHITE,SEMI)
+    elif key=="fusion_rule":
+        bands(d,"Check the same two passages","No transcript, word positions or message identifiers",[
+            ("1   Find a candidate","Whisper features: cost at most 0.05",B),
+            ("2   Compare sound","Seven short waveform checks near the match",A),
+            ("3   Ask for review","At least four correlations of 0.70 or higher",GOLD)])
+    elif key=="fusion_scores":
+        fusion_scores(d,elapsed)
+    else:
+        assert key in ("fusion_replay","fusion_fresh")
+        fusion_counts(d,key=="fusion_fresh")
+
+
 def blind_panel(im,d,key,elapsed):
     if key=="blind_intro":
         heading(d,"Did the reader say it twice?","A Sanskrit listening test    /    No transcript, positions or message IDs")
         hindi(im,82,446,"विनश्यति विनश्यति",108,GOLD,1450)
-        txt(d,83,602,"Can speech embeddings tell a copy from a repeat?",51,WHITE,SEMI)
+        txt(d,83,602,"Can the waveform clear a false alarm?",51,WHITE,SEMI)
         draw_wave(d,envelope("human_retry"),86,769,1728,188,A,.5)
+    elif key.startswith("fusion_") or key=="human_1015":
+        fusion_panel(im,d,key,elapsed)
     elif key=="human_compare":
         compare_ending(im,d,elapsed)
     elif key.startswith("embedding_"):
@@ -777,7 +849,7 @@ def render():
         d=ImageDraw.Draw(im)
         blind_panel(im,d,"blind_intro",0)
         d.polygon([(87,964),(87,1024),(134,994)],fill=GOLD)
-        txt(d,176,990,"Compare the two endings",44,WHITE,BOLD)
+        txt(d,176,990,"Listen to the disputed repeat",44,WHITE,BOLD)
         runtime=round(frames/F)
         txt(d,1828,990,f"{runtime//60}:{runtime%60:02}    /    English captions",36,SUB,SEMI,620,"rm")
         im.resize((1280,720),Image.Resampling.LANCZOS).save(D/"ritual-preview.png")
@@ -797,7 +869,8 @@ def render():
             t=k/F
             a,b,name=next(q for q in events if q[0]<=t<q[1])
             # Draw the moving scheduler at full frame rate.
-            state=(name,round(t*F) if name in ("clock","notice","later","arrival","dtw_path","embedding_grid",*sounds,*human)
+            state=(name,round(t*F) if name in ("clock","notice","later","arrival","dtw_path","embedding_grid",
+                                                "fusion_scores",*sounds,*human)
                    else int(t*8))
             if state!=last:
                 pixels=frame(k).tobytes()

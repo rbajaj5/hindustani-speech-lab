@@ -9,7 +9,7 @@
 - **00:38, 00:55 and 01:37:** A person says विनश्यति once in Bhagavad Gītā 4.40. Compare the edited exact retry with the copy made 3% longer. No verified human reading of the full [lamp verse](README.md#the-lamp-and-its-light) was available. The adjacent occurrences of विनश्यति here are **edits**, not a recitation of that verse.
 - **01:46:** The best alignment accumulates 23 samples (5.75 ms at 4 kHz) of extra delay over 192 ms. The plot shows the saved path, not a fitted line. A fixed delay gives a best cost of 0.2853; allowing time to warp gives 0.0107. The lower cost triggers review.
 - **01:59 and 02:12:** See how the cutoff was chosen and then tested on new clips. At **02:33** hear [train 2072](warp_audio/train_2072.wav), the false alarm. No insert was made. The best match starts near 6.14 and 7.01 seconds in the reading containing युगे युगे. This is a clip-level label, not a forced alignment of Sanskrit syllables.
-- **02:41:** Repeat the comparison while asking the time-stretcher to preserve pitch. **02:54** begins the [speech embedding comparison](EMBEDDINGS.md). **06:18** starts a separate demonstration with explicit position tags. The audio-only detector never sees those tags.
+- **02:41:** Repeat the comparison while asking the time-stretcher to preserve pitch. **02:54** begins the [speech embedding comparison](EMBEDDINGS.md). **04:30** begins [local waveform confirmation](FUSION.md). **07:25** starts a separate demonstration with explicit position tags. The audio-only detector never sees those tags.
 
 ## Counts sent to review
 

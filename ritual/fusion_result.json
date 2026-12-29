@@ -1,0 +1,2432 @@
+{
+  "provenance": {
+    "fusion_rule.py": "2254e7ca96bf497ded1286e72023cd6ee92f6ada7d9b86fffb11fa6c34c07971",
+    "fragment.py": "da1e2994154af98e737a13dc6f91c4754630fd92730d7420cbc8df39b9d6f1f0",
+    "fusion_replay.json": "5d2a0379904892364f4aefbc7d1ed3f77e23aa4447fd82d631dd2b990f9e3ba0",
+    "fusion_fresh.json": "80924e392f4ea6ae0bbce9d770319201301678dad3654e14b11fea7674821960",
+    "embeddings.json": "5996d4724bf7884fe9fb302847d8cd1d562cd8e890ce10794a8a3ce7165cfcb8"
+  },
+  "config": {
+    "embedding_cut": 0.05,
+    "minimum_median": 0.7,
+    "window": 960,
+    "step": 480,
+    "radius": 320
+  },
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 0, 0",
+  "torch": "2.12.0.dev20260408+cu128",
+  "cuda": "12.8",
+  "peak_allocated_bytes": 105480704,
+  "replay": {
+    "counts": {
+      "wave": {
+        "flagged": 17,
+        "false_alarms": 0,
+        "located": 17
+      },
+      "embedding": {
+        "flagged": 24,
+        "false_alarms": 1,
+        "located": 24
+      },
+      "both": {
+        "flagged": 17,
+        "false_alarms": 0
+      },
+      "local_dtw": {
+        "flagged": 16,
+        "false_alarms": 0
+      },
+      "fused": {
+        "flagged": 24,
+        "false_alarms": 0,
+        "located": 24
+      }
+    },
+    "rows": [
+      {
+        "source": 63,
+        "ratio": 100,
+        "input_sha256": "7e49ef66f93b13c4c6d5179c26ff0cc8ebd29787782b89863c4ed3c6bd690e5a",
+        "embedding": 0.07352402,
+        "wave": 0.09220447,
+        "local": 0.19555459,
+        "embedding_overlap": null,
+        "wave_overlap": null,
+        "peaks": [
+          0.2992252,
+          0.5357466,
+          0.7030088,
+          0.6896868,
+          0.7986446,
+          0.9182023,
+          0.9407388
+        ],
+        "shifts": [
+          -288,
+          221,
+          -192,
+          -297,
+          314,
+          210,
+          -305
+        ],
+        "median": 0.7030088,
+        "decisions": {
+          "wave": false,
+          "embedding": false,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      },
+      {
+        "source": 63,
+        "ratio": 97,
+        "input_sha256": "96cda4759da2682976d77d7eb1421561ee017b330df52efa420d52d32545e896",
+        "embedding": 0.01831419,
+        "wave": 0.04652432,
+        "local": 0.04001112,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9870673,
+          0.9795977,
+          0.9792205,
+          0.9825255,
+          0.9847603,
+          0.9833066,
+          0.9669022
+        ],
+        "shifts": [
+          74,
+          74,
+          74,
+          74,
+          -112,
+          168,
+          -297
+        ],
+        "median": 0.9825255,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 63,
+        "ratio": 103,
+        "input_sha256": "2f413c50ec6033a0372c48ec8351907af1c3c744d5bf259ee8c5b914b5cb1665",
+        "embedding": 0.01313839,
+        "wave": 0.05645277,
+        "local": 0.05701342,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9903319,
+          0.9858928,
+          0.9840315,
+          0.9816017,
+          0.9837807,
+          0.9615123,
+          0.973021
+        ],
+        "shifts": [
+          -25,
+          -25,
+          161,
+          -212,
+          -305,
+          -305,
+          265
+        ],
+        "median": 0.9837807,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 63,
+        "ratio": 106,
+        "input_sha256": "f677057eeaea8ea5a71d3fa0247dce9c9ef2bec476c7d33601cfd483348826cd",
+        "embedding": 0.01847437,
+        "wave": 0.04866461,
+        "local": 0.02877504,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9917193,
+          0.9743919,
+          0.9710336,
+          0.9677994,
+          0.9788438,
+          0.9841193,
+          0.9491323
+        ],
+        "shifts": [
+          5,
+          5,
+          191,
+          -182,
+          190,
+          4,
+          -275
+        ],
+        "median": 0.9743919,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 79,
+        "ratio": 100,
+        "input_sha256": "705557ddd1735224119f8847dc7b6076cdad8fedbc59f98a09b873e356310697",
+        "embedding": 0.05804156,
+        "wave": 0.11934936,
+        "local": 0.02399113,
+        "embedding_overlap": null,
+        "wave_overlap": null,
+        "peaks": [
+          0.839691,
+          0.7787788,
+          0.8093622,
+          0.8345049,
+          0.8025837,
+          0.8998493,
+          0.9146486
+        ],
+        "shifts": [
+          6,
+          -304,
+          -310,
+          -313,
+          -315,
+          -317,
+          -318
+        ],
+        "median": 0.8345049,
+        "decisions": {
+          "wave": false,
+          "embedding": false,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      },
+      {
+        "source": 79,
+        "ratio": 97,
+        "input_sha256": "e7b2517f8fd93de5bd65c6973050c7e81ab905440e6133b7bbe9a403d0c4ea36",
+        "embedding": 0.03710468,
+        "wave": 0.12132342,
+        "local": 0.12496423,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 0.0,
+        "peaks": [
+          0.9697284,
+          0.9260915,
+          0.8899911,
+          0.9050319,
+          0.7956462,
+          0.7316911,
+          0.9848796
+        ],
+        "shifts": [
+          -60,
+          -155,
+          -251,
+          -155,
+          -250,
+          -50,
+          -147
+        ],
+        "median": 0.9050319,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 79,
+        "ratio": 103,
+        "input_sha256": "8cafba7e96bada5d562957faa3710c3d2d8c0f2acae9b4898c17a22ddc3366db",
+        "embedding": 0.04592652,
+        "wave": 0.12262471,
+        "local": 0.31721053,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 0.0,
+        "peaks": [
+          0.78745,
+          0.7674389,
+          0.7730809,
+          0.728179,
+          0.5762886,
+          0.4621781,
+          0.964549
+        ],
+        "shifts": [
+          -178,
+          -85,
+          -181,
+          -277,
+          -277,
+          228,
+          35
+        ],
+        "median": 0.7674389,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 79,
+        "ratio": 106,
+        "input_sha256": "cdc71a708400179758991290bd1722b1adfb2d13d9b3b0c92ef9f200e6a659d8",
+        "embedding": 0.04493574,
+        "wave": 0.12249904,
+        "local": 0.20041185,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 0.0,
+        "peaks": [
+          0.8670337,
+          0.7697054,
+          0.6520709,
+          0.8649764,
+          0.9542742,
+          0.6902771,
+          0.9492513
+        ],
+        "shifts": [
+          -282,
+          -282,
+          -283,
+          -40,
+          -40,
+          39,
+          39
+        ],
+        "median": 0.8649764,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 895,
+        "ratio": 100,
+        "input_sha256": "4d0c891c0f657d7fb82a151f013716252ebd74f38f9b6948a665faaf4d5cd843",
+        "embedding": 0.17452184,
+        "wave": 0.07337474,
+        "local": 0.12640328,
+        "embedding_overlap": null,
+        "wave_overlap": null,
+        "peaks": [
+          0.6772479,
+          0.8820721,
+          0.9591198,
+          0.7550821,
+          0.6539613,
+          0.6750721,
+          0.6938526
+        ],
+        "shifts": [
+          -17,
+          -229,
+          -228,
+          -230,
+          -22,
+          292,
+          -141
+        ],
+        "median": 0.6938526,
+        "decisions": {
+          "wave": false,
+          "embedding": false,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      },
+      {
+        "source": 895,
+        "ratio": 97,
+        "input_sha256": "598a447f0290111c62fc984939a24a5611c1834e389c851ed804fbd230ef9208",
+        "embedding": 0.01859078,
+        "wave": 0.02289761,
+        "local": 0.02262279,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9996007,
+          0.9994427,
+          0.9989384,
+          0.9930361,
+          0.9875842,
+          0.9764039,
+          0.9882709
+        ],
+        "shifts": [
+          69,
+          69,
+          69,
+          70,
+          70,
+          71,
+          -43
+        ],
+        "median": 0.9930361,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 895,
+        "ratio": 103,
+        "input_sha256": "4fa1ebeac74771e60bf1eb00c02d4d0e1fe40e1bf8fcb0c7cd451ed0b5819af1",
+        "embedding": 0.02567537,
+        "wave": 0.02502371,
+        "local": 0.0283838,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9995314,
+          0.9993874,
+          0.9994517,
+          0.9969574,
+          0.8583121,
+          0.8708006,
+          0.998854
+        ],
+        "shifts": [
+          -21,
+          -21,
+          -21,
+          -21,
+          -237,
+          177,
+          64
+        ],
+        "median": 0.998854,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 895,
+        "ratio": 106,
+        "input_sha256": "8e8b4a55e3819efc622e05b462bf82b28b9f1905fa2e28f1f2ebe791285bd24c",
+        "embedding": 0.01685053,
+        "wave": 0.01215078,
+        "local": 0.02476958,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9987595,
+          0.9982185,
+          0.9976243,
+          0.9889259,
+          0.8591085,
+          0.9379057,
+          0.9944261
+        ],
+        "shifts": [
+          12,
+          12,
+          12,
+          11,
+          10,
+          185,
+          186
+        ],
+        "median": 0.9944261,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 1015,
+        "ratio": 100,
+        "input_sha256": "f38e81e9a1c6e0f0a9e0f6815e0734c30e0c4966e88036ade7e006d469efea77",
+        "embedding": 0.0416018,
+        "wave": 0.13414334,
+        "local": 0.08525688,
+        "embedding_overlap": null,
+        "wave_overlap": null,
+        "peaks": [
+          0.5238745,
+          0.4419956,
+          0.5370245,
+          0.7757457,
+          0.9058634,
+          0.8205117,
+          0.5461754
+        ],
+        "shifts": [
+          -217,
+          299,
+          302,
+          303,
+          202,
+          -305,
+          -307
+        ],
+        "median": 0.5461754,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      },
+      {
+        "source": 1015,
+        "ratio": 97,
+        "input_sha256": "70123098193b3f7aadd7a2aa236e958b098fed5a3a77e4c3bc02199674c4645d",
+        "embedding": 0.03264811,
+        "wave": 0.08677459,
+        "local": 0.07910712,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9857126,
+          0.9899028,
+          0.9842437,
+          0.978287,
+          0.9625617,
+          0.9470297,
+          0.9229088
+        ],
+        "shifts": [
+          -30,
+          -29,
+          -29,
+          -223,
+          -223,
+          -124,
+          -124
+        ],
+        "median": 0.978287,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 1015,
+        "ratio": 103,
+        "input_sha256": "a6736cd9582625279828230b337bfb709917d2a4da0b52fab73651a9b1e4a440",
+        "embedding": 0.02326968,
+        "wave": 0.03114891,
+        "local": 0.03551832,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.98555,
+          0.985065,
+          0.9844385,
+          0.9785894,
+          0.9631156,
+          0.9873565,
+          0.9939435
+        ],
+        "shifts": [
+          -84,
+          -85,
+          -85,
+          -85,
+          -281,
+          16,
+          16
+        ],
+        "median": 0.985065,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 1015,
+        "ratio": 106,
+        "input_sha256": "646a74f8a76df8145b0f522e30ca56f5f606968008adc59c9c4330a0dd2cdba3",
+        "embedding": 0.02930476,
+        "wave": 0.0930544,
+        "local": 0.09217824,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.971212,
+          0.9735579,
+          0.9723792,
+          0.9127918,
+          0.8393488,
+          0.9888891,
+          0.9851754
+        ],
+        "shifts": [
+          -119,
+          -119,
+          -22,
+          -120,
+          281,
+          84,
+          83
+        ],
+        "median": 0.9723792,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 1573,
+        "ratio": 100,
+        "input_sha256": "50714ab4d2f7d21061ccf8c931efd85613f857387e4c0c1324d0f1e85aca5f86",
+        "embedding": 0.23120646,
+        "wave": 0.21505623,
+        "local": 0.17970194,
+        "embedding_overlap": null,
+        "wave_overlap": null,
+        "peaks": [
+          0.4997136,
+          0.7048324,
+          0.2378685,
+          0.140836,
+          0.1719506,
+          0.093859,
+          0.2765232
+        ],
+        "shifts": [
+          129,
+          -281,
+          -174,
+          -241,
+          -241,
+          -1,
+          -320
+        ],
+        "median": 0.2378685,
+        "decisions": {
+          "wave": false,
+          "embedding": false,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      },
+      {
+        "source": 1573,
+        "ratio": 97,
+        "input_sha256": "57109c93e919b63142486d914680bc11d13587580334bd3f50c80de036b07a41",
+        "embedding": 0.02478512,
+        "wave": 0.02544073,
+        "local": 0.0485104,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9990181,
+          0.9978012,
+          0.9854456,
+          0.9661386,
+          0.9907342,
+          0.999208,
+          0.9971468
+        ],
+        "shifts": [
+          -30,
+          -30,
+          -30,
+          -29,
+          -132,
+          -132,
+          -132
+        ],
+        "median": 0.9971468,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 1573,
+        "ratio": 103,
+        "input_sha256": "de8be4dba695f212005c2eb6c06de70a3f7e30f8ae9bb76fd6e3c83dd228a127",
+        "embedding": 0.02195697,
+        "wave": 0.02309519,
+        "local": 0.02630574,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9931849,
+          0.9885185,
+          0.9734391,
+          0.9553091,
+          0.9739893,
+          0.9985168,
+          0.9982828
+        ],
+        "shifts": [
+          -85,
+          -85,
+          -85,
+          -86,
+          23,
+          24,
+          24
+        ],
+        "median": 0.9885185,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 1573,
+        "ratio": 106,
+        "input_sha256": "48990ab76b45731b562faf77c3b98695d507c9ebd2dfa309192dc3670beb9866",
+        "embedding": 0.04959302,
+        "wave": 0.0382898,
+        "local": 0.05159823,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9844495,
+          0.9735613,
+          0.9630752,
+          0.9669002,
+          0.9837491,
+          0.9928611,
+          0.9960767
+        ],
+        "shifts": [
+          -19,
+          -19,
+          -19,
+          -19,
+          91,
+          90,
+          90
+        ],
+        "median": 0.9837491,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 1662,
+        "ratio": 100,
+        "input_sha256": "efc76dc455d6552fa621eb63c8471e08040149e592622778900e6186f48d79a1",
+        "embedding": 0.13691946,
+        "wave": 0.11494638,
+        "local": 0.37357902,
+        "embedding_overlap": null,
+        "wave_overlap": null,
+        "peaks": [
+          0.2269987,
+          0.2965878,
+          0.2562396,
+          0.1842534,
+          0.1945145,
+          0.275066,
+          0.2880387
+        ],
+        "shifts": [
+          -165,
+          -74,
+          135,
+          171,
+          169,
+          -245,
+          -203
+        ],
+        "median": 0.2562396,
+        "decisions": {
+          "wave": false,
+          "embedding": false,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      },
+      {
+        "source": 1662,
+        "ratio": 97,
+        "input_sha256": "9e6e5d8b18180e51a389f7c9a1efa1550c6b7a7eb31d448c8505c41afafb0b20",
+        "embedding": 0.03385037,
+        "wave": 0.03969931,
+        "local": 0.05467566,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9904345,
+          0.9901482,
+          0.8624471,
+          0.7822843,
+          0.9964726,
+          0.9903557,
+          0.9721387
+        ],
+        "shifts": [
+          -30,
+          -30,
+          -147,
+          216,
+          -106,
+          -106,
+          -106
+        ],
+        "median": 0.9901482,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 1662,
+        "ratio": 103,
+        "input_sha256": "49eefc96efdfd1b86e443567d01555de49e29d9a8e3703e878f3a0400a1b7bd5",
+        "embedding": 0.0347785,
+        "wave": 0.03583141,
+        "local": 0.0454519,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9646671,
+          0.9778473,
+          0.8998778,
+          0.865414,
+          0.9972779,
+          0.969045,
+          0.9524052
+        ],
+        "shifts": [
+          -84,
+          -84,
+          -83,
+          317,
+          -3,
+          -3,
+          -3
+        ],
+        "median": 0.9646671,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 1662,
+        "ratio": 106,
+        "input_sha256": "43d1e3eab0264890f559b390531f523d5c4c688b0fcc69966fd8edd40fd24eb4",
+        "embedding": 0.03972209,
+        "wave": 0.07594607,
+        "local": 0.05719541,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9458163,
+          0.9516944,
+          0.943517,
+          0.856181,
+          0.9965635,
+          0.9780794,
+          0.9261231
+        ],
+        "shifts": [
+          -119,
+          -119,
+          -117,
+          -225,
+          41,
+          41,
+          41
+        ],
+        "median": 0.9458163,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 1714,
+        "ratio": 100,
+        "input_sha256": "2927d18dd4a295803bf7845dc5708a10810921a1bf47e844d629c0b0dfb40f5b",
+        "embedding": 0.18250914,
+        "wave": 0.07754402,
+        "local": 0.07154468,
+        "embedding_overlap": null,
+        "wave_overlap": null,
+        "peaks": [
+          0.4210811,
+          0.6190536,
+          0.7444726,
+          0.8580355,
+          0.5693703,
+          0.6728351,
+          0.5456333
+        ],
+        "shifts": [
+          -112,
+          299,
+          -133,
+          -246,
+          -240,
+          -237,
+          -117
+        ],
+        "median": 0.6190536,
+        "decisions": {
+          "wave": false,
+          "embedding": false,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      },
+      {
+        "source": 1714,
+        "ratio": 97,
+        "input_sha256": "437313e7c221927ac11590ca2896ee32c4a555a5bfcb893d266e9a2276773a51",
+        "embedding": 0.02140936,
+        "wave": 0.03669577,
+        "local": 0.04603554,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9925653,
+          0.9875241,
+          0.9705966,
+          0.7098622,
+          0.9974081,
+          0.9980391,
+          0.995623
+        ],
+        "shifts": [
+          -31,
+          -30,
+          -136,
+          -248,
+          -147,
+          -147,
+          -147
+        ],
+        "median": 0.9925653,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 1714,
+        "ratio": 103,
+        "input_sha256": "305d4c5251deb8019349d8a3307506a94eab3f97285b9f268fb6f85e8274206d",
+        "embedding": 0.02686625,
+        "wave": 0.0172635,
+        "local": 0.05955231,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 0.97611,
+        "peaks": [
+          0.9864558,
+          0.9744115,
+          0.7053026,
+          0.9691609,
+          0.9986137,
+          0.9967539,
+          0.9847075
+        ],
+        "shifts": [
+          21,
+          22,
+          249,
+          38,
+          38,
+          38,
+          37
+        ],
+        "median": 0.9847075,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 1714,
+        "ratio": 106,
+        "input_sha256": "7a543d5a938f3ebdba99e7c35371845c94ba870fc7e102f4aea8b66b04b3e7d0",
+        "embedding": 0.02984276,
+        "wave": 0.02523976,
+        "local": 0.04508577,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9849524,
+          0.9825505,
+          0.9593984,
+          0.8208463,
+          0.9964606,
+          0.9958559,
+          0.9830855
+        ],
+        "shifts": [
+          -116,
+          -13,
+          -13,
+          127,
+          127,
+          127,
+          127
+        ],
+        "median": 0.9830855,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 1925,
+        "ratio": 100,
+        "input_sha256": "15b5da0c3ed89832b1b87c745a9af30bfc91b8826f99513c11519f617da51290",
+        "embedding": 0.11914408,
+        "wave": 0.06337452,
+        "local": 0.07407876,
+        "embedding_overlap": null,
+        "wave_overlap": null,
+        "peaks": [
+          0.8828387,
+          0.748536,
+          0.7517039,
+          0.7328487,
+          0.8537352,
+          0.3745196,
+          0.3687611
+        ],
+        "shifts": [
+          -302,
+          -313,
+          -261,
+          -272,
+          -278,
+          -274,
+          291
+        ],
+        "median": 0.748536,
+        "decisions": {
+          "wave": false,
+          "embedding": false,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      },
+      {
+        "source": 1925,
+        "ratio": 97,
+        "input_sha256": "298b8ef0cf45d0edf442f6a6080f10927c913fe8c5731dce367bde4bb0e169e8",
+        "embedding": 0.01740428,
+        "wave": 0.01295844,
+        "local": 0.01864445,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9990457,
+          0.9973242,
+          0.9922673,
+          0.9862091,
+          0.951183,
+          0.9640108,
+          0.994681
+        ],
+        "shifts": [
+          -30,
+          -154,
+          -92,
+          -92,
+          -91,
+          -152,
+          -152
+        ],
+        "median": 0.9922673,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 1925,
+        "ratio": 103,
+        "input_sha256": "3973ad485e88964dfd585a04c8dc61ad5867f5b6d59962df37a1687da06df72f",
+        "embedding": 0.0142381,
+        "wave": 0.03010549,
+        "local": 0.03739731,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9960344,
+          0.9941754,
+          0.992888,
+          0.9901677,
+          0.9839068,
+          0.963567,
+          0.9897012
+        ],
+        "shifts": [
+          -84,
+          -84,
+          -22,
+          -22,
+          -22,
+          39,
+          38
+        ],
+        "median": 0.9901677,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 1925,
+        "ratio": 106,
+        "input_sha256": "7e6a42db9d133a896916c4f8c5047cc4d6c075673cd0069ddf16100928c635be",
+        "embedding": 0.02288784,
+        "wave": 0.04336419,
+        "local": 0.04684751,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9959458,
+          0.9925716,
+          0.9924482,
+          0.9868053,
+          0.9767414,
+          0.8909609,
+          0.8816024
+        ],
+        "shifts": [
+          129,
+          5,
+          5,
+          5,
+          5,
+          132,
+          131
+        ],
+        "median": 0.9868053,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      }
+    ]
+  },
+  "fresh": {
+    "counts": {
+      "wave": {
+        "flagged": 15,
+        "false_alarms": 1,
+        "located": 12
+      },
+      "embedding": {
+        "flagged": 22,
+        "false_alarms": 1,
+        "located": 22
+      },
+      "both": {
+        "flagged": 13,
+        "false_alarms": 0
+      },
+      "local_dtw": {
+        "flagged": 7,
+        "false_alarms": 1
+      },
+      "fused": {
+        "flagged": 22,
+        "false_alarms": 1,
+        "located": 22
+      }
+    },
+    "rows": [
+      {
+        "source": 1944,
+        "ratio": 100,
+        "input_sha256": "2e6b393dc4ddbf6a651fc2a9e7dbdcb8101f944a4ab7561fe0075a630362d8eb",
+        "embedding": 0.25401093,
+        "wave": 0.08710977,
+        "local": 0.10655673,
+        "embedding_overlap": null,
+        "wave_overlap": null,
+        "peaks": [
+          0.4945182,
+          0.7986334,
+          0.7846961,
+          0.6497674,
+          0.7887315,
+          0.5535979,
+          0.6518871
+        ],
+        "shifts": [
+          224,
+          225,
+          -53,
+          -195,
+          -197,
+          306,
+          -48
+        ],
+        "median": 0.6518871,
+        "decisions": {
+          "wave": false,
+          "embedding": false,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      },
+      {
+        "source": 1944,
+        "ratio": 97,
+        "input_sha256": "e30e3b74e9242eb1c239f7cb7350e59a460147e8062e0e90479e66eadb1b5ddb",
+        "embedding": 0.02604236,
+        "wave": 0.02879466,
+        "local": 0.03722197,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9923923,
+          0.9940731,
+          0.9914115,
+          0.973778,
+          0.8883958,
+          0.9466624,
+          0.9989492
+        ],
+        "shifts": [
+          -30,
+          -30,
+          -30,
+          -29,
+          92,
+          -138,
+          -137
+        ],
+        "median": 0.9914115,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 1944,
+        "ratio": 103,
+        "input_sha256": "a292f576b9de2e959735e897f6b663c6a67a0d27e8e79557f48c05456da77784",
+        "embedding": 0.03207108,
+        "wave": 0.01294097,
+        "local": 0.02436049,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9915321,
+          0.9922054,
+          0.9912253,
+          0.9870925,
+          0.9790809,
+          0.957184,
+          0.9991027
+        ],
+        "shifts": [
+          -83,
+          -84,
+          -84,
+          -84,
+          -202,
+          28,
+          27
+        ],
+        "median": 0.9912253,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 1944,
+        "ratio": 106,
+        "input_sha256": "e5572621c888d7225e80b0c6d44162e9d74a33dca955fe16cc815cc70d70af6e",
+        "embedding": 0.04277424,
+        "wave": 0.04002336,
+        "local": 0.05156345,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 0.9375,
+        "peaks": [
+          0.9808947,
+          0.980345,
+          0.9723576,
+          0.9583597,
+          0.9444914,
+          0.9008115,
+          0.9969596
+        ],
+        "shifts": [
+          -117,
+          -117,
+          -118,
+          -119,
+          -236,
+          -236,
+          105
+        ],
+        "median": 0.9723576,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 2065,
+        "ratio": 100,
+        "input_sha256": "dab8cdb715100efe10b3a384a4ef8526903a33ce4862017467ae0c9a1165646b",
+        "embedding": 0.04528156,
+        "wave": 0.11461647,
+        "local": 0.03094935,
+        "embedding_overlap": null,
+        "wave_overlap": null,
+        "peaks": [
+          0.7460183,
+          0.8335012,
+          0.8938125,
+          0.9379606,
+          0.891015,
+          0.8551909,
+          0.8802681
+        ],
+        "shifts": [
+          -205,
+          240,
+          58,
+          -304,
+          -305,
+          319,
+          318
+        ],
+        "median": 0.8802681,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 2065,
+        "ratio": 97,
+        "input_sha256": "a3c069b2cda2c0449b8cb3a8948b58c9455e230b3f6c6d0ad9cdbbb83bb68071",
+        "embedding": 0.02712407,
+        "wave": 0.10797136,
+        "local": 0.15489036,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 0.0,
+        "peaks": [
+          0.971841,
+          0.9447316,
+          0.8371668,
+          0.3220914,
+          0.6799959,
+          0.8274455,
+          0.8568559
+        ],
+        "shifts": [
+          -246,
+          -245,
+          -245,
+          -298,
+          -236,
+          -238,
+          -239
+        ],
+        "median": 0.8371668,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 2065,
+        "ratio": 103,
+        "input_sha256": "c0ad8fbb033c8cce17212b18f851c826093dd6f10d6b60f97b6154d3d4076893",
+        "embedding": 0.02801651,
+        "wave": 0.12256313,
+        "local": 0.07169562,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 0.0,
+        "peaks": [
+          0.9906694,
+          0.9815944,
+          0.9572206,
+          0.7988358,
+          0.9912649,
+          0.9943507,
+          0.9842437
+        ],
+        "shifts": [
+          -84,
+          -84,
+          -84,
+          92,
+          -3,
+          -3,
+          -3
+        ],
+        "median": 0.9842437,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 2065,
+        "ratio": 106,
+        "input_sha256": "be3ae53fc45a1a9faf9f3008e2e404cf7c9d7de126a6344f82f6fed755b90540",
+        "embedding": 0.03428005,
+        "wave": 0.12162221,
+        "local": 0.09654888,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 0.0,
+        "peaks": [
+          0.9623586,
+          0.9211549,
+          0.8538165,
+          0.88938,
+          0.9908511,
+          0.9867143,
+          0.9399904
+        ],
+        "shifts": [
+          -14,
+          -119,
+          -119,
+          48,
+          48,
+          48,
+          48
+        ],
+        "median": 0.9399904,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 2086,
+        "ratio": 100,
+        "input_sha256": "fe97a32bd0ae719a827272781272bcf0203966ae0b8694a4b476504e82062522",
+        "embedding": 0.18832129,
+        "wave": 0.09826888,
+        "local": 0.33753065,
+        "embedding_overlap": null,
+        "wave_overlap": null,
+        "peaks": [
+          0.2359091,
+          0.1687145,
+          0.5735355,
+          0.5617343,
+          0.677236,
+          0.5561646,
+          0.3083067
+        ],
+        "shifts": [
+          -194,
+          239,
+          -299,
+          -295,
+          -294,
+          -296,
+          -235
+        ],
+        "median": 0.5561646,
+        "decisions": {
+          "wave": false,
+          "embedding": false,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      },
+      {
+        "source": 2086,
+        "ratio": 97,
+        "input_sha256": "248ca2062b793ffdfc51dd103239f924426dd6440b7db51ce85c2b89b594c834",
+        "embedding": 0.02896773,
+        "wave": 0.02498443,
+        "local": 0.02534246,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9994329,
+          0.99892,
+          0.9664889,
+          0.915488,
+          0.9989222,
+          0.9966269,
+          0.935799
+        ],
+        "shifts": [
+          -96,
+          -96,
+          -234,
+          120,
+          -157,
+          -157,
+          -295
+        ],
+        "median": 0.9966269,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 2086,
+        "ratio": 103,
+        "input_sha256": "e63a8cdbdc3cfafa62ba6019702d716f6e1fb384cbf86d2bc1908bc31919d06a",
+        "embedding": 0.03907931,
+        "wave": 0.02691273,
+        "local": 0.02629887,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.945998,
+          0.9809808,
+          0.9866952,
+          0.9722289,
+          0.9959198,
+          0.9896976,
+          0.9839773
+        ],
+        "shifts": [
+          -86,
+          -88,
+          -88,
+          47,
+          46,
+          46,
+          46
+        ],
+        "median": 0.9839773,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 2086,
+        "ratio": 106,
+        "input_sha256": "83c5680cd44b25576118e25f9ecde9df8520f9473f270a9ef4cabad18bae339f",
+        "embedding": 0.05715703,
+        "wave": 0.03322678,
+        "local": 0.03326601,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.8590742,
+          0.9649903,
+          0.9724598,
+          0.9274283,
+          0.9954065,
+          0.9914916,
+          0.9770082
+        ],
+        "shifts": [
+          -127,
+          14,
+          -125,
+          281,
+          141,
+          141,
+          141
+        ],
+        "median": 0.9724598,
+        "decisions": {
+          "wave": true,
+          "embedding": false,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      },
+      {
+        "source": 2259,
+        "ratio": 100,
+        "input_sha256": "dbe18280c9629a8db743d16f445f44a1793e50191b1a42938d1c0d5284ad5131",
+        "embedding": 0.12746108,
+        "wave": 0.15160304,
+        "local": 0.1582098,
+        "embedding_overlap": null,
+        "wave_overlap": null,
+        "peaks": [
+          0.5659814,
+          0.7064104,
+          0.8788201,
+          0.9355774,
+          0.7240895,
+          0.3893449,
+          0.2096301
+        ],
+        "shifts": [
+          304,
+          -283,
+          -281,
+          -280,
+          -278,
+          -274,
+          -268
+        ],
+        "median": 0.7064104,
+        "decisions": {
+          "wave": false,
+          "embedding": false,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      },
+      {
+        "source": 2259,
+        "ratio": 97,
+        "input_sha256": "d52672d511256912f5db9e7fa5ff84ab77825b86b63dc7ad5b7cbdfde15e991a",
+        "embedding": 0.02480703,
+        "wave": 0.11028591,
+        "local": 0.11301729,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9844055,
+          0.9830406,
+          0.9516873,
+          0.9257778,
+          0.9828824,
+          0.9968673,
+          0.9743168
+        ],
+        "shifts": [
+          -29,
+          -142,
+          -142,
+          -27,
+          -147,
+          -147,
+          -147
+        ],
+        "median": 0.9828824,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 2259,
+        "ratio": 103,
+        "input_sha256": "4ac7cbb8f75696c017a5966281a0e711dcf96ed800c0ce272e19331a05ff43e9",
+        "embedding": 0.03059827,
+        "wave": 0.091848,
+        "local": 0.10524858,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 0.99842,
+        "peaks": [
+          0.9638405,
+          0.94245,
+          0.9240781,
+          0.9049889,
+          0.9876602,
+          0.9927416,
+          0.9334121
+        ],
+        "shifts": [
+          -85,
+          -86,
+          -86,
+          -86,
+          35,
+          35,
+          35
+        ],
+        "median": 0.94245,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 2259,
+        "ratio": 106,
+        "input_sha256": "1010b2c31256956effa8cd93c918ec5b0a410d144cd7c8f2cf84ade4d8c5e0ce",
+        "embedding": 0.03797817,
+        "wave": 0.1027125,
+        "local": 0.10796303,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.8801513,
+          0.8620054,
+          0.79529,
+          0.8069201,
+          0.9229406,
+          0.9965709,
+          0.984393
+        ],
+        "shifts": [
+          -122,
+          -10,
+          -10,
+          -125,
+          120,
+          120,
+          120
+        ],
+        "median": 0.8801513,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 2499,
+        "ratio": 100,
+        "input_sha256": "b6bbc5eadaeaf98ed03d24a6fecabe32f9a271c721e8de58ec1ba7bb8c1edbfe",
+        "embedding": 0.08911369,
+        "wave": 0.03860697,
+        "local": 0.15680272,
+        "embedding_overlap": null,
+        "wave_overlap": null,
+        "peaks": [
+          0.2646056,
+          0.3570359,
+          0.29936,
+          0.3181478,
+          0.7825412,
+          0.7613692,
+          0.6906375
+        ],
+        "shifts": [
+          -310,
+          55,
+          215,
+          53,
+          -218,
+          -216,
+          -214
+        ],
+        "median": 0.3570359,
+        "decisions": {
+          "wave": true,
+          "embedding": false,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      },
+      {
+        "source": 2499,
+        "ratio": 97,
+        "input_sha256": "b02a3f43d4bbc6620a2d8f9f344369099ac95e2778b2f7cf9d8f694a028778be",
+        "embedding": 0.02266744,
+        "wave": 0.03974988,
+        "local": 0.09742674,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 0.0,
+        "peaks": [
+          0.9925805,
+          0.9493241,
+          0.9013691,
+          0.8943801,
+          0.5113694,
+          0.9915221,
+          0.996276
+        ],
+        "shifts": [
+          74,
+          74,
+          75,
+          75,
+          106,
+          -13,
+          -13
+        ],
+        "median": 0.9493241,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 2499,
+        "ratio": 103,
+        "input_sha256": "6c56b33f661d63fd0a71fc99534e965b14f753200950172a09aa178309fe7a37",
+        "embedding": 0.01471636,
+        "wave": 0.03908319,
+        "local": 0.06653691,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 0.0,
+        "peaks": [
+          0.9919928,
+          0.9639128,
+          0.9710368,
+          0.9593986,
+          0.9226351,
+          0.9234436,
+          0.9463269
+        ],
+        "shifts": [
+          -14,
+          -15,
+          -15,
+          -15,
+          -14,
+          -14,
+          -14
+        ],
+        "median": 0.9593986,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 2499,
+        "ratio": 106,
+        "input_sha256": "25a4409e40fa8ae290df9b3da301d1dbaee2b416e54222db6a5e1d8e9e43efe5",
+        "embedding": 0.02873572,
+        "wave": 0.04391635,
+        "local": 0.13516419,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 0.0,
+        "peaks": [
+          0.9705375,
+          0.8423222,
+          0.8567889,
+          0.9895865,
+          0.9720827,
+          0.939149,
+          0.8950285
+        ],
+        "shifts": [
+          42,
+          41,
+          179,
+          179,
+          179,
+          179,
+          179
+        ],
+        "median": 0.939149,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 2802,
+        "ratio": 100,
+        "input_sha256": "b444ec44ef8a60cb9295fca06d22a699856bb288a2586db439b45d4387f96035",
+        "embedding": 0.23666602,
+        "wave": 0.07781493,
+        "local": 0.11016406,
+        "embedding_overlap": null,
+        "wave_overlap": null,
+        "peaks": [
+          0.7109973,
+          0.6109197,
+          0.4615849,
+          0.6058583,
+          0.53474,
+          0.3255477,
+          0.6131179
+        ],
+        "shifts": [
+          -1,
+          295,
+          189,
+          248,
+          245,
+          298,
+          279
+        ],
+        "median": 0.6058583,
+        "decisions": {
+          "wave": false,
+          "embedding": false,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      },
+      {
+        "source": 2802,
+        "ratio": 97,
+        "input_sha256": "e221e5aea31fd72f0f0a6af577d13d706c867a86a25335f5349aca0ac8c5eed5",
+        "embedding": 0.04016413,
+        "wave": 0.0504382,
+        "local": 0.06019542,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9781276,
+          0.8038345,
+          0.827667,
+          0.9921604,
+          0.8937696,
+          0.7032828,
+          0.9990367
+        ],
+        "shifts": [
+          -30,
+          -320,
+          -96,
+          -96,
+          -305,
+          -142,
+          -142
+        ],
+        "median": 0.8937696,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 2802,
+        "ratio": 103,
+        "input_sha256": "13a8d6be95f1e5cadb9db15163534647d8d914c32e83b85c0665b022cb87b201",
+        "embedding": 0.02690329,
+        "wave": 0.05121071,
+        "local": 0.06042887,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 0.95833,
+        "peaks": [
+          0.8634429,
+          0.8272378,
+          0.9960741,
+          0.9931992,
+          0.9780117,
+          0.9639424,
+          0.975683
+        ],
+        "shifts": [
+          -181,
+          194,
+          -14,
+          -14,
+          -14,
+          -15,
+          -15
+        ],
+        "median": 0.975683,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 2802,
+        "ratio": 106,
+        "input_sha256": "274265273eebb15713a2e06536449403191e704c14208a2639b57d39385b86ec",
+        "embedding": 0.04359188,
+        "wave": 0.06694399,
+        "local": 0.07165943,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 0.95833,
+        "peaks": [
+          0.9977764,
+          0.9941276,
+          0.9503957,
+          0.9142966,
+          0.9545091,
+          0.9311227,
+          0.9107358
+        ],
+        "shifts": [
+          26,
+          26,
+          25,
+          133,
+          131,
+          24,
+          228
+        ],
+        "median": 0.9503957,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 3105,
+        "ratio": 100,
+        "input_sha256": "e600184280a678c0dde09eeca194bedf2f5e5060ee6ea27d7f45c92cc32de165",
+        "embedding": 0.18272653,
+        "wave": 0.16360337,
+        "local": 0.31006881,
+        "embedding_overlap": null,
+        "wave_overlap": null,
+        "peaks": [
+          0.748946,
+          0.7585827,
+          0.6747769,
+          0.4137702,
+          0.3813915,
+          0.6802327,
+          0.5209908
+        ],
+        "shifts": [
+          301,
+          -62,
+          -305,
+          -303,
+          -283,
+          -310,
+          -314
+        ],
+        "median": 0.6747769,
+        "decisions": {
+          "wave": false,
+          "embedding": false,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      },
+      {
+        "source": 3105,
+        "ratio": 97,
+        "input_sha256": "0897b60b68bec7e5e737e499359dd62593ce807b91419cf8d4a46a7503dd7343",
+        "embedding": 0.01948779,
+        "wave": 0.03691122,
+        "local": 0.05937347,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9940955,
+          0.9874143,
+          0.8096265,
+          0.9660306,
+          0.9972821,
+          0.9962935,
+          0.9950018
+        ],
+        "shifts": [
+          -30,
+          -29,
+          -148,
+          -106,
+          -106,
+          -106,
+          -106
+        ],
+        "median": 0.9940955,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 3105,
+        "ratio": 103,
+        "input_sha256": "d77c1bd79079ad1b787c110231a2457f2f3a5f528d47605bc63c366c073a01d6",
+        "embedding": 0.01317674,
+        "wave": 0.05838897,
+        "local": 0.06873074,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9819077,
+          0.960699,
+          0.8784271,
+          0.9973294,
+          0.9871579,
+          0.9853874,
+          0.9888717
+        ],
+        "shifts": [
+          -85,
+          -85,
+          -6,
+          -6,
+          -6,
+          -6,
+          -6
+        ],
+        "median": 0.9853874,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 3105,
+        "ratio": 106,
+        "input_sha256": "23b70335f6b9e0b60426b0f6efd45bf0493b66d70c89bdea21695ab84f4b8d53",
+        "embedding": 0.0189252,
+        "wave": 0.05835708,
+        "local": 0.06461376,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9616366,
+          0.9142461,
+          0.8414554,
+          0.9489932,
+          0.9978917,
+          0.9965696,
+          0.9906511
+        ],
+        "shifts": [
+          -119,
+          -120,
+          -121,
+          41,
+          41,
+          41,
+          41
+        ],
+        "median": 0.9616366,
+        "decisions": {
+          "wave": false,
+          "embedding": true,
+          "both": false,
+          "local_dtw": false,
+          "fused": true
+        }
+      },
+      {
+        "source": 3198,
+        "ratio": 100,
+        "input_sha256": "60b0c47c30ecdd08a65dd4d093597da4117b44d0e7f7035e75d8137ce3820b69",
+        "embedding": 0.18587657,
+        "wave": 0.0763951,
+        "local": 0.15883693,
+        "embedding_overlap": null,
+        "wave_overlap": null,
+        "peaks": [
+          0.8839672,
+          0.8044922,
+          0.7693544,
+          0.6822623,
+          0.7017782,
+          0.8366922,
+          0.3760136
+        ],
+        "shifts": [
+          -212,
+          -217,
+          -223,
+          -226,
+          303,
+          -18,
+          220
+        ],
+        "median": 0.7693544,
+        "decisions": {
+          "wave": false,
+          "embedding": false,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      },
+      {
+        "source": 3198,
+        "ratio": 97,
+        "input_sha256": "6f11c07d6d92c5d4e6729945600cf5e1fdb756f96a8817511836221fc9516a39",
+        "embedding": 0.03911968,
+        "wave": 0.01159733,
+        "local": 0.01185023,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9981418,
+          0.9961732,
+          0.9890789,
+          0.7807509,
+          0.9763323,
+          0.9993995,
+          0.9974389
+        ],
+        "shifts": [
+          -31,
+          -31,
+          -30,
+          -30,
+          -132,
+          -132,
+          -132
+        ],
+        "median": 0.9961732,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 3198,
+        "ratio": 103,
+        "input_sha256": "7f6ad1cdcec219425872e0fbb212fc65f6b7b89629d38a62b2697dd913d9330c",
+        "embedding": 0.03604454,
+        "wave": 0.0106942,
+        "local": 0.01178231,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 0.95833,
+        "peaks": [
+          0.9843613,
+          0.5915977,
+          0.998093,
+          0.9990109,
+          0.9967432,
+          0.9922913,
+          0.9917091
+        ],
+        "shifts": [
+          -84,
+          -87,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "median": 0.9922913,
+        "decisions": {
+          "wave": true,
+          "embedding": true,
+          "both": true,
+          "local_dtw": true,
+          "fused": true
+        }
+      },
+      {
+        "source": 3198,
+        "ratio": 106,
+        "input_sha256": "3f0369733c95988165977c0fa18d8220d16b0ee6f1d44c2e9f98a602f6e02056",
+        "embedding": 0.07598119,
+        "wave": 0.02976411,
+        "local": 0.03663502,
+        "embedding_overlap": 1.0,
+        "wave_overlap": 1.0,
+        "peaks": [
+          0.9335091,
+          0.6343631,
+          0.9959773,
+          0.9962164,
+          0.9875742,
+          0.9709365,
+          0.9753059
+        ],
+        "shifts": [
+          -117,
+          97,
+          91,
+          91,
+          91,
+          91,
+          92
+        ],
+        "median": 0.9753059,
+        "decisions": {
+          "wave": true,
+          "embedding": false,
+          "both": false,
+          "local_dtw": false,
+          "fused": false
+        }
+      }
+    ]
+  },
+  "previous_originals": [
+    {
+      "source": 119,
+      "cost": 0.16845592,
+      "median": 0.8331483,
+      "flagged": false
+    },
+    {
+      "source": 488,
+      "cost": 0.05922149,
+      "median": 0.8772488,
+      "flagged": false
+    },
+    {
+      "source": 668,
+      "cost": 0.30118432,
+      "median": 0.4496931,
+      "flagged": false
+    },
+    {
+      "source": 1502,
+      "cost": 0.16760619,
+      "median": 0.5238344,
+      "flagged": false
+    },
+    {
+      "source": 2072,
+      "cost": 0.24441684,
+      "median": 0.8609629,
+      "flagged": false
+    },
+    {
+      "source": 2966,
+      "cost": 0.28786554,
+      "median": 0.6672553,
+      "flagged": false
+    },
+    {
+      "source": 4268,
+      "cost": 0.05549143,
+      "median": 0.7307556,
+      "flagged": false
+    },
+    {
+      "source": 5137,
+      "cost": 0.24270403,
+      "median": 0.6190169,
+      "flagged": false
+    }
+  ]
+}

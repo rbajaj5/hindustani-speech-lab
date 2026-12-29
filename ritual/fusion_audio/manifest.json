@@ -1,0 +1,79 @@
+{
+  "dataset": "prathoshap/sushrota-sanskrit-asr-data",
+  "revision": "9ea73b50734901a5fabbb98233e062a05d1b71f0",
+  "license": "CC-BY-4.0",
+  "items": [
+    {
+      "file": "train_1944.wav",
+      "split": "train",
+      "index": 1944,
+      "source": "scholar",
+      "transcript": "सर्ववेदेतिहासानां सारं सारं समुद्धृतम् स तु संश्रावयामास महाराजं परीक्षितम्",
+      "samples": 111200,
+      "sha256": "a52b9f36842a14844c6696816666a913c93d0b3c5001cdaea05b40f8a323cd1f"
+    },
+    {
+      "file": "train_2065.wav",
+      "split": "train",
+      "index": 2065,
+      "source": "recitation_corpus",
+      "transcript": "ते॒ज॒स्वि ना॒वधी॑तमस्तु॒ मा वि॑द्विषा॒वहै शान्तिः॒ शान्तिः॒ शान्तिः॑",
+      "samples": 206368,
+      "sha256": "7ec3eb515e252400bc0d0639e32f48921148c237f86796ee83016a72f2145aac"
+    },
+    {
+      "file": "train_2086.wav",
+      "split": "train",
+      "index": 2086,
+      "source": "scholar",
+      "transcript": "पुष्पाञ्जलिश्च होमश्च मूलेनाष्टोत्तरं शतम् सकृत् सकृत् पुष्पमन्यैर्होमस्तस्य चतुर्गुणः",
+      "samples": 99696,
+      "sha256": "39c2cc2afda217c61101863a22d842a146ddba0d7c84f8d9de65b29ec518ab78"
+    },
+    {
+      "file": "train_2259.wav",
+      "split": "train",
+      "index": 2259,
+      "source": "scholar",
+      "transcript": "नारायणामल कारण वन्दे कारण कारण पूर्णवरेण्य माधव माधव साधक वन्दे बाधक बोधक शुद्धसमाधे",
+      "samples": 226288,
+      "sha256": "febef3496c9c6e786466acc4ea3a8d3e3d1213afce8fcd54f3b77ffd3c31e2ef"
+    },
+    {
+      "file": "train_2499.wav",
+      "split": "train",
+      "index": 2499,
+      "source": "scholar",
+      "transcript": "द्वारि द्वारि गृहाणां च दध्यक्षतफलेक्षुभिः अलङ्कृतां पूर्णकुम्भैर्बलिभिर्धूपदीपकैः",
+      "samples": 192384,
+      "sha256": "13ace380832ce1148db5b383ba253ed79c5f81eaa6ce88f6fdb8af8aab829ef3"
+    },
+    {
+      "file": "train_2802.wav",
+      "split": "train",
+      "index": 2802,
+      "source": "recitation_corpus",
+      "transcript": "कर्म णो ह्यपि बोद्धव्यं बोद्धव्यं च विकर्म णः अकर्म णश्च बोद्धव्यं गहना कर्मणो गतिः",
+      "samples": 128528,
+      "sha256": "58d616f9e6ba8dbdd30c0102cd9c1b008938eaf32548fa176b4774c849d378a9"
+    },
+    {
+      "file": "train_3105.wav",
+      "split": "train",
+      "index": 3105,
+      "source": "scholar",
+      "transcript": "वामन वामन माणववेष दैत्यवरान्तक कारणरूप राम भृगूद्वह सूर्जितदीप्ते क्षत्रकुलान्तक शम्भुवरेण्य",
+      "samples": 237104,
+      "sha256": "96c1f9bc67b433921a261ba69b0673e8b8164079c42e528b414f150b05bbe113"
+    },
+    {
+      "file": "train_3198.wav",
+      "split": "train",
+      "index": 3198,
+      "source": "scholar",
+      "transcript": "जन्तुर्वै भव एतस्मिन् यां यां योनिमुपव्रजेत् तस्यां तस्यां स लभते निर्वृतिं न विरज्यते",
+      "samples": 146992,
+      "sha256": "ca5f47fe9e70b1e5a8f81d96a059590d947f22f53234725c7170c498bb4e328c"
+    }
+  ]
+}

@@ -96,7 +96,7 @@ class RitualTest(unittest.TestCase):
             self.assertGreater(row["start"],last)
             self.assertGreater(row["end"],row["start"])
             last=row["end"]
-        self.assertAlmostEqual(last + .42, 14039/24, delta=1/24)
+        self.assertAlmostEqual(last + .42, 15633/24, delta=1/24)
         for i, key in enumerate(("gayatri","verse","grammar"), start=keys.index("opening")+4):
             self.assertEqual(cues[i]["key"],key)
 
@@ -116,7 +116,13 @@ class RitualTest(unittest.TestCase):
             self.assertEqual(seen["exact_retry",str(idx)]["input_sha256"],
                              seen["intentional_copy",str(idx)]["input_sha256"])
         for key,(row,a) in build().items():
-            if key=="human_compare":
+            if key=="human_1015":
+                score=next(r for r in read(HERE/"fusion_result.json")["replay"]["rows"]
+                           if r["source"]==1015 and r["ratio"]==100)
+                self.assertEqual(row["input_sha256"],score["input_sha256"])
+                self.assertTrue(score["decisions"]["embedding"])
+                self.assertFalse(score["decisions"]["fused"])
+            elif key=="human_compare":
                 saved=read(HERE/"embeddings.json")
                 example=next(r for r in saved["rows"] if r["group"]=="pitch"
                              and r["source"]=="2072" and r["ratio"]=="106")
@@ -272,6 +278,52 @@ class RitualTest(unittest.TestCase):
                           and r["cost"]<=m["cut"]],[1015])
         self.assertEqual([r["source"] for r in a["rows"] if r["group"]=="pitch"
                           and r["cost"]<=m["cut"]<r["fixed"]],[1573])
+
+    def test_local_waveform(self):
+        from . import fragment, fusion_rule
+        import numpy as np
+        import torch
+        torch.set_num_threads(2)
+        x=np.random.default_rng(211).standard_normal(16000)
+        x[9032:12872]=x[1000:4840]*.73
+        hit=dict(first=1000,second=9000)
+        stats=fragment.local_audio(x,hit,"cpu")
+        self.assertEqual(stats["shifts"],[32]*7)
+        self.assertEqual(stats["peaks"],[1.]*7)
+        self.assertEqual(fragment.local_audio(np.zeros_like(x),hit,"cpu")["median"],-1.)
+        for cost,sim,flag in [(.05,.70,True),(.0501,.99,False),(.02,.699,False)]:
+            self.assertEqual(fusion_rule.decide(cost,.2,.3,sim)["fused"],flag)
+
+    def test_fusion_evidence(self):
+        from . import fusion_rule as rule
+        from statistics import median
+        data=read(HERE/"fusion_result.json")
+        for k,h in data["provenance"].items():
+            self.assertEqual(sha(HERE/k),h)
+        seen=set()
+        for key in ("replay","fresh"):
+            measured=read(HERE/("fusion_"+key+".json"))
+            for k,h in measured["provenance"].items():
+                self.assertEqual(sha(HERE/k),h)
+            rows=data[key]["rows"]
+            self.assertEqual(len(rows),32)
+            self.assertEqual(len({r["source"] for r in rows}),8)
+            self.assertEqual(rule.summary(rows),data[key]["counts"])
+            for r,input_row in zip(rows,measured["rows"],strict=True):
+                self.assertEqual(r["input_sha256"],input_row["input_sha256"])
+                self.assertNotIn(r["input_sha256"],seen)
+                seen.add(r["input_sha256"])
+                self.assertEqual(len(r["peaks"]),7)
+                self.assertEqual(median(r["peaks"]),r["median"])
+                vote=sum(z>=.7 for z in r["peaks"])>=4
+                self.assertEqual(r["decisions"]["fused"],vote and r["embedding"]<=.05)
+        for item in read(HERE/"fusion_audio/manifest.json")["items"]:
+            self.assertEqual(sha(HERE/"fusion_audio"/item["file"]),item["sha256"])
+        self.assertEqual(data["replay"]["counts"]["fused"],dict(located=24,flagged=24,false_alarms=0))
+        self.assertEqual(data["fresh"]["counts"]["fused"],dict(located=22,flagged=22,false_alarms=1))
+        self.assertTrue(all(r["decisions"]["fused"]==r["decisions"]["embedding"]
+                            for r in data["fresh"]["rows"]))
+        self.assertFalse(next(r for r in data["previous_originals"] if r["source"]==2072)["flagged"])
 
     def test_occurrences(self):
         first=(10,10,5,1)

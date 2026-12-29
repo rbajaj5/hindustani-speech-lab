@@ -9,6 +9,7 @@
 - **03:43** · Hear the original ending, then the same ending with a 6% longer copy of an excerpt. The replay starts at 4.00 s in each clip. The test used both complete recordings. Early-feature costs: **0.2444** on the unaltered clip and **0.0413** on the edit. Lower means a closer match. Only the second triggered review.
 - **04:04** · Changing the cutoff after looking at these results is tuning.
 - **04:16** · A separate test on eight additional recordings, with no further tuning.
+- **04:30** · [Follow-up: confirm the suspected copy with the waveform](FUSION.md). This next experiment uses the eight recordings above for tuning and eight others for evaluation.
 
 This experiment screens for copied audio, not the meaning of a repetition. A flag means **hold the intact clip for review**. The study does not measure an actual message queue's throughput, a human reviewer's decision or the intent of the reader. The [lamp verse](README.md#the-lamp-and-its-light) is not the source of the युगे युगे recording.
 
