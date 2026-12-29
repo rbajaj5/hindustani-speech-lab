@@ -9,11 +9,12 @@
 - **00:23** · Su-śrotā train 4023. [Bhāgavata Purāṇa 1.10.19](https://vedabase.io/en/library/sb/1/10/19/), including तत्र तत्र, naturally repeated. Peak 0.7416.
 - **00:38** · Train 662. [Bhagavad Gītā 4.40](https://vedabase.io/en/library/bg/4/40/), with one विनश्यति. Peak 0.9231.
 - **00:55** · The same reading with a **simulated retry**, inserting a copy of the sound at 3.145–3.725 s after a short gap. Peak 1.0000. We let the viewer hear this example although the test rule quarantines it.
-- **01:15** · Results and failure cases. **03:16** · Separate test with explicit word positions, using a synthetic voice.
+- **01:15** · Correlation results. **01:28** · [Dynamic time warping](DTW.md), with a slowed retry (01:37) and an unaltered reading that triggered review (02:33).
+- **04:44** · Separate test with explicit word positions, using a synthetic voice.
 
 The first two readings are complete corpus clips. Captioned words identify what to listen for, not full translations. The graph follows playback; the decision shown is for the whole clip, not a real-time signal. The subtitles mark each edit.
 
-## Method
+## Method: original correlation screen
 
 The previous [position queue](repeat.py) cannot make the distinction after its labels are stripped. Here we try a different, **offline, pre-playback** screen: send a clip for review if it contains a very close acoustic copy; otherwise pass it. No words are automatically deleted. The isolated function `scan(signal, device)` receives a mono waveform and compute device only. No packet times, source offsets, transcripts, file names, labels, language model or reference text enter it. Absolute time within the waveform is recoverable; positions are not supplied.
 
@@ -37,7 +38,7 @@ These are 53 **conditions on reused clips**, not 53 independent speakers. The la
 
 ## Recordings and rights
 
-**Prathosh A P, [Su-śrotā: Scholar-grade Sanskrit ASR and metre-aware chant practice](https://huggingface.co/datasets/prathoshap/sushrota-sanskrit-asr-data), Indian Institute of Science, Bengaluru, 2026. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).** Public corpus revision 9ea73b50734901a5fabbb98233e062a05d1b71f0. The nine public WAVs are distributed as received. The two film sources are resampled, level adjusted and encoded, with an additional explicitly edited replay of train 662. No voice cloning. The seven scholar clips, one in-the-wild reading and train 662 are not from the TTS augmentation set. The [manifest](recitals/manifest.json) includes two screened but unused candidates (train 1733 and 3352); listening revealed incomplete target words at the file ends. No assertion of nine distinct readers.
+**Prathosh A P, [Su-śrotā: Scholar-grade Sanskrit ASR and metre-aware chant practice](https://huggingface.co/datasets/prathoshap/sushrota-sanskrit-asr-data), Indian Institute of Science, Bengaluru, 2026. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).** Public corpus revision 9ea73b50734901a5fabbb98233e062a05d1b71f0. The nine public WAVs are distributed as received. The two original film sources are resampled, level adjusted and encoded, with explicitly edited replays of train 662. [The follow-up](DTW.md) adds train 2072 from the same corpus and its own manifest. No voice cloning. The seven scholar clips, one in-the-wild reading and train 662 are not from the TTS augmentation set. The [manifest](recitals/manifest.json) includes two screened but unused candidates (train 1733 and 3352); listening revealed incomplete target words at the file ends. No assertion of nine distinct readers.
 
 Two further human readings of the single word were inspected locally, from [NIVED47/Sanskrit_ASR_Corpus](https://huggingface.co/datasets/NIVED47/Sanskrit_ASR_Corpus), revision e4c6c1b7332a3ed5e947deb7bf411d7168399d54: test row 5486 and validation row 701. Those WAVs are not redistributed, including in the film. A third candidate (test 6233) was excluded for a clipped ending. For authorized local reproduction, use the dataset viewer WAVs as `private/ritual-film/inspect5486.wav` and `inspect701.wav` respectively. [Expected hashes](blind.py) are checked before analysis.
 

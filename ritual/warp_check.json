@@ -1,0 +1,724 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 0, 0",
+  "torch": "2.12.0.dev20260408+cu128",
+  "cuda": "12.8",
+  "peak_allocated_bytes": 192757248,
+  "summary": {
+    "code": "cb840691ed304065bfc3be1e45a9e2a21728ffda1a64f7b06d343e90bdb60894",
+    "first_run": "3dbc3d180624f59bcea7e0a9777fd59f75a8e19ec6a8aa2122a7c52cc942ebf1",
+    "manifest": "cf1f312f784fc51d73749ef70736972d4898c8b73d746a887d51a325d187c00e",
+    "cut": 0.055,
+    "development": {
+      "single_original": {
+        "n": 3,
+        "rigid": 0,
+        "first": 1,
+        "strict": 0
+      },
+      "exact_retry": {
+        "n": 11,
+        "rigid": 11,
+        "first": 11,
+        "strict": 11
+      },
+      "gain_noise_retry": {
+        "n": 11,
+        "rigid": 11,
+        "first": 11,
+        "strict": 11
+      },
+      "stretch_retry": {
+        "n": 11,
+        "rigid": 0,
+        "first": 11,
+        "strict": 11
+      },
+      "intentional_copy": {
+        "n": 3,
+        "rigid": 3,
+        "first": 3,
+        "strict": 3
+      },
+      "edited_distinct": {
+        "n": 6,
+        "rigid": 0,
+        "first": 2,
+        "strict": 0
+      },
+      "natural_repeat": {
+        "n": 8,
+        "rigid": 0,
+        "first": 3,
+        "strict": 0
+      }
+    },
+    "follow_up": {
+      "natural": {
+        "n": 8,
+        "rigid": 0,
+        "first": 2,
+        "strict": 1
+      },
+      "97": {
+        "n": 8,
+        "rigid": 0,
+        "first": 6,
+        "strict": 6
+      },
+      "103": {
+        "n": 8,
+        "rigid": 0,
+        "first": 7,
+        "strict": 6
+      },
+      "106": {
+        "n": 8,
+        "rigid": 0,
+        "first": 6,
+        "strict": 6
+      }
+    }
+  },
+  "rows": [
+    {
+      "source": "119",
+      "kind": "natural",
+      "input_sha256": "bf44401cf24bd020c03dad3b5dffe4362f96e5b57bdb47f3bb6315c0e167dc81",
+      "rigid": 0.44223539,
+      "dtw": 0.08952224,
+      "candidates": 96,
+      "first": 11232,
+      "second": 15296,
+      "offsets": [
+        [
+          0,
+          20
+        ],
+        [
+          767,
+          -64
+        ]
+      ]
+    },
+    {
+      "source": "119",
+      "kind": "97",
+      "input_sha256": "f4980d204460f718f71d08932d1a4a19e93b34623e315c38f6b162e9fe7c2859",
+      "rigid": 0.41043008,
+      "dtw": 0.02949597,
+      "candidates": 96,
+      "first": 7968,
+      "second": 9728,
+      "offsets": [
+        [
+          0,
+          12
+        ],
+        [
+          767,
+          -11
+        ]
+      ]
+    },
+    {
+      "source": "119",
+      "kind": "103",
+      "input_sha256": "45ae0085926ef680b270463c72c3b5809a04f5a23670bfb2568342ba24291fd4",
+      "rigid": 0.51631732,
+      "dtw": 0.02824914,
+      "candidates": 96,
+      "first": 7904,
+      "second": 9728,
+      "offsets": [
+        [
+          0,
+          -27
+        ],
+        [
+          767,
+          -4
+        ]
+      ]
+    },
+    {
+      "source": "119",
+      "kind": "106",
+      "input_sha256": "24b2f1ac6ff3ffd8cd8255a97cffc3ba2a28442a8f11d611e507f96d3aa83b4b",
+      "rigid": 0.61726966,
+      "dtw": 0.03134263,
+      "candidates": 96,
+      "first": 7968,
+      "second": 9824,
+      "offsets": [
+        [
+          0,
+          -44
+        ],
+        [
+          767,
+          2
+        ]
+      ]
+    },
+    {
+      "source": "488",
+      "kind": "natural",
+      "input_sha256": "a286f191609400c03a29236a621303faab5eb6070977d6e744c3d04d64811306",
+      "rigid": 0.33370564,
+      "dtw": 0.16481659,
+      "candidates": 96,
+      "first": 45728,
+      "second": 49824,
+      "offsets": [
+        [
+          0,
+          -20
+        ],
+        [
+          767,
+          -46
+        ]
+      ]
+    },
+    {
+      "source": "488",
+      "kind": "97",
+      "input_sha256": "38ca7c1c5f427248f3ecde28070213632fcd4e5d9d63b97530d66c44c70afaf4",
+      "rigid": 0.31842764,
+      "dtw": 0.15170871,
+      "candidates": 96,
+      "first": 47584,
+      "second": 51584,
+      "offsets": [
+        [
+          0,
+          25
+        ],
+        [
+          767,
+          -28
+        ]
+      ]
+    },
+    {
+      "source": "488",
+      "kind": "103",
+      "input_sha256": "10c8723a843b8924f367938aab70d92ef361921e089281959382037fb097485b",
+      "rigid": 0.32164815,
+      "dtw": 0.1658659,
+      "candidates": 96,
+      "first": 47744,
+      "second": 51616,
+      "offsets": [
+        [
+          0,
+          24
+        ],
+        [
+          767,
+          -51
+        ]
+      ]
+    },
+    {
+      "source": "488",
+      "kind": "106",
+      "input_sha256": "81f6b7cb376f322697a5d6bba47a376f5a6bf64219275372b2732aeee54d53c9",
+      "rigid": 0.31917694,
+      "dtw": 0.1595759,
+      "candidates": 96,
+      "first": 47744,
+      "second": 51744,
+      "offsets": [
+        [
+          0,
+          24
+        ],
+        [
+          767,
+          -39
+        ]
+      ]
+    },
+    {
+      "source": "668",
+      "kind": "natural",
+      "input_sha256": "6c2fbf0c6d4697ea2db36d024174c0170d22383d17a55d9664922afbf2ad7acd",
+      "rigid": 0.36273595,
+      "dtw": 0.1245805,
+      "candidates": 96,
+      "first": 20768,
+      "second": 23232,
+      "offsets": [
+        [
+          0,
+          54
+        ],
+        [
+          767,
+          -38
+        ]
+      ]
+    },
+    {
+      "source": "668",
+      "kind": "97",
+      "input_sha256": "514d6ab3a2eadc9840c06eaa54e02336536c63d20ed02880237a2d03e13b61d6",
+      "rigid": 0.46887265,
+      "dtw": 0.02161549,
+      "candidates": 96,
+      "first": 20960,
+      "second": 22720,
+      "offsets": [
+        [
+          0,
+          2
+        ],
+        [
+          767,
+          -52
+        ]
+      ]
+    },
+    {
+      "source": "668",
+      "kind": "103",
+      "input_sha256": "f2345ee78e20df2f36a24b75ae87871adecb98eceef5e3ce1b7aecaa7ebba52b",
+      "rigid": 0.46887265,
+      "dtw": 0.02693372,
+      "candidates": 96,
+      "first": 20160,
+      "second": 21952,
+      "offsets": [
+        [
+          0,
+          -7
+        ],
+        [
+          767,
+          16
+        ]
+      ]
+    },
+    {
+      "source": "668",
+      "kind": "106",
+      "input_sha256": "a5b611b5470f1b2985e47bc8d4792f38326a02e761d40a680b5010da6567ba73",
+      "rigid": 0.46887265,
+      "dtw": 0.02535179,
+      "candidates": 96,
+      "first": 20960,
+      "second": 22816,
+      "offsets": [
+        [
+          0,
+          -22
+        ],
+        [
+          767,
+          -10
+        ]
+      ]
+    },
+    {
+      "source": "1502",
+      "kind": "natural",
+      "input_sha256": "839a707ef7233e8c829116cd9c0f407def2c9d6e0865afef1b604ca34aaa8897",
+      "rigid": 0.76930851,
+      "dtw": 0.15231889,
+      "candidates": 96,
+      "first": 17344,
+      "second": 20352,
+      "offsets": [
+        [
+          0,
+          52
+        ],
+        [
+          767,
+          -28
+        ]
+      ]
+    },
+    {
+      "source": "1502",
+      "kind": "97",
+      "input_sha256": "7cce6192daa6bd3c470a87bb01d480ddcede317868dec1a7aefeb654bb3f6c88",
+      "rigid": 0.88290881,
+      "dtw": 0.04103462,
+      "candidates": 96,
+      "first": 2624,
+      "second": 4416,
+      "offsets": [
+        [
+          0,
+          -6
+        ],
+        [
+          767,
+          -29
+        ]
+      ]
+    },
+    {
+      "source": "1502",
+      "kind": "103",
+      "input_sha256": "5121f23bc55498a43a2eed1d98897ada18e289424984e2ec46d5818c08dc7c5c",
+      "rigid": 0.81568168,
+      "dtw": 0.03991105,
+      "candidates": 96,
+      "first": 2624,
+      "second": 4416,
+      "offsets": [
+        [
+          0,
+          -6
+        ],
+        [
+          767,
+          16
+        ]
+      ]
+    },
+    {
+      "source": "1502",
+      "kind": "106",
+      "input_sha256": "0fed8bcd00b9cd257cbdc36e1f570a11f74e34bd26fed6c8f948b3ff0bad63cd",
+      "rigid": 0.90213187,
+      "dtw": 0.04107138,
+      "candidates": 96,
+      "first": 2624,
+      "second": 4448,
+      "offsets": [
+        [
+          0,
+          -38
+        ],
+        [
+          767,
+          6
+        ]
+      ]
+    },
+    {
+      "source": "2072",
+      "kind": "natural",
+      "input_sha256": "18f9de348658f60af424ff2f7180f7d0b80eb65c56f45c2716f372b09438cded",
+      "rigid": 0.43818743,
+      "dtw": 0.04569111,
+      "candidates": 96,
+      "first": 24544,
+      "second": 28064,
+      "offsets": [
+        [
+          0,
+          -23
+        ],
+        [
+          767,
+          -23
+        ]
+      ]
+    },
+    {
+      "source": "2072",
+      "kind": "97",
+      "input_sha256": "ca0a350c13a13f5417add096c87396aed6432a9f2e08ab1694dbc385409dfc48",
+      "rigid": 0.58513355,
+      "dtw": 0.01752907,
+      "candidates": 96,
+      "first": 27424,
+      "second": 29184,
+      "offsets": [
+        [
+          0,
+          23
+        ],
+        [
+          767,
+          0
+        ]
+      ]
+    },
+    {
+      "source": "2072",
+      "kind": "103",
+      "input_sha256": "5160d3cca95ccfbffb4c4ee44c57776362bcfc67c8ea95acd5efc10413a309ad",
+      "rigid": 0.58513355,
+      "dtw": 0.01541512,
+      "candidates": 96,
+      "first": 28128,
+      "second": 29920,
+      "offsets": [
+        [
+          0,
+          16
+        ],
+        [
+          767,
+          39
+        ]
+      ]
+    },
+    {
+      "source": "2072",
+      "kind": "106",
+      "input_sha256": "920d35a5d893c685405b44d5b8b3d7a97d079bb86b407e90fea2790ec9403c07",
+      "rigid": 0.58513355,
+      "dtw": 0.0181102,
+      "candidates": 96,
+      "first": 27776,
+      "second": 29632,
+      "offsets": [
+        [
+          0,
+          -46
+        ],
+        [
+          767,
+          -1
+        ]
+      ]
+    },
+    {
+      "source": "2966",
+      "kind": "natural",
+      "input_sha256": "7c9d39159d1d072b220b99e8bef352ed75193ea9f30cfd3523a037facf0f1d75",
+      "rigid": 0.94061609,
+      "dtw": 0.12523402,
+      "candidates": 96,
+      "first": 15264,
+      "second": 16192,
+      "offsets": [
+        [
+          0,
+          53
+        ],
+        [
+          767,
+          37
+        ]
+      ]
+    },
+    {
+      "source": "2966",
+      "kind": "97",
+      "input_sha256": "b2d3d7a7204acd830464afe0817cd219178fe4895331a5fefbaf1ae06b8565c0",
+      "rigid": 0.67374527,
+      "dtw": 0.02821955,
+      "candidates": 96,
+      "first": 1888,
+      "second": 3648,
+      "offsets": [
+        [
+          0,
+          2
+        ],
+        [
+          767,
+          -21
+        ]
+      ]
+    },
+    {
+      "source": "2966",
+      "kind": "103",
+      "input_sha256": "6cfdde2334950aae9bff0963d0a355846f2986347a31b8ff4f76f991593a54b3",
+      "rigid": 0.56830532,
+      "dtw": 0.03173773,
+      "candidates": 96,
+      "first": 1856,
+      "second": 3680,
+      "offsets": [
+        [
+          0,
+          -16
+        ],
+        [
+          767,
+          6
+        ]
+      ]
+    },
+    {
+      "source": "2966",
+      "kind": "106",
+      "input_sha256": "25f990b88a006389fc76ea25b48a8118c52f92b029567ddb7dd9df139e3a0d23",
+      "rigid": 0.94295911,
+      "dtw": 0.03147794,
+      "candidates": 96,
+      "first": 1888,
+      "second": 3744,
+      "offsets": [
+        [
+          0,
+          -25
+        ],
+        [
+          767,
+          21
+        ]
+      ]
+    },
+    {
+      "source": "4268",
+      "kind": "natural",
+      "input_sha256": "57dc9362920f5ad36b3a7aeb1d7f3395f34e4e18a4e2230d857fbc2005fd7ed4",
+      "rigid": 0.39591684,
+      "dtw": 0.07926208,
+      "candidates": 96,
+      "first": 5152,
+      "second": 7648,
+      "offsets": [
+        [
+          0,
+          -7
+        ],
+        [
+          767,
+          -5
+        ]
+      ]
+    },
+    {
+      "source": "4268",
+      "kind": "97",
+      "input_sha256": "7d4d9a2e62eb1ddd5f162e1447160a63db3d0c35ad2e9c585223d1fbdecfc7c7",
+      "rigid": 0.77726389,
+      "dtw": 0.15180497,
+      "candidates": 96,
+      "first": 78176,
+      "second": 83680,
+      "offsets": [
+        [
+          0,
+          -39
+        ],
+        [
+          767,
+          -26
+        ]
+      ]
+    },
+    {
+      "source": "4268",
+      "kind": "103",
+      "input_sha256": "961bcb4eded00a1ddfa021f10316f9633d89d9bb5e92bc8427edb208465c7971",
+      "rigid": 0.6178217,
+      "dtw": 0.03200419,
+      "candidates": 96,
+      "first": 30912,
+      "second": 32736,
+      "offsets": [
+        [
+          0,
+          -16
+        ],
+        [
+          767,
+          7
+        ]
+      ]
+    },
+    {
+      "source": "4268",
+      "kind": "106",
+      "input_sha256": "e44fb837c452e9a31d01712df2065133655cc32a03fb5bb222e8239dedfd747b",
+      "rigid": 1.02368131,
+      "dtw": 0.14852588,
+      "candidates": 96,
+      "first": 78304,
+      "second": 83808,
+      "offsets": [
+        [
+          0,
+          -39
+        ],
+        [
+          767,
+          -25
+        ]
+      ]
+    },
+    {
+      "source": "5137",
+      "kind": "natural",
+      "input_sha256": "5bece0d863dc183b07e44d0aa6d29b37b062f55fa70972fbdba33861633d9dec",
+      "rigid": 0.5741809,
+      "dtw": 0.08142387,
+      "candidates": 96,
+      "first": 21088,
+      "second": 24256,
+      "offsets": [
+        [
+          0,
+          4
+        ],
+        [
+          767,
+          -2
+        ]
+      ]
+    },
+    {
+      "source": "5137",
+      "kind": "97",
+      "input_sha256": "73bbad2725984bc42fbe2c6fab6e2844c8198984eefa0b9f9ea81f21d3cca3bd",
+      "rigid": 0.59407687,
+      "dtw": 0.02052648,
+      "candidates": 96,
+      "first": 2048,
+      "second": 3808,
+      "offsets": [
+        [
+          0,
+          24
+        ],
+        [
+          767,
+          6
+        ]
+      ]
+    },
+    {
+      "source": "5137",
+      "kind": "103",
+      "input_sha256": "4e3dbcd64518db8a55fee91351d09394c771fef3a968bb554c0dd00b8d89eda1",
+      "rigid": 0.5876501,
+      "dtw": 0.07484925,
+      "candidates": 96,
+      "first": 2144,
+      "second": 3936,
+      "offsets": [
+        [
+          0,
+          -6
+        ],
+        [
+          767,
+          16
+        ]
+      ]
+    },
+    {
+      "source": "5137",
+      "kind": "106",
+      "input_sha256": "f69580203e8357d5baf5553e7f6287afaffa8c05aaa04acf9e05312a7c14d846",
+      "rigid": 0.50148184,
+      "dtw": 0.04341547,
+      "candidates": 96,
+      "first": 2080,
+      "second": 3904,
+      "offsets": [
+        [
+          0,
+          -37
+        ],
+        [
+          767,
+          2
+        ]
+      ]
+    }
+  ]
+}

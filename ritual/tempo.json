@@ -1,0 +1,609 @@
+{
+  "summary": {
+    "code": "fd14b1ac630d11e7bdf330898d59309998cc121dddc816343e88e0a8c8517da3",
+    "prior": "0748cde91ac58226d834e576bc043b75989d97b5bacbf187712af159f816f724",
+    "groups": {
+      "97": {
+        "n": 8,
+        "rigid": 2,
+        "first": 6,
+        "strict": 4
+      },
+      "103": {
+        "n": 8,
+        "rigid": 4,
+        "first": 5,
+        "strict": 4
+      },
+      "106": {
+        "n": 8,
+        "rigid": 2,
+        "first": 5,
+        "strict": 3
+      }
+    }
+  },
+  "rows": [
+    {
+      "source": "119",
+      "kind": "97",
+      "rigid": 0.30471995,
+      "dtw": 0.03587101,
+      "candidates": 96,
+      "first": 7904,
+      "second": 9664,
+      "offsets": [
+        [
+          0,
+          -1
+        ],
+        [
+          767,
+          -1
+        ]
+      ],
+      "input_sha256": "188edb82157e349606c41c041d9692f6777990d6026cb410b91a3d04d861a55d",
+      "source_start": 30080,
+      "copy_samples": 5960,
+      "overlap": 1.0,
+      "resample_overlap": 1.0
+    },
+    {
+      "source": "119",
+      "kind": "103",
+      "rigid": 0.02296557,
+      "dtw": 0.02167559,
+      "candidates": 96,
+      "first": 7520,
+      "second": 9312,
+      "offsets": [
+        [
+          0,
+          -12
+        ],
+        [
+          767,
+          -13
+        ]
+      ],
+      "input_sha256": "1fcb78ede1f8ab7ca1530df754fef8c17079d615d0f388e2654a7096eb525bde",
+      "source_start": 30080,
+      "copy_samples": 6328,
+      "overlap": 0.99316,
+      "resample_overlap": 1.0
+    },
+    {
+      "source": "119",
+      "kind": "106",
+      "rigid": 0.10928108,
+      "dtw": 0.05509632,
+      "candidates": 96,
+      "first": 8160,
+      "second": 9984,
+      "offsets": [
+        [
+          0,
+          -30
+        ],
+        [
+          767,
+          13
+        ]
+      ],
+      "input_sha256": "13e9e11513c01e59cc20e9e9c59a13b1721b650a15c247ccf9c0f04247a72860",
+      "source_start": 30080,
+      "copy_samples": 6513,
+      "overlap": 1.0,
+      "resample_overlap": 1.0
+    },
+    {
+      "source": "488",
+      "kind": "97",
+      "rigid": 0.16819802,
+      "dtw": 0.15170871,
+      "candidates": 96,
+      "first": 47584,
+      "second": 51584,
+      "offsets": [
+        [
+          0,
+          25
+        ],
+        [
+          767,
+          -28
+        ]
+      ],
+      "input_sha256": "72c11af04c021fb8141868b2e6b0421abf1dbae678bb9a60f88d71acfc01acfe",
+      "source_start": 27840,
+      "copy_samples": 5960,
+      "overlap": 0.0,
+      "resample_overlap": 0.0
+    },
+    {
+      "source": "488",
+      "kind": "103",
+      "rigid": 0.31937106,
+      "dtw": 0.11460785,
+      "candidates": 96,
+      "first": 7072,
+      "second": 8864,
+      "offsets": [
+        [
+          0,
+          -12
+        ],
+        [
+          767,
+          -19
+        ]
+      ],
+      "input_sha256": "ff4dfd7ee7f62fcf48980c115494f29c2c666be995af958017898167149dd5be",
+      "source_start": 27840,
+      "copy_samples": 6328,
+      "overlap": 1.0,
+      "resample_overlap": 0.0
+    },
+    {
+      "source": "488",
+      "kind": "106",
+      "rigid": 0.31917694,
+      "dtw": 0.1595759,
+      "candidates": 96,
+      "first": 47744,
+      "second": 51744,
+      "offsets": [
+        [
+          0,
+          24
+        ],
+        [
+          767,
+          -39
+        ]
+      ],
+      "input_sha256": "394eb09a339c46373247c13f3c006348948012bde0a8d6fdf32523bb0b588326",
+      "source_start": 27840,
+      "copy_samples": 6513,
+      "overlap": 0.0,
+      "resample_overlap": 0.0
+    },
+    {
+      "source": "668",
+      "kind": "97",
+      "rigid": 0.02581843,
+      "dtw": 0.0247591,
+      "candidates": 96,
+      "first": 20928,
+      "second": 22688,
+      "offsets": [
+        [
+          0,
+          11
+        ],
+        [
+          767,
+          8
+        ]
+      ],
+      "input_sha256": "4fffcdeddc0edd23f897b093ad6e2b985d949b7bd32007744d895bb5b08319f9",
+      "source_start": 80640,
+      "copy_samples": 5960,
+      "overlap": 0.96242,
+      "resample_overlap": 0.95833
+    },
+    {
+      "source": "668",
+      "kind": "103",
+      "rigid": 0.00535194,
+      "dtw": 0.00526514,
+      "candidates": 96,
+      "first": 20896,
+      "second": 22688,
+      "offsets": [
+        [
+          0,
+          11
+        ],
+        [
+          767,
+          11
+        ]
+      ],
+      "input_sha256": "133f78de5780482175d455ec128b488f2b7225630509f0f869b01f2062f3ef46",
+      "source_start": 80640,
+      "copy_samples": 6328,
+      "overlap": 1.0,
+      "resample_overlap": 0.99968
+    },
+    {
+      "source": "668",
+      "kind": "106",
+      "rigid": 0.03619904,
+      "dtw": 0.03062361,
+      "candidates": 96,
+      "first": 20896,
+      "second": 22720,
+      "offsets": [
+        [
+          0,
+          -4
+        ],
+        [
+          767,
+          -5
+        ]
+      ],
+      "input_sha256": "f17dd9990a07e0aef0476b79fcedfde52c816b7bceaea2380141f89fa177e908",
+      "source_start": 80640,
+      "copy_samples": 6513,
+      "overlap": 1.0,
+      "resample_overlap": 0.95833
+    },
+    {
+      "source": "1502",
+      "kind": "97",
+      "rigid": 0.55005671,
+      "dtw": 0.0663335,
+      "candidates": 96,
+      "first": 2656,
+      "second": 4448,
+      "offsets": [
+        [
+          0,
+          1
+        ],
+        [
+          767,
+          -20
+        ]
+      ],
+      "input_sha256": "7ff1b41001f1df03960f828d2868d055d09a2fb84226b1e5bc16fcf5214a7f81",
+      "source_start": 10560,
+      "copy_samples": 5960,
+      "overlap": 1.0,
+      "resample_overlap": 0.97917
+    },
+    {
+      "source": "1502",
+      "kind": "103",
+      "rigid": 0.26546373,
+      "dtw": 0.08052603,
+      "candidates": 96,
+      "first": 2624,
+      "second": 4416,
+      "offsets": [
+        [
+          0,
+          6
+        ],
+        [
+          767,
+          -21
+        ]
+      ],
+      "input_sha256": "cdd771df009daf53b08440c0e070cc8f62b98dd48fccf780b15fb499ee681772",
+      "source_start": 10560,
+      "copy_samples": 6328,
+      "overlap": 0.97917,
+      "resample_overlap": 0.97917
+    },
+    {
+      "source": "1502",
+      "kind": "106",
+      "rigid": 0.41877769,
+      "dtw": 0.05506704,
+      "candidates": 96,
+      "first": 2624,
+      "second": 4416,
+      "offsets": [
+        [
+          0,
+          11
+        ],
+        [
+          767,
+          16
+        ]
+      ],
+      "input_sha256": "07aa00aa6671d7c8521157eb2645989db232246eaf1002d71ddbb9e322b9571a",
+      "source_start": 10560,
+      "copy_samples": 6513,
+      "overlap": 0.97917,
+      "resample_overlap": 0.97917
+    },
+    {
+      "source": "2072",
+      "kind": "97",
+      "rigid": 0.03359081,
+      "dtw": 0.02231762,
+      "candidates": 96,
+      "first": 27872,
+      "second": 29632,
+      "offsets": [
+        [
+          0,
+          34
+        ],
+        [
+          767,
+          -3
+        ]
+      ],
+      "input_sha256": "2c513d637a7796158b5a268da9f11271b7e178f7d48c2605a52b5c5af5bc815f",
+      "source_start": 109440,
+      "copy_samples": 5960,
+      "overlap": 1.0,
+      "resample_overlap": 1.0
+    },
+    {
+      "source": "2072",
+      "kind": "103",
+      "rigid": 0.00954031,
+      "dtw": 0.00932579,
+      "candidates": 96,
+      "first": 27360,
+      "second": 29152,
+      "offsets": [
+        [
+          0,
+          -11
+        ],
+        [
+          767,
+          -13
+        ]
+      ],
+      "input_sha256": "7c09e7f7471a2cdab40c8506b9387996e91f7ff77892bda429fc8c72b184f02b",
+      "source_start": 109440,
+      "copy_samples": 6328,
+      "overlap": 0.99445,
+      "resample_overlap": 1.0
+    },
+    {
+      "source": "2072",
+      "kind": "106",
+      "rigid": 0.01595649,
+      "dtw": 0.01467316,
+      "candidates": 96,
+      "first": 27584,
+      "second": 29376,
+      "offsets": [
+        [
+          0,
+          11
+        ],
+        [
+          767,
+          11
+        ]
+      ],
+      "input_sha256": "de33b3655730867447225215e79acb2dc37571477e69e0cd470f8c242c7d107b",
+      "source_start": 109440,
+      "copy_samples": 6513,
+      "overlap": 1.0,
+      "resample_overlap": 1.0
+    },
+    {
+      "source": "2966",
+      "kind": "97",
+      "rigid": 0.14969398,
+      "dtw": 0.07728708,
+      "candidates": 96,
+      "first": 1760,
+      "second": 3552,
+      "offsets": [
+        [
+          0,
+          -1
+        ],
+        [
+          767,
+          -2
+        ]
+      ],
+      "input_sha256": "7eed7fe3813893dbbb3b66749ca25ed8fe84071aff2b438a20ae17018e012682",
+      "source_start": 4480,
+      "copy_samples": 5960,
+      "overlap": 1.0,
+      "resample_overlap": 1.0
+    },
+    {
+      "source": "2966",
+      "kind": "103",
+      "rigid": 0.08515214,
+      "dtw": 0.06805317,
+      "candidates": 96,
+      "first": 1888,
+      "second": 3680,
+      "offsets": [
+        [
+          0,
+          -10
+        ],
+        [
+          767,
+          -13
+        ]
+      ],
+      "input_sha256": "4c78dad0a6d92f7115ba3d784adfb79665948ad91033dd362908c8ce3c14f304",
+      "source_start": 4480,
+      "copy_samples": 6328,
+      "overlap": 1.0,
+      "resample_overlap": 1.0
+    },
+    {
+      "source": "2966",
+      "kind": "106",
+      "rigid": 0.21505788,
+      "dtw": 0.12300743,
+      "candidates": 96,
+      "first": 17152,
+      "second": 18080,
+      "offsets": [
+        [
+          0,
+          50
+        ],
+        [
+          767,
+          29
+        ]
+      ],
+      "input_sha256": "f29a1d7219f6ca92120f386b5bc80845b4c65e8ad64f5414bcba8c440b3cd796",
+      "source_start": 4480,
+      "copy_samples": 6513,
+      "overlap": 0.0,
+      "resample_overlap": 1.0
+    },
+    {
+      "source": "4268",
+      "kind": "97",
+      "rigid": 0.5481476,
+      "dtw": 0.04512825,
+      "candidates": 96,
+      "first": 30880,
+      "second": 32640,
+      "offsets": [
+        [
+          0,
+          10
+        ],
+        [
+          767,
+          20
+        ]
+      ],
+      "input_sha256": "3653c992500018d3c46037758610ca9830af87a47dbaf10df09ce0a2da9163d4",
+      "source_start": 120640,
+      "copy_samples": 5960,
+      "overlap": 1.0,
+      "resample_overlap": 0.0
+    },
+    {
+      "source": "4268",
+      "kind": "103",
+      "rigid": 0.78199387,
+      "dtw": 0.15122445,
+      "candidates": 96,
+      "first": 78240,
+      "second": 83744,
+      "offsets": [
+        [
+          0,
+          -40
+        ],
+        [
+          767,
+          -26
+        ]
+      ],
+      "input_sha256": "6f0869a1faa11e8ab2dec3164d188d61549c2ff9adaa025fc261e2d373873b34",
+      "source_start": 120640,
+      "copy_samples": 6328,
+      "overlap": 0.0,
+      "resample_overlap": 1.0
+    },
+    {
+      "source": "4268",
+      "kind": "106",
+      "rigid": 1.02368131,
+      "dtw": 0.14852588,
+      "candidates": 96,
+      "first": 78304,
+      "second": 83808,
+      "offsets": [
+        [
+          0,
+          -39
+        ],
+        [
+          767,
+          -25
+        ]
+      ],
+      "input_sha256": "09a1c33c001c292cd249ab09799793350fffd4b455a5c9d0d7ad3692eb8b9374",
+      "source_start": 120640,
+      "copy_samples": 6513,
+      "overlap": 0.0,
+      "resample_overlap": 0.0
+    },
+    {
+      "source": "5137",
+      "kind": "97",
+      "rigid": 0.12611693,
+      "dtw": 0.08305659,
+      "candidates": 96,
+      "first": 22816,
+      "second": 25984,
+      "offsets": [
+        [
+          0,
+          12
+        ],
+        [
+          767,
+          2
+        ]
+      ],
+      "input_sha256": "1ba6167521719b3bf6b5dc75e41dcb54fe0d878de40cd6834b875672c371c0df",
+      "source_start": 8640,
+      "copy_samples": 5960,
+      "overlap": 0.0,
+      "resample_overlap": 0.849
+    },
+    {
+      "source": "5137",
+      "kind": "103",
+      "rigid": 0.02044232,
+      "dtw": 0.01998493,
+      "candidates": 96,
+      "first": 1920,
+      "second": 3712,
+      "offsets": [
+        [
+          0,
+          -13
+        ],
+        [
+          767,
+          -13
+        ]
+      ],
+      "input_sha256": "235edb1822bf84d5d769e426f6643c23ed3de1b8ef8de4e5d6a2a71bb97cb27d",
+      "source_start": 8640,
+      "copy_samples": 6328,
+      "overlap": 0.67936,
+      "resample_overlap": 0.97917
+    },
+    {
+      "source": "5137",
+      "kind": "106",
+      "rigid": 0.1446078,
+      "dtw": 0.04953645,
+      "candidates": 96,
+      "first": 2496,
+      "second": 4320,
+      "offsets": [
+        [
+          0,
+          -52
+        ],
+        [
+          767,
+          -13
+        ]
+      ],
+      "input_sha256": "b53135438cc78bc5f65e671c3f804ce05ce2a2581ef65906e8cc496796cae32b",
+      "source_start": 8640,
+      "copy_samples": 6513,
+      "overlap": 1.0,
+      "resample_overlap": 0.89583
+    }
+  ],
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 0, 0",
+  "torch": "2.12.0.dev20260408+cu128",
+  "cuda": "12.8",
+  "peak_allocated_bytes": 193224704,
+  "ffmpeg": "ffmpeg version 8.1.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+}

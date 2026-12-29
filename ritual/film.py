@@ -41,6 +41,22 @@ events=[]
 audio=[]
 samples=[]
 human=build()
+warped=read(HERE/"warp.json")["test"]
+check=read(HERE/"warp_check.json")["summary"]
+tempo=read(HERE/"tempo.json")["summary"]
+assert warped["baseline"]==sha(HERE/"blind.json")
+assert check["first_run"]==sha(HERE/"warp.json") and check["cut"]==.055
+assert tempo["prior"]==sha(HERE/"warp_check.json")
+example_path=next(r for r in warped["rows"] if "path" in r)
+assert example_path["input_sha256"]==human["human_stretch"][0]["input_sha256"]
+assert example_path["dtw"]<=check["cut"]<example_path["rigid"]
+assert human["human_false"][0]["dtw"]<=check["cut"]
+dev,fresh=check["development"],check["follow_up"]
+assert dev["stretch_retry"]["first"]==dev["stretch_retry"]["strict"]==11
+assert dev["natural_repeat"]["first"]==3 and dev["natural_repeat"]["strict"]==0
+assert dev["edited_distinct"]["strict"]==0 and fresh["natural"]["strict"]==1
+assert sum(fresh[k]["strict"] for k in ("97","103","106"))==18
+assert [sum(v[k] for v in tempo["groups"].values()) for k in ("n","rigid","strict")]==[24,8,11]
 assert DATA["counts"]["natural_repeat"]=={"review":0,"pass":8}
 assert DATA["counts"]["exact_retry"]["review"]==DATA["counts"]["gain_noise_retry"]["review"]==11
 assert DATA["counts"]["edited_distinct"]["pass"]==6 and DATA["counts"]["stretch_retry"]["pass"]==11
@@ -404,26 +420,104 @@ def envelope(key):
     return np.array([s.max() for s in np.array_split(signal,216)])/signal.max()
 
 
+def warp_panel(d,elapsed):
+    heading(d,"A copy slips out of sync","Gītā 4.40   /   Measured alignment of 192 ms of speech   /   Slowed down for display")
+    txt(d,82,381,"Extra delay within the match (ms)",35,WHITE,SEMI)
+    for j in (0,2,4,6):
+        y=754-j*52
+        line(d,154,y,1190,y,GOLD if not j else EDGE,3)
+        txt(d,121,y,j,30,SUB,MONO,65,"rm")
+    for j in range(5):
+        x=154+j*259
+        txt(d,x,801,f"{j*48}",31,SUB,MONO,95,"mm")
+    txt(d,675,859,"Time in the original excerpt (ms)",31,SUB,SEMI,850,"mm")
+    path=example_path["path"]
+    end=next(e-s for s,e,k in events if k=="dtw_path")
+    t=min(1,elapsed/(end*.8))
+    points=[(154+i*1036/768,754-offset*13) for i,offset in path if i<=767*t]
+    if len(points)>1:
+        d.line(points,fill=A,width=6)
+    x,y=points[-1]
+    d.ellipse((x-10,y-10,x+10,y+10),fill=A)
+    txt(d,1307,385,"Match cost",36,WHITE,BOLD)
+    for i,(name,score,color) in enumerate([("Fixed delay",example_path["rigid"],GOLD),
+                                           ("Time warping",example_path["dtw"],A)]):
+        y=474+i*143
+        txt(d,1307,y,name,33,color,SEMI)
+        txt(d,1307,y+59,f"{score:.4f}",55,WHITE,MONO)
+    line(d,1307,746,1826,746)
+    txt(d,1307,801,"Lower = closer match",34,SUB)
+    txt(d,1307,859,"Review at 0.055 or less",32,A)
+
+
+def warp_counts(d,key):
+    if key=="dtw_rates":
+        title="Which clips triggered review?"
+        note="Development set   /   We chose the 0.055 cutoff after seeing these scores."
+        table=dev
+        columns=[("rigid","Fixed  0.055"),("first","DTW  0.080"),("strict","DTW  0.055")]
+        rows=[("stretch_retry","3% longer copy"),("natural_repeat","Natural repetition"),
+              ("edited_distinct","Two distinct recordings"),("intentional_copy","Deliberate identical copy")]
+    else:
+        pitch=key=="dtw_tempo"
+        title="Keep the pitch, change the tempo" if pitch else "A stricter test on eight new readings"
+        note=("Pitch preservation enabled" if pitch else "Resampling changes pitch too") + "   /   384 ms excerpts   /   Review cutoff fixed at 0.055"
+        table=tempo["groups"] if pitch else fresh
+        columns=[("rigid","Fixed delay"),("strict","Time warping")]
+        rows=[("97","3% shorter copy"),("103","3% longer copy"),("106","6% longer copy")]
+        if pitch:
+            table={**table,"total":{k:sum(g[k] for g in table.values()) for k in ("n","rigid","strict")}}
+            rows.append(("total","All edited clips"))
+        else:
+            rows.append(("natural","Untouched readings"))
+    heading(d,title,note)
+    txt(d,82,378,"Clips sent to review",38,SUB,SEMI)
+    for i,(_,label) in enumerate(columns):
+        txt(d,1815-390*(len(columns)-1-i),378,label,34,SUB,SEMI,360,"rm")
+    for j,(kind,label) in enumerate(rows):
+        y=474+106*j
+        line(d,82,y-53,1837,y-53)
+        txt(d,82,y,label,41,WHITE,SEMI,830)
+        for i,(method,_) in enumerate(columns):
+            x=1815-390*(len(columns)-1-i)
+            value=table[kind][method]
+            intended=kind in ("natural_repeat","natural","edited_distinct","intentional_copy")
+            col=(ALERT if value else A) if intended else (A if method=="strict" else WHITE)
+            txt(d,x,y,f"{value} / {table[kind]['n']}",44,col,MONO,295,"rm")
+    txt(d,82,871,"A flag on an untouched reading is a false alarm. No audio is deleted.",31,SUB)
+
+
 def blind_panel(im,d,key,elapsed):
     if key=="blind_intro":
         heading(d,"Did the reader say it twice?","A Sanskrit listening test    /    No transcript, positions or message IDs")
         hindi(im,82,446,"विनश्यति विनश्यति",108,GOLD,1450)
-        txt(d,83,602,"Human repetition or a copied sound?",51,WHITE,SEMI)
+        txt(d,83,602,"Can time warping catch a slower copy?",51,WHITE,SEMI)
         draw_wave(d,envelope("human_retry"),86,769,1728,188,A,.5)
     elif key in human:
         row,signal=human[key]
         _,src,title,term,_=EXAMPLES[key]
-        edited=key=="human_retry"
+        edited=key in ("human_retry","human_stretch")
+        dtw=key in ("human_stretch","human_false")
         heading(d,title,("Edited retry   /   " if edited else "Human reading   /   ")+
                 "Su-śrotā   /   Prathosh A P, IISc   /   CC BY 4.0   /   train "+src)
         u=min(1,max(0,(elapsed-.35)*SR/len(signal)))
         hindi(im,85,435,term,76,GOLD,1070)
-        col=ALERT if edited else A
-        txt(d,1835,436,"REVIEW" if edited else "PASS",49,col,BOLD,425,"rm")
+        col=ALERT if edited or dtw else A
+        outcome="FALSE ALARM" if key=="human_false" else "DTW REVIEW" if dtw else "REVIEW" if edited else "PASS"
+        txt(d,1835,436,outcome,49,col,BOLD,425,"rm")
         draw_wave(d,envelope(key),86,630,1728,250,col,u)
         line(d,85+1728*u,490,85+1728*u,774,WHITE,3)
         txt(d,82,838,f"{u*len(signal)/SR:.1f} / {len(signal)/SR:.1f} s",35,WHITE,MONO)
-        txt(d,1838,837,f"Whole clip   /   strongest match {row['peak']:.4f}   /   review at 0.995",34,SUB,SEMI,1300,"rm")
+        if dtw:
+            r=example_path if edited else row
+            explanation=f"Fixed cost {r['rigid']:.4f}   /   DTW cost {r['dtw']:.4f}   /   review at 0.055 or less"
+        else:
+            explanation=f"Whole clip   /   strongest match {row['peak']:.4f}   /   review at 0.995"
+        txt(d,1838,837,explanation,34,SUB,SEMI,1300,"rm")
+    elif key=="dtw_path":
+        warp_panel(d,elapsed)
+    elif key in ("dtw_rates","dtw_check","dtw_tempo"):
+        warp_counts(d,key)
     elif key=="blind_source":
         heading(d,"Which verse did we hear?","Two independent readings from the Su-śrotā speech corpus")
         for i,(text_,desc,col) in enumerate([
@@ -545,7 +639,7 @@ def render():
         d=ImageDraw.Draw(im)
         blind_panel(im,d,"blind_intro",0)
         d.polygon([(87,964),(87,1024),(134,994)],fill=GOLD)
-        txt(d,176,990,"Watch the narrated experiment",44,WHITE,BOLD)
+        txt(d,176,990,"Hear the time-warping test",44,WHITE,BOLD)
         txt(d,1828,990,f"{frames//F//60}:{frames//F%60:02}    /    English captions",36,SUB,SEMI,620,"rm")
         im.resize((1280,720),Image.Resampling.LANCZOS).save(D/"ritual-preview.png")
     if "--preview" in sys.argv:
@@ -564,7 +658,7 @@ def render():
             t=k/F
             a,b,name=next(q for q in events if q[0]<=t<q[1])
             # Draw the moving scheduler at full frame rate.
-            state=(name,round(t*F) if name in ("clock","notice","later","arrival",*sounds,*human)
+            state=(name,round(t*F) if name in ("clock","notice","later","arrival","dtw_path",*sounds,*human)
                    else int(t*8))
             if state!=last:
                 pixels=frame(k).tobytes()

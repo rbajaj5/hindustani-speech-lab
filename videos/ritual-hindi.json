@@ -64,217 +64,273 @@
   },
   {
     "start": 88.208,
-    "end": 98.576,
-    "key": "blind_words",
-    "caption": "We also joined separate recordings of the target word. All six edits passed. Those are constructed examples, not a speaker saying both words in the original verse.",
+    "end": 96.23,
+    "key": "dtw_audio",
+    "caption": "Listen again. This time, we made the second copy three percent longer. That also lowered its pitch. The original detector let it through.",
     "source": "Kokoro"
   },
   {
-    "start": 99.346,
-    "end": 110.845,
+    "start": 97.0,
+    "end": 105.482,
+    "key": "human_stretch",
+    "caption": "[Edited replay] vinaśyati • second copy 3% longer",
+    "source": "Su-srota train 662"
+  },
+  {
+    "start": 106.252,
+    "end": 118.434,
+    "key": "dtw_path",
+    "caption": "Watch the green line. The two sounds drift almost six milliseconds apart in less than a fifth of a second. Dynamic time warping follows the drift instead of insisting on one fixed delay.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 119.204,
+    "end": 131.577,
+    "key": "dtw_rates",
+    "caption": "Warping caught all eleven stretched copies, but it flagged three natural readings too. We tightened the cutoff after seeing these results. That cleared the false alarms here. Would it travel to new recordings?",
+    "source": "Kokoro"
+  },
+  {
+    "start": 132.347,
+    "end": 145.126,
+    "key": "dtw_check",
+    "caption": "We froze the rule and tested eight more readings. We changed the length of a short excerpt and inserted it back into each recording. The queue flagged eighteen of twenty four edits, and one untouched reading.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 145.896,
+    "end": 151.933,
+    "key": "dtw_false",
+    "caption": "Here is that false alarm. Listen for the repeated words at the end. We added nothing to this recording.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 152.703,
+    "end": 159.933,
+    "key": "human_false",
+    "caption": "[Human reading] yuge yuge • no inserted copy",
+    "source": "Su-srota train 2072"
+  },
+  {
+    "start": 160.703,
+    "end": 173.482,
+    "key": "dtw_tempo",
+    "caption": "What if the pitch stays the same? On the same excerpts, the fixed delay test flagged eight edits, and time warping flagged eleven. It still missed thirteen. A flag asks for review. It never erases speech.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 174.252,
+    "end": 186.156,
+    "key": "blind_words",
+    "caption": "We also joined separate recordings of the target word. With the stricter cutoff, all six edits passed. Those are constructed examples, not a speaker saying both words in the original verse.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 186.926,
+    "end": 198.424,
     "key": "blind_limit",
     "caption": "Now imagine an editor intentionally pastes the same recording twice. The samples are identical to a network retry. Without any other evidence, the queue cannot tell those stories apart.",
     "source": "Kokoro"
   },
   {
-    "start": 111.615,
-    "end": 119.103,
+    "start": 199.194,
+    "end": 206.682,
     "key": "blind_bridge",
     "caption": "So the queue can ask for review, but it cannot prove intent from audio alone. Here is how the question came up in the first place.",
     "source": "Kokoro"
   },
   {
-    "start": 119.873,
-    "end": 129.622,
+    "start": 207.452,
+    "end": 217.202,
     "key": "opening",
     "caption": "A teacher explains how to prepare a lamp for a household ritual. The translator turns the lamp into a person named Deepak. Can a smarter playback queue fix that?",
     "source": "Kokoro"
   },
   {
-    "start": 130.392,
-    "end": 141.635,
+    "start": 217.972,
+    "end": 229.214,
     "key": "source",
     "caption": "We studied sixteen short passages from four recorded Hindi lectures by two teachers. These are explanations of ritual and symbolism, not recordings of a live ceremony.",
     "source": "Kokoro"
   },
   {
-    "start": 142.405,
-    "end": 150.874,
+    "start": 229.984,
+    "end": 238.454,
     "key": "lamp",
     "caption": "In the first example, the speaker asks the listener to take a plate. The English output addresses Deepak and says the plate has already been taken.",
     "source": "Kokoro"
   },
   {
-    "start": 151.644,
-    "end": 162.226,
+    "start": 239.224,
+    "end": 249.805,
     "key": "lamp2",
     "caption": "The next passage asks for twenty four recitations. The model keeps the number but turns an instruction into a report. A number alone cannot tell us if the meaning survived.",
     "source": "Kokoro"
   },
   {
-    "start": 162.996,
-    "end": 172.702,
+    "start": 250.575,
+    "end": 260.282,
     "key": "gayatri",
     "caption": "Here is the verse the teacher names. It asks for guidance for our thoughts. The lamp and the count of twenty four come from the Hindi instructions, not from the verse.",
     "source": "Kokoro"
   },
   {
-    "start": 173.472,
-    "end": 184.096,
+    "start": 261.052,
+    "end": 271.676,
     "key": "verse",
     "caption": "Now compare a different Sanskrit text, outside our recordings. Just as a lamp's light disappears when the lamp goes out, the activity of a sense ceases when it loses its source.",
     "source": "Kokoro"
   },
   {
-    "start": 184.866,
-    "end": 195.341,
+    "start": 272.446,
+    "end": 282.92,
     "key": "grammar",
     "caption": "Look at the two identical words. The first tells us when the lamp goes out. The second tells us what happens to its light. Removing a supposed duplicate would break the sentence.",
     "source": "Kokoro"
   },
   {
-    "start": 196.111,
-    "end": 207.887,
+    "start": 283.69,
+    "end": 295.466,
     "key": "packets",
     "caption": "Can we tell real repetition from a network retry? We sent the very same synthetic sound twice in both tests. First, listen to the queue when the words occupy positions four and five.",
     "source": "Kokoro"
   },
   {
-    "start": 208.657,
-    "end": 211.585,
+    "start": 296.236,
+    "end": 299.164,
     "key": "play_verse",
     "caption": "[Synthetic voice] vinaśyati, vinaśyati",
     "source": "Kokoro hf_alpha"
   },
   {
-    "start": 212.355,
-    "end": 218.158,
+    "start": 299.934,
+    "end": 305.737,
     "key": "again",
     "caption": "Now listen when both deliveries point to position four. The sender has retried a single word.",
     "source": "Kokoro"
   },
   {
-    "start": 218.928,
-    "end": 220.272,
+    "start": 306.507,
+    "end": 307.851,
     "key": "play_retry",
     "caption": "[Synthetic voice] vinaśyati",
     "source": "Kokoro hf_alpha"
   },
   {
-    "start": 221.042,
-    "end": 231.516,
+    "start": 308.621,
+    "end": 319.096,
     "key": "contrast",
     "caption": "Playing every delivery adds a word to the retry. Merging identical sounds deletes a word from the verse. With reliable positions, the queue preserves both histories.",
     "source": "Kokoro"
   },
   {
-    "start": 232.286,
-    "end": 242.014,
+    "start": 319.866,
+    "end": 329.594,
     "key": "probe",
     "caption": "We also gave a language model the text and the rule. It kept both words for the verse, but also kept both for the retry. That is one model, with one prompt.",
     "source": "Kokoro"
   },
   {
-    "start": 242.784,
-    "end": 252.491,
+    "start": 330.364,
+    "end": 340.07,
     "key": "arrival",
     "caption": "What if the positions arrive late? Both sounds are here by three hundred and fifty eight milliseconds. The queue waits for both labels, then releases the words in order.",
     "source": "Kokoro"
   },
   {
-    "start": 253.261,
-    "end": 264.397,
+    "start": 340.84,
+    "end": 351.976,
     "key": "wait",
     "caption": "With delayed or missing labels, the queue got the word count right in about seventy two percent of trials. It held the rest. Waiting the full deadline gave the same counts, but took longer.",
     "source": "Kokoro"
   },
   {
-    "start": 265.167,
-    "end": 278.223,
+    "start": 352.746,
+    "end": 365.802,
     "key": "broken",
     "caption": "The queue trusts the sender. Give a retry a fresh position, and it plays twice. Reuse a position for two intended words, and one disappears. This is a delivery check, not a test of Sanskrit understanding.",
     "source": "Kokoro"
   },
   {
-    "start": 278.993,
-    "end": 289.425,
+    "start": 366.572,
+    "end": 377.004,
     "key": "fire",
     "caption": "The second teacher moves between physical and figurative fire. Here the teacher contrasts the stomach with the outside world. The translator puts the fire inside a house.",
     "source": "Kokoro"
   },
   {
-    "start": 290.195,
-    "end": 301.544,
+    "start": 377.774,
+    "end": 389.124,
     "key": "check",
     "caption": "We gave the system two English choices for each passage. Our original rule checked meaning in both directions. It withheld every choice. No stale messages, but no service either.",
     "source": "Kokoro"
   },
   {
-    "start": 302.314,
-    "end": 312.81,
+    "start": 389.894,
+    "end": 400.39,
     "key": "transfer",
     "caption": "We trained a small scoring rule on twelve earlier Bengali speech examples, then froze its weights. Only the English comparison scores and word overlap go into the rule.",
     "source": "Kokoro"
   },
   {
-    "start": 313.58,
-    "end": 323.65,
+    "start": 401.16,
+    "end": 411.229,
     "key": "port",
     "caption": "The training step uses a matrix gradient translated from Haskell into PyTorch. Both gradients matched PyTorch's built in calculation on our test.",
     "source": "Kokoro"
   },
   {
-    "start": 324.42,
-    "end": 334.532,
+    "start": 411.999,
+    "end": 422.111,
     "key": "error",
     "caption": "Three Hindi passages now passed, including the one about the stomach. The rule picked the intended option despite a real translation error. Those are different tests.",
     "source": "Kokoro"
   },
   {
-    "start": 335.302,
-    "end": 344.219,
+    "start": 422.881,
+    "end": 431.798,
     "key": "clock",
     "caption": "Now suppose an editor changes the requested passage. Watch the two players. The clips are real, but this change and the clock are simulated.",
     "source": "Kokoro"
   },
   {
-    "start": 344.989,
-    "end": 352.2,
+    "start": 432.568,
+    "end": 439.779,
     "key": "notice",
     "caption": "A notice has arrived. The timer starts the old selection anyway. The queue checks for a pending update and blocks that start.",
     "source": "Kokoro"
   },
   {
-    "start": 352.97,
-    "end": 362.42,
+    "start": 440.549,
+    "end": 450.0,
     "key": "later",
     "caption": "After the replacement arrives, the queue waits the same one point two seconds. It starts the requested option, but over two and a half seconds later than the timer.",
     "source": "Kokoro"
   },
   {
-    "start": 363.19,
-    "end": 371.98,
+    "start": 450.77,
+    "end": 459.559,
     "key": "counts",
     "caption": "We replayed twenty four thousand five hundred and seventy six matched schedules per player. The queue prevented nine hundred and thirty five stale starts.",
     "source": "Kokoro"
   },
   {
-    "start": 372.75,
-    "end": 382.947,
+    "start": 460.329,
+    "end": 470.526,
     "key": "price",
     "caption": "Only a hundred and seventy five became final option matches. The other seven hundred and sixty became silence. All the extra matches came from a single pair.",
     "source": "Kokoro"
   },
   {
-    "start": 383.717,
-    "end": 391.952,
+    "start": 471.296,
+    "end": 479.531,
     "key": "veto",
     "caption": "So we ran a follow up. What happens if we withhold the clip where stomach became house? The entire gain in final matches disappears.",
     "source": "Kokoro"
   },
   {
-    "start": 392.722,
-    "end": 402.151,
+    "start": 480.301,
+    "end": 489.73,
     "key": "end",
     "caption": "A queue can track which word belongs where and which message is current. It cannot tell us whether the translation is faithful. That still needs a separate check.",
     "source": "Kokoro"

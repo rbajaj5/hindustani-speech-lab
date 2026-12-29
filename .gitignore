@@ -5,6 +5,7 @@ models/
 *.wav
 !ritual/vinashyati.wav
 !ritual/recitals/train_*.wav
+!ritual/warp_audio/train_*.wav
 !ritual/recitals/in_the_wild_test_273.wav
 ritual/recitals/train_1733.wav
 ritual/recitals/train_3352.wav

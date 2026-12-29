@@ -1,0 +1,79 @@
+{
+  "dataset": "prathoshap/sushrota-sanskrit-asr-data",
+  "revision": "9ea73b50734901a5fabbb98233e062a05d1b71f0",
+  "license": "CC-BY-4.0",
+  "items": [
+    {
+      "file": "train_119.wav",
+      "split": "train",
+      "index": 119,
+      "source": "recitation_corpus",
+      "transcript": "द्रुपदो द्रौपदेयाश्च सर्वशः पृथिवीपते सौभद्रश्च महाबाहुः शङ्खं दध्मुः पृथक् पृथक्",
+      "samples": 148800,
+      "sha256": "824fc2997fc9e2426e73761fcfb239a0a580937cf95ddd7a7bcd977d7a5ebf23"
+    },
+    {
+      "file": "train_488.wav",
+      "split": "train",
+      "index": 488,
+      "source": "recitation_corpus",
+      "transcript": "तदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु शान्तिः शान्तिः शान्तिः",
+      "samples": 223456,
+      "sha256": "8b708aa2381b5ea004dbdf0b43f2571ffeea018453118f7739b7d06caadeaf5f"
+    },
+    {
+      "file": "train_668.wav",
+      "split": "train",
+      "index": 668,
+      "source": "scholar",
+      "transcript": "परावरज्ञः स ऋषिः कालेनाव्यक् तरंहसा युगधर्मव्यतिकरं प्राप् तं भुवि युगे युगे",
+      "samples": 113744,
+      "sha256": "04b72d0fe64c8793407a2d5ee0bd1e85f6e16a3dc9a53e7f62c2c9dfd6a5cf22"
+    },
+    {
+      "file": "train_1502.wav",
+      "split": "train",
+      "index": 1502,
+      "source": "scholar",
+      "transcript": "कुर्यात् क्रियाः षोडश च व्याहृतीभिः पृथक् पृथक् वह्नेस्तद्गहरेः प्रीतिं कुर्वन् द्रव्यैर्यजेत्ततः",
+      "samples": 115040,
+      "sha256": "8f239e73e5407eb91e8ca89cc87e4cbe830abca5fcaf6d953b1cb401a1e2b0ba"
+    },
+    {
+      "file": "train_2072.wav",
+      "split": "train",
+      "index": 2072,
+      "source": "scholar",
+      "transcript": "अवतारानुचरितं यदाश्चर्यतमं हरेः युगानि युगमानं च धर्मो यश्च युगे युगे",
+      "samples": 115680,
+      "sha256": "9eb061a4f1e54ad0d4005e25bb2f4089c30e96dfad8361bd8abd77b837498b96"
+    },
+    {
+      "file": "train_2966.wav",
+      "split": "train",
+      "index": 2966,
+      "source": "scholar",
+      "transcript": "एते स्वांशकलाः पुंसः कृष्णस्तु भगवान् स्वयम् इन्द्रारिव्याकुलं लोकं मृडयन्ति युगे युगे",
+      "samples": 102896,
+      "sha256": "cb6ddf5a09f091f81ca3749905be462a58af605a8f89bf938738cbf2f2a674f8"
+    },
+    {
+      "file": "train_4268.wav",
+      "split": "train",
+      "index": 4268,
+      "source": "recitation_corpus",
+      "transcript": "सत्यं सत्यं पुनः सत्यं शपथैश्चापि कोटिभिः विष्णुमाहात्म्यलेशस्य विभक्तस्य च कोटिधा पुनश्चानन्तधा तस्य पुनश्चापि ह्यनन्तधा नैकांशसममाहात्म्याः श्रीशेषब्रह्मशङ्कराः इति नारदीये",
+      "samples": 352528,
+      "sha256": "f072ac1911f0d8816e1bbbcfa9aed78442bf6da535c634e4c250c9d3e1776dd3"
+    },
+    {
+      "file": "train_5137.wav",
+      "split": "train",
+      "index": 5137,
+      "source": "scholar",
+      "transcript": "यदा ह्यधर्मेण तमो धिका नृपा जीवन्ति तत्रैष हि सात्वतः किल धर्मं भगं सत्यमृतं दयां यशो भवाय रूपाणि दधद्युगे युगे",
+      "samples": 181520,
+      "sha256": "f625ff56e53024a2e6ee3ffa339729b182c1e864349637643924e6115f526a9d"
+    }
+  ]
+}

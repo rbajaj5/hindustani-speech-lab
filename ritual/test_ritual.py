@@ -96,7 +96,7 @@ class RitualTest(unittest.TestCase):
             self.assertGreater(row["start"],last)
             self.assertGreater(row["end"],row["start"])
             last=row["end"]
-        self.assertAlmostEqual(last + .42, 9662/24, delta=1/24)
+        self.assertAlmostEqual(last + .42, 11764/24, delta=1/24)
         for i, key in enumerate(("gayatri","verse","grammar"), start=keys.index("opening")+4):
             self.assertEqual(cues[i]["key"],key)
 
@@ -116,7 +116,13 @@ class RitualTest(unittest.TestCase):
             self.assertEqual(seen["exact_retry",str(idx)]["input_sha256"],
                              seen["intentional_copy",str(idx)]["input_sha256"])
         for key,(row,a) in build().items():
-            self.assertEqual(row,seen[EXAMPLES[key][:2]])
+            if key=="human_false":
+                fresh=read(HERE/"warp_check.json")
+                recorded=next(r for r in fresh["rows"] if (r["kind"],r["source"])==EXAMPLES[key][:2])
+                self.assertEqual(row["input_sha256"],recorded["input_sha256"])
+                self.assertLessEqual(row["dtw"],fresh["summary"]["cut"])
+            else:
+                self.assertEqual(row,seen[EXAMPLES[key][:2]])
             self.assertAlmostEqual(len(a)/48000,row["seconds"])
             self.assertLess(np.abs(a).max(),1)
         self.assertEqual(blind.scan(np.zeros(7000),"cpu"),(0.,None,None))
@@ -127,6 +133,73 @@ class RitualTest(unittest.TestCase):
         score,left,right=blind.scan(x,"cpu")
         self.assertAlmostEqual(score,1.)
         self.assertEqual(right-left,4333)
+
+    def test_banded_alignment(self):
+        import numpy as np
+        import torch
+        from . import warp
+        rng=np.random.default_rng(804)
+        for width in (1,3,11):
+            values=rng.random((5,51,width))
+            rigid,dtw=warp.solve(torch.from_numpy(values))
+            self.assertTrue(torch.all(dtw<=rigid+1e-10))
+            for mat,cost in zip(values,dtw,strict=True):
+                checked,path=warp.path(mat)
+                self.assertAlmostEqual(float(cost),checked,places=11)
+                self.assertEqual((path[0][0],path[-1][0]),(0,50))
+                trace=sum(mat[i,k+width//2] for i,k in path)
+                for (i,k),(j,l) in zip(path,path[1:]):
+                    self.assertIn((j-i,j+l-i-k),((1,1),(1,0),(0,1)))
+                    trace+=warp.PENALTY*(k!=l)
+                self.assertAlmostEqual(trace/51,checked,places=11)
+        self.assertIsNone(warp.scan(np.zeros(16000),"cpu"))
+        self.assertIsNone(warp.scan(np.ones(20),"cpu"))
+        with self.assertRaises(ValueError):
+            warp.scan(np.array([np.inf]),"cpu")
+
+    def test_warp_evidence(self):
+        from . import warp, warp_check, tempo
+        base=read(HERE/"blind.json")["test"]
+        study=read(HERE/"warp.json")["test"]
+        follow=read(HERE/"warp_check.json")
+        pitch=read(HERE/"tempo.json")
+        for name,summary in [("warp",study),("warp_check",follow["summary"]),("tempo",pitch["summary"])]:
+            self.assertEqual(summary["code"],sha(HERE/(name+".py")))
+        self.assertEqual(study["config"],warp.CONFIG)
+        self.assertEqual(study["baseline"],sha(HERE/"blind.json"))
+        self.assertEqual(follow["summary"]["first_run"],sha(HERE/"warp.json"))
+        self.assertEqual(follow["summary"]["manifest"],sha(HERE/"warp_audio/manifest.json"))
+        self.assertEqual(pitch["summary"]["prior"],sha(HERE/"warp_check.json"))
+        self.assertEqual(follow["summary"]["cut"],warp_check.STRICT)
+        self.assertEqual(follow["summary"]["development"],warp_check.summarize(study["rows"]))
+        self.assertEqual(follow["summary"]["follow_up"],warp_check.summarize(follow["rows"]))
+        self.assertEqual(pitch["summary"]["groups"],warp_check.summarize(pitch["rows"]))
+        known={(r["source"],r["kind"]):r for r in base["rows"]}
+        for r in study["rows"]:
+            ref=known.pop((r["source"],r["kind"]))
+            self.assertEqual(r["input_sha256"],ref["input_sha256"])
+            self.assertEqual(r["actions"]["baseline"],ref["action"])
+            for method in ("rigid","dtw"):
+                self.assertEqual(r["actions"][method]=="review",r[method]<=warp.CUT)
+            if r["kind"]=="stretch_retry":
+                self.assertGreater(r["inside_fraction"],.94)
+        self.assertFalse(known)
+        inputs={r["input_sha256"] for r in study["rows"]}
+        self.assertTrue(inputs.isdisjoint(r["input_sha256"] for r in follow["rows"]))
+        for item in read(HERE/"warp_audio/manifest.json")["items"]:
+            self.assertEqual(item["sha256"],sha(HERE/"warp_audio"/item["file"]))
+        rows={(r["source"],r["kind"]):r for r in follow["rows"] if r["kind"]!="natural"}
+        self.assertEqual(len(rows),24)
+        for r in pitch["rows"]:
+            other=rows.pop((r["source"],r["kind"]))
+            self.assertNotEqual(other["input_sha256"],r["input_sha256"])
+            for hit,name in ((other,"resample_overlap"),(r,"overlap")):
+                self.assertLessEqual(hit["dtw"],hit["rigid"])
+                if hit["dtw"]<=warp_check.STRICT:
+                    self.assertGreater(r[name],.5)
+        self.assertFalse(rows)
+        source={"first":0,"second":1000,"offsets":[[0,0],[767,0]]}
+        self.assertEqual(tempo.coverage(source,0,3003,3072),round(3003/3072,5))
 
     def test_occurrences(self):
         first=(10,10,5,1)
