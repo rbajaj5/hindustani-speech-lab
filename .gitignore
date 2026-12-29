@@ -9,5 +9,6 @@ models/
 *.m4a
 *.mp4
 !videos/urdu-playback.mp4
+!videos/ritual-hindi.mp4
 *.flac
 .env

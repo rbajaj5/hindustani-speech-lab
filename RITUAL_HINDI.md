@@ -1,5 +1,7 @@
 # अनुष्ठान की हिन्दी व्याख्या | Hindi explanation during Vedic rituals
 
+**Archival pilot:** [Watch the Hindi lecture comparison and inspect the sixteen excerpts](ritual/README.md). This is a separate, recorded-lecture study, not participant recruitment or fieldwork at a ceremony. The public film contains commentary, not the original recordings.
+
 **Primary collection target:** consenting Brahmin practitioners explaining a rite in Hindi while it takes place, especially in Uttar Pradesh. Invite participants directly through cooperating practitioners or institutions. A public teaching video is a lead, not permission to extract it or a claim about its speaker's caste. No speaker identity has been inferred or recorded. There is no verified field recording in this track yet.
 
 **Listen at the source.** These are public leads for checking where exposition begins and ends, not an endorsement of claims made in any recording.

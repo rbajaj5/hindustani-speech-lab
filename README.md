@@ -1,5 +1,27 @@
 # Hindustani Speech Lab · हिन्दुस्तानी · ہندوستانی
 
+## When a lamp becomes a name
+
+[![Watch the Hindi ritual lecture experiment with English narration](videos/ritual-preview.png)](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4)
+
+**[Watch the narrated MP4 · 2:50](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4)** · [English captions](videos/ritual-hindi.srt) · [Source recordings, timestamps and results](ritual/README.md) · [PyTorch port and transfer experiment](ritual/transfer.py)
+
+A teacher explains a lamp offering. The translator reads **दीपक** as a person's name and turns an instruction into a report. Can a queue solve that? We tested 16 Hindi excerpts from four recorded lectures by two teachers on an RTX 5070 Ti Laptop GPU. The film uses original English commentary. Listen to the Hindi at the linked archives; their recordings are not redistributed here.
+
+The existing verifier withheld everything. A small classifier fitted on the earlier Bengali study admitted three distinct clips. One changed **stomach** to **house**. Here is what happened with that transferred verifier over 24,576 paired synthetic schedules per policy:
+
+| Routine timing | Timer | Queue-aware |
+|---|---:|---:|
+| Stale playback starts | 1,136 | 201 |
+| Final intended option selected and started | 3,776 | 3,951 |
+| No start by the deadline | 18,501 | 19,261 |
+| Revised only after start | 1,163 | 1,163 |
+| Current but wrong option ID | 0 | 0 |
+
+**All 175 additional final matches came from one pair.** Withholding the stomach/house example in a follow-up removed the entire gain (2,813 each), though stale starts still fell from 764 to 117. The queue improved freshness here. This is not evidence of better translation quality.
+
+[GPU comparisons](ritual/results.json) · [Follow-up checks](ritual/veto.json) · [Frozen classifier](ritual/frozen.json) · [Haskell source for the gradient](https://github.com/vladfi1/hs-nn/blob/0b1ee88ed8d02acf723086e12905998ce0f4532c/src/GenericTensor.hs)
+
 ## Hyderabad and Lucknow: can a correct translation arrive too late?
 
 [![Watch the narrated Urdu comparison with English captions](videos/urdu-preview.png)](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/urdu-playback.mp4)
@@ -33,7 +55,7 @@ We ran speech translation, English choice verification and playback decisions on
 | [Hyderabad, Telangana: Urdu bulletin](https://newsonair.gov.in/share-bulletin/?id=2046572) | A formal Urdu broadcast from India. Compare with [Hyderabad Dakhini](https://boli.unreal-tece.co.in/showcase/boli-dakhini-translation). | 12 Urdu bulletin links and 100 Dakhini record links, not scored |
 | [Lucknow, Uttar Pradesh: Urdu bulletin](https://newsonair.gov.in/share-bulletin/?id=2046167) | Compare Urdu and Hindi from the same broadcaster, without assuming the same speaker or story. | 12 Urdu and 12 Hindi bulletin links, not scored |
 | [Hindi: hi_in](audio/hi_in_1531.wav) · [Urdu: ur_pk](audio/ur_pk_1531.wav) | Listen for singular versus plural in the island example. The source transcripts already differ. | Four parallel FLEURS items, eight complete recordings, 78.12 seconds total, translated on GPU |
-| [Hindi explanation of Agnihotra](https://www.youtube.com/watch?v=6ld0uZZdGQ0) · [Teaching examples](RITUAL_HINDI.md) | Separate recitation, quotation, explanation, question and instruction. | Public leads and 16 authored Hindi test prompts; **no verified practitioner recordings included yet** |
+| [Hindi lectures on ritual](ritual/README.md) · [Fieldwork plan](RITUAL_HINDI.md) | Separate recitation, quotation, explanation and instruction. | 16 archival excerpts analyzed separately from the 16 authored prompts. No live field study. |
 
 The **Brahmin practitioner** collection is a priority, with opt-in participation and explicit permission. Do not infer caste from titles, surnames, language or ritual role. An officiant's Hindi explanation and a Sanskrit recitation are different kinds of speech. [Collection plan, Hindi invitation and annotation rules](RITUAL_HINDI.md).
 
@@ -54,7 +76,7 @@ The **Brahmin practitioner** collection is a priority, with opt-in participation
 
 ## Coverage and scope
 
-[249 UN M49 countries and areas](sources/coverage.csv) form the **checklist**, not a claim of exhaustive data. Counts include four clips per FLEURS locale and eight excerpts from two talks in India. [Source leads](sources/README.md#further-leads) include South Asia, Fiji, the Caribbean, Mauritius, the Netherlands, South Africa and other diaspora settings. "Not surveyed" never means "not spoken." Country, locality, community name, language, script and speaking context are separate fields.
+[249 UN M49 countries and areas](sources/coverage.csv) form the **checklist**, not a claim of exhaustive data. Counts include four clips per FLEURS locale and eight Urdu excerpts from two talks in India. The 16 Hindi lecture excerpts are reported separately because their recording venues were not verified. [Source leads](sources/README.md#further-leads) include South Asia, Fiji, the Caribbean, Mauritius, the Netherlands, South Africa and other diaspora settings. "Not surveyed" never means "not spoken." Country, locality, community name, language, script and speaking context are separate fields.
 
 Hindi and Urdu are not confined to national borders. Do not reduce their differences to script, or label every neighboring language a dialect of standard Hindi. The [Linguistic Survey of India: Uttar Pradesh](https://censusindia.gov.in/nada/index.php/catalog/45240/download/48950/LSI_UTTAR_PRADESH.pdf) and [research on Hindi-Urdu and Dakani](https://doi.org/10.1515/jsall-2025-0006) motivate distinguishing regional histories. The [directory](sources/README.md) also indexes 100 Awadhi and 100 Braj Bhasha records for **separate** comparison.
 

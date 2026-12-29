@@ -1,0 +1,146 @@
+[
+  {
+    "name": "Lamp",
+    "file": "1166.mp3",
+    "source_sha256": "7732d526a3dc7da3146b96f65bc1b80680531f456cad9a374969a5ec4f8634b2",
+    "url": "https://files.awgp.org/public_data/media/1166/000_02_A_Yagya_Kee_Mahattaa__Saaptaahik_Goshthiyon_Kaa_Praaroop-Iname_Kyaa_Karen.mp3",
+    "cuts": [
+      {
+        "id": "Lamp1",
+        "start": 304.7,
+        "end": 308.33,
+        "kind": "instruction",
+        "option": "For the lamp ritual, take a plate."
+      },
+      {
+        "id": "Lamp2",
+        "start": 363.06,
+        "end": 365.94,
+        "kind": "explanation",
+        "option": "You can find incense sticks anywhere."
+      },
+      {
+        "id": "Lamp3",
+        "start": 366,
+        "end": 368.86,
+        "kind": "explanation",
+        "option": "Every household has enough ghee for a lamp."
+      },
+      {
+        "id": "Lamp4",
+        "start": 368.86,
+        "end": 372.69,
+        "kind": "instruction",
+        "option": "Light the lamp and incense sticks, then recite the Gayatri mantra twenty-four times."
+      }
+    ]
+  },
+  {
+    "name": "Offering",
+    "file": "1267.mp3",
+    "source_sha256": "52c5909f8f923f02c9d61ab114fc34d61f97be6ae6b65f61b73591cce5a6f9e0",
+    "url": "https://files.awgp.org/public_data/media/1267/03E_Yagya_Vigyaan_Se_Samasyaaon_Kaa_Samaadhaan.mp3",
+    "cuts": [
+      {
+        "id": "Offering1",
+        "start": 585.14,
+        "end": 588.8,
+        "kind": "reported question",
+        "option": "King Janaka asked whether fewer materials could be used."
+      },
+      {
+        "id": "Offering2",
+        "start": 588.81,
+        "end": 597.6,
+        "kind": "reported instruction",
+        "option": "He said that without ghee, one can make the fire offering with just the plant-based mixture."
+      },
+      {
+        "id": "Offering3",
+        "start": 604.58,
+        "end": 609.81,
+        "kind": "reported instruction",
+        "option": "Yajnavalkya said you can use wooden sticks to make the fire offering."
+      },
+      {
+        "id": "Offering4",
+        "start": 609.81,
+        "end": 613.5,
+        "kind": "explanation",
+        "option": "The point is that the fire ritual can be performed with very few materials."
+      }
+    ]
+  },
+  {
+    "name": "Peace",
+    "file": "k1.mp3",
+    "source_sha256": "19fd740fecd70a2530f47beaf0b206f2571ee62781e4365a3f7a88d81fea7289",
+    "url": "https://archive.org/download/Kathopanishad-SwamiAkhandanandSaraswatiJiMaharaj/Kathopanishad_1.mp3",
+    "cuts": [
+      {
+        "id": "Peace1",
+        "start": 1179.23,
+        "end": 1182.43,
+        "kind": "instruction",
+        "option": "Do not keep changing your posture."
+      },
+      {
+        "id": "Peace2",
+        "start": 1185.96,
+        "end": 1188.44,
+        "kind": "instruction",
+        "option": "Do not talk to your neighbor."
+      },
+      {
+        "id": "Peace3",
+        "start": 1189.25,
+        "end": 1190.98,
+        "kind": "instruction",
+        "option": "Do not make gestures, right?"
+      },
+      {
+        "id": "Peace4",
+        "start": 1209.25,
+        "end": 1211.61,
+        "kind": "figurative instruction",
+        "option": "Do not let your mind wander to your neighbor's house."
+      }
+    ]
+  },
+  {
+    "name": "Fire",
+    "file": "k3.mp3",
+    "source_sha256": "cf3abe84907e821e580801d594a9e188695c5a5a43e884e5c8d7525b72ad5b0b",
+    "url": "https://archive.org/download/Kathopanishad-SwamiAkhandanandSaraswatiJiMaharaj/Kathopanishad_3.mp3",
+    "cuts": [
+      {
+        "id": "Fire1",
+        "start": 2028.72,
+        "end": 2033.33,
+        "kind": "question",
+        "option": "How does one attain such a heaven through fire?"
+      },
+      {
+        "id": "Fire2",
+        "start": 2282.96,
+        "end": 2286.31,
+        "kind": "analogy",
+        "option": "There is fire in the stomach and fire outside."
+      },
+      {
+        "id": "Fire3",
+        "start": 2286.34,
+        "end": 2292.22,
+        "kind": "explanation",
+        "option": "All this worldly activity takes place through fire."
+      },
+      {
+        "id": "Fire4",
+        "start": 2317.21,
+        "end": 2322.54,
+        "kind": "analogy",
+        "option": "The fire of knowledge destroys ignorance."
+      }
+    ]
+  }
+]

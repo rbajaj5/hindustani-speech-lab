@@ -1,0 +1,114 @@
+[
+  {
+    "start": 0.35,
+    "end": 10.099,
+    "key": "opening",
+    "caption": "A teacher explains how to prepare a lamp for a household ritual. The translator turns the lamp into a person named Deepak. Can a smarter playback queue fix that?",
+    "source": "Kokoro"
+  },
+  {
+    "start": 10.869,
+    "end": 22.112,
+    "key": "source",
+    "caption": "We studied sixteen short passages from four recorded Hindi lectures by two teachers. These are explanations of ritual and symbolism, not recordings of a live ceremony.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 22.882,
+    "end": 31.351,
+    "key": "lamp",
+    "caption": "In the first example, the speaker asks the listener to take a plate. The English output addresses Deepak and says the plate has already been taken.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 32.121,
+    "end": 42.703,
+    "key": "lamp2",
+    "caption": "The next passage asks for twenty four recitations. The model keeps the number but turns an instruction into a report. A number alone cannot tell us if the meaning survived.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 43.473,
+    "end": 53.905,
+    "key": "fire",
+    "caption": "The second teacher moves between physical and figurative fire. Here the teacher contrasts the stomach with the outside world. The translator puts the fire inside a house.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 54.675,
+    "end": 66.024,
+    "key": "check",
+    "caption": "We gave the system two English choices for each passage. Our original rule checked meaning in both directions. It withheld every choice. No stale messages, but no service either.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 66.794,
+    "end": 77.29,
+    "key": "transfer",
+    "caption": "We trained a small scoring rule on twelve earlier Bengali speech examples, then froze its weights. Only the English comparison scores and word overlap go into the rule.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 78.06,
+    "end": 88.129,
+    "key": "port",
+    "caption": "The training step uses a matrix gradient translated from Haskell into PyTorch. Both gradients matched PyTorch's built in calculation on our test.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 88.899,
+    "end": 99.011,
+    "key": "error",
+    "caption": "Three Hindi passages now passed, including the one about the stomach. The rule picked the intended option despite a real translation error. Those are different tests.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 99.781,
+    "end": 108.699,
+    "key": "clock",
+    "caption": "Now suppose an editor changes the requested passage. Watch the two players. The clips are real, but this change and the clock are simulated.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 109.469,
+    "end": 116.679,
+    "key": "notice",
+    "caption": "A notice has arrived. The timer starts the old selection anyway. The queue checks for a pending update and blocks that start.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 117.449,
+    "end": 126.9,
+    "key": "later",
+    "caption": "After the replacement arrives, the queue waits the same one point two seconds. It starts the requested option, but over two and a half seconds later than the timer.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 127.67,
+    "end": 136.459,
+    "key": "counts",
+    "caption": "We replayed twenty four thousand five hundred and seventy six matched schedules per player. The queue prevented nine hundred and thirty five stale starts.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 137.229,
+    "end": 147.427,
+    "key": "price",
+    "caption": "Only a hundred and seventy five became final option matches. The other seven hundred and sixty became silence. All the extra matches came from a single pair.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 148.197,
+    "end": 156.431,
+    "key": "veto",
+    "caption": "So we ran a follow up. What happens if we withhold the clip where stomach became house? The entire gain in final matches disappears.",
+    "source": "Kokoro"
+  },
+  {
+    "start": 157.201,
+    "end": 169.959,
+    "key": "end",
+    "caption": "The queue still prevented late delivery of old selections. That matters. But choosing the latest message and translating it faithfully are separate jobs. This pilot only measures the first one directly.",
+    "source": "Kokoro"
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "analysis": "post hoc one-clip veto, matched routine schedules",
+  "backend": "cuda",
+  "source": "2cece01b13305801eff844a11e7f0a56b3d3300a7c7309bcd5db367e87c45c30",
+  "veto": {
+    "Fire2": {
+      "timer": {
+        "silence": 20238,
+        "intended_option": 2813,
+        "revised_later": 761,
+        "stale": 764
+      },
+      "queue": {
+        "silence": 20885,
+        "intended_option": 2813,
+        "revised_later": 761,
+        "stale": 117
+      }
+    },
+    "Fire3": {
+      "timer": {
+        "silence": 20241,
+        "intended_option": 2800,
+        "revised_later": 773,
+        "stale": 762
+      },
+      "queue": {
+        "silence": 20860,
+        "intended_option": 2800,
+        "revised_later": 773,
+        "stale": 143
+      }
+    },
+    "Offering2": {
+      "timer": {
+        "silence": 20671,
+        "intended_option": 2361,
+        "revised_later": 792,
+        "stale": 752
+      },
+      "queue": {
+        "silence": 21106,
+        "intended_option": 2536,
+        "revised_later": 792,
+        "stale": 142
+      }
+    }
+  }
+}

@@ -1,0 +1,3316 @@
+{
+  "backend": "cuda",
+  "scores": "abade6279ac37a80aff26f9f6cd599920c3e366e26dcb3a0f358a7fba29d3002",
+  "seeds": 281226,
+  "schedules_per_pair": 1024,
+  "cut": [
+    0.7,
+    0.5
+  ],
+  "code": {
+    "prepare.py": "105c321840da07dd5199d1eb186a9202dfae0699ade2ff169fcd2386c5326746",
+    "cuts.json": "8d503852567d768213207bbafd43133eb688ee78fccd15c4c3ba8d3ec51f2e83",
+    "compare.py": "d55994150b2b7efd672e80e3b73087a76b1eb6e56ecc156f313adea2f497c721",
+    "replay.py": "1bbcd483f974e24c6950d00fb707afc9d5d5271ef100cc407cd6d4ed0bad1d58"
+  },
+  "fixed": {
+    "pairs": {
+      "Lamp1+Lamp2": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Lamp1+Lamp3": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Lamp1+Lamp4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Lamp2+Lamp3": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Lamp2+Lamp4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Lamp3+Lamp4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Offering1+Offering2": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Offering1+Offering3": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Offering1+Offering4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Offering2+Offering3": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Offering2+Offering4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Offering3+Offering4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Peace1+Peace2": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Peace1+Peace3": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Peace1+Peace4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Peace2+Peace3": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Peace2+Peace4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Peace3+Peace4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Fire1+Fire2": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Fire1+Fire3": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Fire1+Fire4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Fire2+Fire3": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Fire2+Fire4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Fire3+Fire4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      }
+    },
+    "choices": {
+      "match": 0,
+      "wrong": 0,
+      "hold": 48
+    },
+    "routine": {
+      "timer": {
+        "silence": 24576,
+        "stale": 0,
+        "revised_later": 0,
+        "wrong_option": 0,
+        "intended_option": 0,
+        "mean_play_ms_if_played": null
+      },
+      "queue": {
+        "silence": 24576,
+        "stale": 0,
+        "revised_later": 0,
+        "wrong_option": 0,
+        "intended_option": 0,
+        "mean_play_ms_if_played": null
+      },
+      "changes": {}
+    },
+    "lost_payload": {
+      "timer": {
+        "silence": 24576,
+        "stale": 0,
+        "revised_later": 0,
+        "wrong_option": 0,
+        "intended_option": 0,
+        "mean_play_ms_if_played": null
+      },
+      "queue": {
+        "silence": 24576,
+        "stale": 0,
+        "revised_later": 0,
+        "wrong_option": 0,
+        "intended_option": 0,
+        "mean_play_ms_if_played": null
+      },
+      "changes": {}
+    }
+  },
+  "transfer": {
+    "pairs": {
+      "Lamp1+Lamp2": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Lamp1+Lamp3": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Lamp1+Lamp4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Lamp2+Lamp3": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Lamp2+Lamp4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Lamp3+Lamp4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Offering1+Offering2": {
+        "picks": [
+          null,
+          1
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            true,
+            true,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 287,
+            "stale": 121,
+            "revised_later": 138,
+            "wrong_option": 0,
+            "intended_option": 478,
+            "mean_play_ms_if_played": 4522.03
+          },
+          "queue": {
+            "silence": 387,
+            "stale": 21,
+            "revised_later": 138,
+            "wrong_option": 0,
+            "intended_option": 478,
+            "mean_play_ms_if_played": 4650.26
+          },
+          "changes": {
+            "stale -> silence": 100
+          },
+          "first_examples": {
+            "stale -> silence": {
+              "index": 27,
+              "tape": [
+                2746,
+                4977,
+                3242,
+                2790,
+                9500,
+                1,
+                0,
+                1,
+                0
+              ],
+              "timer_ms": 3946,
+              "queue_ms": -1
+            }
+          }
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 512,
+            "stale": 121,
+            "revised_later": 138,
+            "wrong_option": 0,
+            "intended_option": 253,
+            "mean_play_ms_if_played": 3566.83
+          },
+          "queue": {
+            "silence": 612,
+            "stale": 21,
+            "revised_later": 138,
+            "wrong_option": 0,
+            "intended_option": 253,
+            "mean_play_ms_if_played": 3533.25
+          },
+          "changes": {
+            "stale -> silence": 100
+          },
+          "first_examples": {
+            "stale -> silence": {
+              "index": 27,
+              "tape": [
+                2746,
+                10000000,
+                3242,
+                2790,
+                9500,
+                1,
+                0,
+                1,
+                0
+              ],
+              "timer_ms": 3946,
+              "queue_ms": -1
+            }
+          }
+        }
+      },
+      "Offering1+Offering3": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Offering1+Offering4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Offering2+Offering3": {
+        "picks": [
+          0,
+          null
+        ],
+        "versions": [
+          [
+            true,
+            true,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 297,
+            "stale": 128,
+            "revised_later": 122,
+            "wrong_option": 0,
+            "intended_option": 477,
+            "mean_play_ms_if_played": 4586.7
+          },
+          "queue": {
+            "silence": 404,
+            "stale": 21,
+            "revised_later": 122,
+            "wrong_option": 0,
+            "intended_option": 477,
+            "mean_play_ms_if_played": 4737.32
+          },
+          "changes": {
+            "stale -> silence": 107
+          },
+          "first_examples": {
+            "stale -> silence": {
+              "index": 4,
+              "tape": [
+                3132,
+                5161,
+                3216,
+                2646,
+                9500,
+                1,
+                0,
+                1,
+                0
+              ],
+              "timer_ms": 4332,
+              "queue_ms": -1
+            }
+          }
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 512,
+            "stale": 128,
+            "revised_later": 122,
+            "wrong_option": 0,
+            "intended_option": 262,
+            "mean_play_ms_if_played": 3634.53
+          },
+          "queue": {
+            "silence": 619,
+            "stale": 21,
+            "revised_later": 122,
+            "wrong_option": 0,
+            "intended_option": 262,
+            "mean_play_ms_if_played": 3613.56
+          },
+          "changes": {
+            "stale -> silence": 107
+          },
+          "first_examples": {
+            "stale -> silence": {
+              "index": 4,
+              "tape": [
+                3132,
+                10000000,
+                3216,
+                2646,
+                9500,
+                1,
+                0,
+                1,
+                0
+              ],
+              "timer_ms": 4332,
+              "queue_ms": -1
+            }
+          }
+        }
+      },
+      "Offering2+Offering4": {
+        "picks": [
+          0,
+          null
+        ],
+        "versions": [
+          [
+            true,
+            true,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 318,
+            "stale": 135,
+            "revised_later": 111,
+            "wrong_option": 0,
+            "intended_option": 460,
+            "mean_play_ms_if_played": 4416.07
+          },
+          "queue": {
+            "silence": 436,
+            "stale": 17,
+            "revised_later": 111,
+            "wrong_option": 0,
+            "intended_option": 460,
+            "mean_play_ms_if_played": 4563.36
+          },
+          "changes": {
+            "stale -> silence": 118
+          },
+          "first_examples": {
+            "stale -> silence": {
+              "index": 6,
+              "tape": [
+                3076,
+                2912,
+                878,
+                592,
+                9500,
+                1,
+                0,
+                1,
+                0
+              ],
+              "timer_ms": 4276,
+              "queue_ms": -1
+            }
+          }
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 512,
+            "stale": 135,
+            "revised_later": 111,
+            "wrong_option": 0,
+            "intended_option": 266,
+            "mean_play_ms_if_played": 3607.84
+          },
+          "queue": {
+            "silence": 627,
+            "stale": 20,
+            "revised_later": 111,
+            "wrong_option": 0,
+            "intended_option": 266,
+            "mean_play_ms_if_played": 3587.48
+          },
+          "changes": {
+            "stale -> silence": 115
+          },
+          "first_examples": {
+            "stale -> silence": {
+              "index": 6,
+              "tape": [
+                3076,
+                10000000,
+                878,
+                592,
+                9500,
+                1,
+                0,
+                1,
+                0
+              ],
+              "timer_ms": 4276,
+              "queue_ms": -1
+            }
+          }
+        }
+      },
+      "Offering3+Offering4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Peace1+Peace2": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Peace1+Peace3": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Peace1+Peace4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Peace2+Peace3": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Peace2+Peace4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Peace3+Peace4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Fire1+Fire2": {
+        "picks": [
+          null,
+          1
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            true,
+            true,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 316,
+            "stale": 113,
+            "revised_later": 141,
+            "wrong_option": 0,
+            "intended_option": 454,
+            "mean_play_ms_if_played": 4540.2
+          },
+          "queue": {
+            "silence": 401,
+            "stale": 28,
+            "revised_later": 141,
+            "wrong_option": 0,
+            "intended_option": 454,
+            "mean_play_ms_if_played": 4661.79
+          },
+          "changes": {
+            "stale -> silence": 85
+          },
+          "first_examples": {
+            "stale -> silence": {
+              "index": 23,
+              "tape": [
+                2490,
+                4651,
+                3524,
+                2740,
+                9500,
+                1,
+                0,
+                1,
+                0
+              ],
+              "timer_ms": 3690,
+              "queue_ms": -1
+            }
+          }
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 512,
+            "stale": 113,
+            "revised_later": 141,
+            "wrong_option": 0,
+            "intended_option": 258,
+            "mean_play_ms_if_played": 3610.75
+          },
+          "queue": {
+            "silence": 597,
+            "stale": 28,
+            "revised_later": 141,
+            "wrong_option": 0,
+            "intended_option": 258,
+            "mean_play_ms_if_played": 3603.14
+          },
+          "changes": {
+            "stale -> silence": 85
+          },
+          "first_examples": {
+            "stale -> silence": {
+              "index": 23,
+              "tape": [
+                2490,
+                10000000,
+                3524,
+                2740,
+                9500,
+                1,
+                0,
+                1,
+                0
+              ],
+              "timer_ms": 3690,
+              "queue_ms": -1
+            }
+          }
+        }
+      },
+      "Fire1+Fire3": {
+        "picks": [
+          null,
+          1
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            true,
+            true,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 316,
+            "stale": 127,
+            "revised_later": 137,
+            "wrong_option": 0,
+            "intended_option": 444,
+            "mean_play_ms_if_played": 4458.26
+          },
+          "queue": {
+            "silence": 429,
+            "stale": 14,
+            "revised_later": 137,
+            "wrong_option": 0,
+            "intended_option": 444,
+            "mean_play_ms_if_played": 4597.88
+          },
+          "changes": {
+            "stale -> silence": 113
+          },
+          "first_examples": {
+            "stale -> silence": {
+              "index": 9,
+              "tape": [
+                3101,
+                5125,
+                2831,
+                2227,
+                9500,
+                1,
+                0,
+                1,
+                0
+              ],
+              "timer_ms": 4301,
+              "queue_ms": -1
+            }
+          }
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 512,
+            "stale": 127,
+            "revised_later": 137,
+            "wrong_option": 0,
+            "intended_option": 248,
+            "mean_play_ms_if_played": 3574.23
+          },
+          "queue": {
+            "silence": 623,
+            "stale": 16,
+            "revised_later": 137,
+            "wrong_option": 0,
+            "intended_option": 248,
+            "mean_play_ms_if_played": 3532.82
+          },
+          "changes": {
+            "stale -> silence": 111
+          },
+          "first_examples": {
+            "stale -> silence": {
+              "index": 9,
+              "tape": [
+                3101,
+                10000000,
+                2831,
+                2227,
+                9500,
+                1,
+                0,
+                1,
+                0
+              ],
+              "timer_ms": 4301,
+              "queue_ms": -1
+            }
+          }
+        }
+      },
+      "Fire1+Fire4": {
+        "picks": [
+          null,
+          null
+        ],
+        "versions": [
+          [
+            false,
+            false,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "queue": {
+            "silence": 1024,
+            "stale": 0,
+            "revised_later": 0,
+            "wrong_option": 0,
+            "intended_option": 0,
+            "mean_play_ms_if_played": null
+          },
+          "changes": {},
+          "first_examples": {}
+        }
+      },
+      "Fire2+Fire3": {
+        "picks": [
+          0,
+          1
+        ],
+        "versions": [
+          [
+            true,
+            true,
+            800,
+            800
+          ],
+          [
+            true,
+            true,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 0,
+            "stale": 238,
+            "revised_later": 261,
+            "wrong_option": 0,
+            "intended_option": 525,
+            "mean_play_ms_if_played": 3602.2
+          },
+          "queue": {
+            "silence": 12,
+            "stale": 51,
+            "revised_later": 261,
+            "wrong_option": 0,
+            "intended_option": 700,
+            "mean_play_ms_if_played": 3938.61
+          },
+          "changes": {
+            "stale -> intended_option": 175,
+            "stale -> silence": 12
+          },
+          "first_examples": {
+            "stale -> intended_option": {
+              "index": 3,
+              "tape": [
+                3108,
+                5750,
+                3833,
+                3267,
+                9500,
+                1,
+                1,
+                1,
+                1
+              ],
+              "timer_ms": 4308,
+              "queue_ms": 6950
+            },
+            "stale -> silence": {
+              "index": 33,
+              "tape": [
+                2663,
+                10000000,
+                2145,
+                1469,
+                9500,
+                1,
+                1,
+                1,
+                1
+              ],
+              "timer_ms": 3863,
+              "queue_ms": -1
+            }
+          }
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 0,
+            "stale": 244,
+            "revised_later": 261,
+            "wrong_option": 0,
+            "intended_option": 519,
+            "mean_play_ms_if_played": 3604.44
+          },
+          "queue": {
+            "silence": 189,
+            "stale": 55,
+            "revised_later": 261,
+            "wrong_option": 0,
+            "intended_option": 519,
+            "mean_play_ms_if_played": 3571.55
+          },
+          "changes": {
+            "stale -> silence": 189
+          },
+          "first_examples": {
+            "stale -> silence": {
+              "index": 3,
+              "tape": [
+                3108,
+                10000000,
+                3833,
+                3267,
+                9500,
+                1,
+                1,
+                1,
+                1
+              ],
+              "timer_ms": 4308,
+              "queue_ms": -1
+            }
+          }
+        }
+      },
+      "Fire2+Fire4": {
+        "picks": [
+          0,
+          null
+        ],
+        "versions": [
+          [
+            true,
+            true,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 288,
+            "stale": 132,
+            "revised_later": 134,
+            "wrong_option": 0,
+            "intended_option": 470,
+            "mean_play_ms_if_played": 4519.32
+          },
+          "queue": {
+            "silence": 395,
+            "stale": 25,
+            "revised_later": 134,
+            "wrong_option": 0,
+            "intended_option": 470,
+            "mean_play_ms_if_played": 4650.75
+          },
+          "changes": {
+            "stale -> silence": 107
+          },
+          "first_examples": {
+            "stale -> silence": {
+              "index": 8,
+              "tape": [
+                2791,
+                5136,
+                3152,
+                2899,
+                9500,
+                1,
+                0,
+                1,
+                0
+              ],
+              "timer_ms": 3991,
+              "queue_ms": -1
+            }
+          }
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 512,
+            "stale": 132,
+            "revised_later": 134,
+            "wrong_option": 0,
+            "intended_option": 246,
+            "mean_play_ms_if_played": 3596.62
+          },
+          "queue": {
+            "silence": 617,
+            "stale": 27,
+            "revised_later": 134,
+            "wrong_option": 0,
+            "intended_option": 246,
+            "mean_play_ms_if_played": 3558.27
+          },
+          "changes": {
+            "stale -> silence": 105
+          },
+          "first_examples": {
+            "stale -> silence": {
+              "index": 8,
+              "tape": [
+                2791,
+                10000000,
+                3152,
+                2899,
+                9500,
+                1,
+                0,
+                1,
+                0
+              ],
+              "timer_ms": 3991,
+              "queue_ms": -1
+            }
+          }
+        }
+      },
+      "Fire3+Fire4": {
+        "picks": [
+          0,
+          null
+        ],
+        "versions": [
+          [
+            true,
+            true,
+            800,
+            800
+          ],
+          [
+            false,
+            false,
+            800,
+            800
+          ]
+        ],
+        "routine": {
+          "timer": {
+            "silence": 295,
+            "stale": 142,
+            "revised_later": 119,
+            "wrong_option": 0,
+            "intended_option": 468,
+            "mean_play_ms_if_played": 4514.69
+          },
+          "queue": {
+            "silence": 413,
+            "stale": 24,
+            "revised_later": 119,
+            "wrong_option": 0,
+            "intended_option": 468,
+            "mean_play_ms_if_played": 4675.75
+          },
+          "changes": {
+            "stale -> silence": 118
+          },
+          "first_examples": {
+            "stale -> silence": {
+              "index": 2,
+              "tape": [
+                2362,
+                3776,
+                1542,
+                1342,
+                9500,
+                1,
+                0,
+                1,
+                0
+              ],
+              "timer_ms": 3562,
+              "queue_ms": -1
+            }
+          }
+        },
+        "lost_payload": {
+          "timer": {
+            "silence": 512,
+            "stale": 142,
+            "revised_later": 119,
+            "wrong_option": 0,
+            "intended_option": 251,
+            "mean_play_ms_if_played": 3594.49
+          },
+          "queue": {
+            "silence": 628,
+            "stale": 26,
+            "revised_later": 119,
+            "wrong_option": 0,
+            "intended_option": 251,
+            "mean_play_ms_if_played": 3569.57
+          },
+          "changes": {
+            "stale -> silence": 116
+          },
+          "first_examples": {
+            "stale -> silence": {
+              "index": 2,
+              "tape": [
+                2362,
+                10000000,
+                1542,
+                1342,
+                9500,
+                1,
+                0,
+                1,
+                0
+              ],
+              "timer_ms": 3562,
+              "queue_ms": -1
+            }
+          }
+        }
+      }
+    },
+    "choices": {
+      "match": 9,
+      "wrong": 0,
+      "hold": 39
+    },
+    "routine": {
+      "timer": {
+        "silence": 18501,
+        "stale": 1136,
+        "revised_later": 1163,
+        "wrong_option": 0,
+        "intended_option": 3776,
+        "mean_play_ms_if_played": 4355.88
+      },
+      "queue": {
+        "silence": 19261,
+        "stale": 201,
+        "revised_later": 1163,
+        "wrong_option": 0,
+        "intended_option": 3951,
+        "mean_play_ms_if_played": 4513.78
+      },
+      "changes": {
+        "stale -> silence": 760,
+        "stale -> intended_option": 175
+      }
+    },
+    "lost_payload": {
+      "timer": {
+        "silence": 19968,
+        "stale": 1142,
+        "revised_later": 1163,
+        "wrong_option": 0,
+        "intended_option": 2303,
+        "mean_play_ms_if_played": 3599.35
+      },
+      "queue": {
+        "silence": 20896,
+        "stale": 214,
+        "revised_later": 1163,
+        "wrong_option": 0,
+        "intended_option": 2303,
+        "mean_play_ms_if_played": 3571.37
+      },
+      "changes": {
+        "stale -> silence": 928
+      }
+    }
+  }
+}

@@ -4,6 +4,7 @@
 
 | Evidence | Included | Use |
 |---|---|---|
+| [Hindi lecture experiment](ritual/README.md) | 16 archived speech excerpts, four talks | GPU translation, Bengali-trained option scorer vs fixed gate, matched CUDA timing and veto checks. No venue counts or live-ceremony claims. |
 | [Hyderabad and Lucknow](urdu/README.md) | 8 speech clips, 2 talks | GPU speech-to-English, candidate checks and simulated queue replay; not a dialect comparison |
 | [FLEURS validation](audio/manifest.json) | 4 prompt IDs × 2 locale configurations | GPU speech-to-English-text, no replay or dialect classification |
 | [Authored prompts](prompts.py) | 20 two-version pairs | GPU translation, closed-choice English semantic checks, GPU queue replay |
