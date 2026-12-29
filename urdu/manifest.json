@@ -1,0 +1,116 @@
+{
+  "items": [
+    {
+      "id": "1A",
+      "seconds": [
+        169.86,
+        172.48
+      ],
+      "urdu": "تمام انسانوں کے باپ ہیں۔",
+      "option": "He is the father of all human beings.",
+      "city": "Hyderabad",
+      "archive": "AllahKiNafarmaniAurUsKeSangeenAsrat",
+      "source_sha256": "c1a03ad473ed41603164c6df27d707c4f994450fea1362b3941d98ac398feba0",
+      "file": "HYD1A.wav",
+      "sha256": "fd955d395835d5d87e6f8ff229466dc03e78fb50297486fe7abef55e100b76ca"
+    },
+    {
+      "id": "1B",
+      "seconds": [
+        614.03,
+        617.14
+      ],
+      "urdu": "لیکن دولت صرف نعمت نہیں ہوتی۔",
+      "option": "But wealth is not just a blessing.",
+      "city": "Hyderabad",
+      "archive": "AllahKiNafarmaniAurUsKeSangeenAsrat",
+      "source_sha256": "c1a03ad473ed41603164c6df27d707c4f994450fea1362b3941d98ac398feba0",
+      "file": "HYD1B.wav",
+      "sha256": "321e25f7ebe34310e8d25add0b60e7635d755553efd790ed832fd95bb4820555"
+    },
+    {
+      "id": "2A",
+      "seconds": [
+        164.35,
+        169.73
+      ],
+      "urdu": "حضرت آدم علیہ الصلوٰۃ والسلام ابوالبشر ہیں۔",
+      "option": "Adam, peace be upon him, is the father of humanity.",
+      "city": "Hyderabad",
+      "archive": "AllahKiNafarmaniAurUsKeSangeenAsrat",
+      "source_sha256": "c1a03ad473ed41603164c6df27d707c4f994450fea1362b3941d98ac398feba0",
+      "file": "HYD2A.wav",
+      "sha256": "8a9a74b3838a45ee046d1faed13d71d616694d9fa54f7a478b9a87baef80ea98"
+    },
+    {
+      "id": "2B",
+      "seconds": [
+        1043.95,
+        1046.87
+      ],
+      "urdu": "وہ اس کا بھی استعمال کرنے کے لیے تیار ہوتا ہے۔",
+      "option": "He is ready to use it too.",
+      "city": "Hyderabad",
+      "archive": "AllahKiNafarmaniAurUsKeSangeenAsrat",
+      "source_sha256": "c1a03ad473ed41603164c6df27d707c4f994450fea1362b3941d98ac398feba0",
+      "file": "HYD2B.wav",
+      "sha256": "fa9b30bbc736c51a84f6052c76fc517bb016880d0df46a04e517613edb12fc8c"
+    },
+    {
+      "id": "1A",
+      "seconds": [
+        403.15,
+        406.77
+      ],
+      "urdu": "ہر وقت وہاں اللہ اللہ اللہ کا نام لیا جاتا تھا۔",
+      "option": "The name of God was mentioned there all the time.",
+      "city": "Lucknow",
+      "archive": "ApniAwladKeImanKiFikrKijiye25.05.93ShbinaMadrasaKaQeyamKeMawqePerLucknow",
+      "source_sha256": "00051e4636abbfdaf7d8ff589d4589aaefa2cfdd14a09eeefcb6a54d09fcf140",
+      "file": "LKO1A.wav",
+      "sha256": "541b404ed0dea3075edffa23205a38c879be3ed322fa530dfa789e65a5a1239f"
+    },
+    {
+      "id": "1B",
+      "seconds": [
+        408.64,
+        411.0
+      ],
+      "urdu": "اور پیغمبروں کے تذکرے ہوتے تھے۔",
+      "option": "And the prophets were talked about.",
+      "city": "Lucknow",
+      "archive": "ApniAwladKeImanKiFikrKijiye25.05.93ShbinaMadrasaKaQeyamKeMawqePerLucknow",
+      "source_sha256": "00051e4636abbfdaf7d8ff589d4589aaefa2cfdd14a09eeefcb6a54d09fcf140",
+      "file": "LKO1B.wav",
+      "sha256": "f23569c2ea99f24fd7ee0af427d2a68d78fdebca0c6ca30ec3bf9dbbabd470b7"
+    },
+    {
+      "id": "2A",
+      "seconds": [
+        706.94,
+        708.48
+      ],
+      "urdu": "آپ نے ہمیں سکھایا کیا؟",
+      "option": "What did you teach us?",
+      "city": "Lucknow",
+      "archive": "ApniAwladKeImanKiFikrKijiye25.05.93ShbinaMadrasaKaQeyamKeMawqePerLucknow",
+      "source_sha256": "00051e4636abbfdaf7d8ff589d4589aaefa2cfdd14a09eeefcb6a54d09fcf140",
+      "file": "LKO2A.wav",
+      "sha256": "47b5ebd790e2f35cc7cf734adb6513b5d78f49b70eb2e7754906c0b6058d21de"
+    },
+    {
+      "id": "2B",
+      "seconds": [
+        708.51,
+        710.59
+      ],
+      "urdu": "اور ہم نے اس گھر میں دیکھا کیا؟",
+      "option": "And what did we see in this house?",
+      "city": "Lucknow",
+      "archive": "ApniAwladKeImanKiFikrKijiye25.05.93ShbinaMadrasaKaQeyamKeMawqePerLucknow",
+      "source_sha256": "00051e4636abbfdaf7d8ff589d4589aaefa2cfdd14a09eeefcb6a54d09fcf140",
+      "file": "LKO2B.wav",
+      "sha256": "968c977d062af80535fd6e92bbdf35f3b7d388ad840f86d12075f31197a65e40"
+    }
+  ]
+}

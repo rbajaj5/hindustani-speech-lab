@@ -1,5 +1,7 @@
 # Listening directory
 
+[Hyderabad and Lucknow listening study](../urdu/README.md): eight Urdu clips from two talks in India. The counts below also include four Hindi and four Urdu FLEURS clips. These archival talks are distinct from the bulletin links below.
+
 The [coverage register](coverage.csv) starts from [UN M49](https://unstats.un.org/unsd/methodology/m49/overview/) countries and areas. It is a research checklist, not a distribution map. Zero is not evidence of absence. A broadcast location is not a speaker's birthplace, accent, caste or nationality.
 
 ## Indian Urdu and Hindi

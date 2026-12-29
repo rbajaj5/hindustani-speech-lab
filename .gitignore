@@ -8,5 +8,6 @@ models/
 *.mp3
 *.m4a
 *.mp4
+!videos/urdu-playback.mp4
 *.flac
 .env

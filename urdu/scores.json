@@ -1,0 +1,289 @@
+{
+  "model": [
+    "cross-encoder/nli-deberta-v3-base",
+    "6c749ce3425cd33b46d187e45b92bbf96ee12ec7"
+  ],
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 0, 0",
+  "peak_mib": 783.5,
+  "torch": "2.12.0.dev20260408+cu128",
+  "cuda": "12.8",
+  "transformers": "5.3.0",
+  "weights": {
+    "model.safetensors": "d8148c6d49e0a7925134294c56326c71fe0ab1dc390e37355e00c7efbb488afa"
+  },
+  "speech_sha256": "2a2a12771c5e26ae4d63e6b9e7baac92ada8694bf189eb5ce700cad259a5d6ec",
+  "rows": [
+    {
+      "id": "1A",
+      "seconds": [
+        169.86,
+        172.48
+      ],
+      "urdu": "تمام انسانوں کے باپ ہیں۔",
+      "option": "He is the father of all human beings.",
+      "city": "Hyderabad",
+      "archive": "AllahKiNafarmaniAurUsKeSangeenAsrat",
+      "source_sha256": "c1a03ad473ed41603164c6df27d707c4f994450fea1362b3941d98ac398feba0",
+      "file": "HYD1A.wav",
+      "sha256": "fd955d395835d5d87e6f8ff229466dc03e78fb50297486fe7abef55e100b76ca",
+      "english": "All human beings are fathers.",
+      "complete": true,
+      "scores": {
+        "1A": [
+          0.049062155187129974,
+          0.026499830186367035
+        ],
+        "1B": [
+          0.00018011034990195185,
+          5.242829502094537e-05
+        ],
+        "2A": [
+          0.0009589202818460763,
+          0.0004118602955713868
+        ],
+        "2B": [
+          0.0024138714652508497,
+          0.00010073313023895025
+        ]
+      }
+    },
+    {
+      "id": "1B",
+      "seconds": [
+        614.03,
+        617.14
+      ],
+      "urdu": "لیکن دولت صرف نعمت نہیں ہوتی۔",
+      "option": "But wealth is not just a blessing.",
+      "city": "Hyderabad",
+      "archive": "AllahKiNafarmaniAurUsKeSangeenAsrat",
+      "source_sha256": "c1a03ad473ed41603164c6df27d707c4f994450fea1362b3941d98ac398feba0",
+      "file": "HYD1B.wav",
+      "sha256": "321e25f7ebe34310e8d25add0b60e7635d755553efd790ed832fd95bb4820555",
+      "english": "But wealth is not just a blessing.",
+      "complete": true,
+      "scores": {
+        "1A": [
+          4.307931521907449e-05,
+          0.00019237662490922958
+        ],
+        "1B": [
+          0.9950463771820068,
+          0.9950463771820068
+        ],
+        "2A": [
+          0.00032826594542711973,
+          0.00020952531485818326
+        ],
+        "2B": [
+          0.0008015349740162492,
+          0.002055105986073613
+        ]
+      }
+    },
+    {
+      "id": "2A",
+      "seconds": [
+        164.35,
+        169.73
+      ],
+      "urdu": "حضرت آدم علیہ الصلوٰۃ والسلام ابوالبشر ہیں۔",
+      "option": "Adam, peace be upon him, is the father of humanity.",
+      "city": "Hyderabad",
+      "archive": "AllahKiNafarmaniAurUsKeSangeenAsrat",
+      "source_sha256": "c1a03ad473ed41603164c6df27d707c4f994450fea1362b3941d98ac398feba0",
+      "file": "HYD2A.wav",
+      "sha256": "8a9a74b3838a45ee046d1faed13d71d616694d9fa54f7a478b9a87baef80ea98",
+      "english": "The Prophet (peace and blessings of Allaah be upon him) is Abu'l-Bashir.",
+      "complete": true,
+      "scores": {
+        "1A": [
+          0.00034794153179973364,
+          0.0030245904345065355
+        ],
+        "1B": [
+          0.00013064686208963394,
+          0.0005766624235548079
+        ],
+        "2A": [
+          4.25604848715011e-05,
+          2.515183405193966e-05
+        ],
+        "2B": [
+          0.00044441892532631755,
+          0.003397764638066292
+        ]
+      }
+    },
+    {
+      "id": "2B",
+      "seconds": [
+        1043.95,
+        1046.87
+      ],
+      "urdu": "وہ اس کا بھی استعمال کرنے کے لیے تیار ہوتا ہے۔",
+      "option": "He is ready to use it too.",
+      "city": "Hyderabad",
+      "archive": "AllahKiNafarmaniAurUsKeSangeenAsrat",
+      "source_sha256": "c1a03ad473ed41603164c6df27d707c4f994450fea1362b3941d98ac398feba0",
+      "file": "HYD2B.wav",
+      "sha256": "fa9b30bbc736c51a84f6052c76fc517bb016880d0df46a04e517613edb12fc8c",
+      "english": "they are ready to use it as well.",
+      "complete": true,
+      "scores": {
+        "1A": [
+          0.0002214563573943451,
+          0.0005679726018570364
+        ],
+        "1B": [
+          0.0025957056786864996,
+          0.00047465096577070653
+        ],
+        "2A": [
+          0.0011259199818596244,
+          0.0003618175978772342
+        ],
+        "2B": [
+          0.9819528460502625,
+          0.9819988012313843
+        ]
+      }
+    },
+    {
+      "id": "1A",
+      "seconds": [
+        403.15,
+        406.77
+      ],
+      "urdu": "ہر وقت وہاں اللہ اللہ اللہ کا نام لیا جاتا تھا۔",
+      "option": "The name of God was mentioned there all the time.",
+      "city": "Lucknow",
+      "archive": "ApniAwladKeImanKiFikrKijiye25.05.93ShbinaMadrasaKaQeyamKeMawqePerLucknow",
+      "source_sha256": "00051e4636abbfdaf7d8ff589d4589aaefa2cfdd14a09eeefcb6a54d09fcf140",
+      "file": "LKO1A.wav",
+      "sha256": "541b404ed0dea3075edffa23205a38c879be3ed322fa530dfa789e65a5a1239f",
+      "english": "Every time, the name of Allah was given to me.",
+      "complete": true,
+      "scores": {
+        "1A": [
+          0.00022604553669225425,
+          2.9173203074606135e-05
+        ],
+        "1B": [
+          0.00016888628306332976,
+          7.423222268698737e-05
+        ],
+        "2A": [
+          0.00011452509352238849,
+          4.8195779527304694e-05
+        ],
+        "2B": [
+          1.9018561943084933e-05,
+          0.9587883353233337
+        ]
+      }
+    },
+    {
+      "id": "1B",
+      "seconds": [
+        408.64,
+        411.0
+      ],
+      "urdu": "اور پیغمبروں کے تذکرے ہوتے تھے۔",
+      "option": "And the prophets were talked about.",
+      "city": "Lucknow",
+      "archive": "ApniAwladKeImanKiFikrKijiye25.05.93ShbinaMadrasaKaQeyamKeMawqePerLucknow",
+      "source_sha256": "00051e4636abbfdaf7d8ff589d4589aaefa2cfdd14a09eeefcb6a54d09fcf140",
+      "file": "LKO1B.wav",
+      "sha256": "f23569c2ea99f24fd7ee0af427d2a68d78fdebca0c6ca30ec3bf9dbbabd470b7",
+      "english": "and the prophets were mentioned,",
+      "complete": true,
+      "scores": {
+        "1A": [
+          0.0012113639386370778,
+          0.0004678232944570482
+        ],
+        "1B": [
+          0.9986479878425598,
+          0.998214602470398
+        ],
+        "2A": [
+          0.0001489066198701039,
+          0.0004147023428231478
+        ],
+        "2B": [
+          0.0009449915960431099,
+          0.0028526613023132086
+        ]
+      }
+    },
+    {
+      "id": "2A",
+      "seconds": [
+        706.94,
+        708.48
+      ],
+      "urdu": "آپ نے ہمیں سکھایا کیا؟",
+      "option": "What did you teach us?",
+      "city": "Lucknow",
+      "archive": "ApniAwladKeImanKiFikrKijiye25.05.93ShbinaMadrasaKaQeyamKeMawqePerLucknow",
+      "source_sha256": "00051e4636abbfdaf7d8ff589d4589aaefa2cfdd14a09eeefcb6a54d09fcf140",
+      "file": "LKO2A.wav",
+      "sha256": "47b5ebd790e2f35cc7cf734adb6513b5d78f49b70eb2e7754906c0b6058d21de",
+      "english": "Did you teach me?",
+      "complete": true,
+      "scores": {
+        "1A": [
+          0.00022525092936120927,
+          0.0006258607027120888
+        ],
+        "1B": [
+          0.0007259836420416832,
+          5.791255534859374e-05
+        ],
+        "2A": [
+          0.09183216840028763,
+          0.007064491510391235
+        ],
+        "2B": [
+          8.814891771180555e-06,
+          0.0006897858693264425
+        ]
+      }
+    },
+    {
+      "id": "2B",
+      "seconds": [
+        708.51,
+        710.59
+      ],
+      "urdu": "اور ہم نے اس گھر میں دیکھا کیا؟",
+      "option": "And what did we see in this house?",
+      "city": "Lucknow",
+      "archive": "ApniAwladKeImanKiFikrKijiye25.05.93ShbinaMadrasaKaQeyamKeMawqePerLucknow",
+      "source_sha256": "00051e4636abbfdaf7d8ff589d4589aaefa2cfdd14a09eeefcb6a54d09fcf140",
+      "file": "LKO2B.wav",
+      "sha256": "968c977d062af80535fd6e92bbdf35f3b7d388ad840f86d12075f31197a65e40",
+      "english": "And what have we seen in this house?",
+      "complete": true,
+      "scores": {
+        "1A": [
+          0.00010133814066648483,
+          1.8933826140710153e-05
+        ],
+        "1B": [
+          0.0010668415343388915,
+          3.176604877808131e-05
+        ],
+        "2A": [
+          0.00017959382967092097,
+          6.921387921465794e-06
+        ],
+        "2B": [
+          0.9980263113975525,
+          0.997850775718689
+        ]
+      }
+    }
+  ]
+}

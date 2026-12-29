@@ -1,0 +1,14 @@
+{
+  "HYD": [
+    {"id":"1A","seconds":[169.86,172.48],"urdu":"تمام انسانوں کے باپ ہیں۔","option":"He is the father of all human beings."},
+    {"id":"1B","seconds":[614.03,617.14],"urdu":"لیکن دولت صرف نعمت نہیں ہوتی۔","option":"But wealth is not just a blessing."},
+    {"id":"2A","seconds":[164.35,169.73],"urdu":"حضرت آدم علیہ الصلوٰۃ والسلام ابوالبشر ہیں۔","option":"Adam, peace be upon him, is the father of humanity."},
+    {"id":"2B","seconds":[1043.95,1046.87],"urdu":"وہ اس کا بھی استعمال کرنے کے لیے تیار ہوتا ہے۔","option":"He is ready to use it too."}
+  ],
+  "LKO": [
+    {"id":"1A","seconds":[403.15,406.77],"urdu":"ہر وقت وہاں اللہ اللہ اللہ کا نام لیا جاتا تھا۔","option":"The name of God was mentioned there all the time."},
+    {"id":"1B","seconds":[408.64,411.00],"urdu":"اور پیغمبروں کے تذکرے ہوتے تھے۔","option":"And the prophets were talked about."},
+    {"id":"2A","seconds":[706.94,708.48],"urdu":"آپ نے ہمیں سکھایا کیا؟","option":"What did you teach us?"},
+    {"id":"2B","seconds":[708.51,710.59],"urdu":"اور ہم نے اس گھر میں دیکھا کیا؟","option":"And what did we see in this house?"}
+  ]
+}

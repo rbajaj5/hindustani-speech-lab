@@ -1,5 +1,27 @@
 # Hindustani Speech Lab · हिन्दुस्तानी · ہندوستانی
 
+## Hyderabad and Lucknow: can a correct translation arrive too late?
+
+[![Watch the narrated Urdu comparison with English captions](videos/urdu-preview.png)](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/urdu-playback.mp4)
+
+**[Watch or download the MP4](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/urdu-playback.mp4)** · [English captions](videos/urdu-playback.srt) · [Listen at the sources and inspect the experiment](urdu/README.md) · [Results by pair](urdu/results.json)
+
+Hear the **original Urdu voices** from two talks in India, with English narration. In Lucknow, “What did you teach us?” came out as “Did you teach me?” A meaning check withheld that clip. A different check asks whether a message that passed is **still the one requested** when playback starts.
+
+We ran speech translation, English choice verification and playback decisions on an RTX 5070 Ti Laptop GPU. Eight excerpts, four per talk, produced 12 within-talk pairs. The editing decisions and delays are simulated. The two policies use identical timing draws, meaning checks and 1.2-second waits.
+
+| Routine simulation · 12,288 schedules per policy | Timer | Queue-aware |
+|---|---:|---:|
+| Already superseded at playback | 1,586 | 274 |
+| Final intended option played | 4,758 | 5,144 |
+| No playback by 9.5 seconds | 4,426 | 5,352 |
+| Revised only after playback began | 1,518 | 1,518 |
+| Current but wrong option | 0 | 0 |
+
+**Of 1,312 prevented stale starts, 386 became final matches and 926 became silence.** All gains in final matches came from one pair per talk. When all replacement payloads were lost, both policies delivered 3,014 final matches. Queue awareness changes timing, not translation accuracy. These are repeated schedules over two talks, not a city or dialect ranking.
+
+## About the lab
+
 **Can a translator deliver the latest message without changing what the speaker meant?** This independent research repository brings the [assured translation experiments](https://github.com/rbajaj5/assured-speech-translation/tree/6cf5f4b04d248b61833b7444ef42becd319f44e5/semantic) to Hindi, Urdu and regional speech. Its first priorities are **Indian Urdu in Hyderabad and Uttar Pradesh**, and **Hindi explanations during Vedic rituals**.
 
 [Listen to Hindi and Urdu](audio/README.md) · [Indian Urdu and Dakhini directory](sources/README.md) · [Ritual Hindi](RITUAL_HINDI.md) · [All 40 text cases](results/README.md) · [Coverage register](sources/coverage.csv)
@@ -15,7 +37,7 @@
 
 The **Brahmin practitioner** collection is a priority, with opt-in participation and explicit permission. Do not infer caste from titles, surnames, language or ritual role. An officiant's Hindi explanation and a Sanskrit recitation are different kinds of speech. [Collection plan, Hindi invitation and annotation rules](RITUAL_HINDI.md).
 
-## Two separate pilots
+## Earlier pilots
 
 **1. Recorded speech → English text.** [Listen and compare](audio/README.md) includes the Hindi and Urdu originals, source transcripts, parallel English references and actual [SeamlessM4T outputs](results/speech.json). This is an exploratory speech-to-text translation check, not a dialect leaderboard or an end-to-end speech synthesis trial. The FLEURS language configurations are not city labels. The regional broadcast and BoLI links are not part of the model run.
 
@@ -32,7 +54,7 @@ The **Brahmin practitioner** collection is a priority, with opt-in participation
 
 ## Coverage and scope
 
-[249 UN M49 countries and areas](sources/coverage.csv) form the **checklist**, not a claim of exhaustive data. Two FLEURS locales have audio in this pilot. [Source leads](sources/README.md#further-leads) include South Asia, Fiji, the Caribbean, Mauritius, the Netherlands, South Africa and other diaspora settings. "Not surveyed" never means "not spoken." Country, locality, community name, language, script and speaking context are separate fields.
+[249 UN M49 countries and areas](sources/coverage.csv) form the **checklist**, not a claim of exhaustive data. Counts include four clips per FLEURS locale and eight excerpts from two talks in India. [Source leads](sources/README.md#further-leads) include South Asia, Fiji, the Caribbean, Mauritius, the Netherlands, South Africa and other diaspora settings. "Not surveyed" never means "not spoken." Country, locality, community name, language, script and speaking context are separate fields.
 
 Hindi and Urdu are not confined to national borders. Do not reduce their differences to script, or label every neighboring language a dialect of standard Hindi. The [Linguistic Survey of India: Uttar Pradesh](https://censusindia.gov.in/nada/index.php/catalog/45240/download/48950/LSI_UTTAR_PRADESH.pdf) and [research on Hindi-Urdu and Dakani](https://doi.org/10.1515/jsall-2025-0006) motivate distinguishing regional histories. The [directory](sources/README.md) also indexes 100 Awadhi and 100 Braj Bhasha records for **separate** comparison.
 

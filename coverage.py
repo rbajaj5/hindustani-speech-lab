@@ -35,6 +35,9 @@ def write():
     for row in json.loads(Path("audio/manifest.json").read_text(encoding="utf8"))["items"]:
         iso=row["language"].split("_")[1].upper()
         tested[iso]=tested.get(iso,0)+1
+    for clip in json.loads(Path("urdu/manifest.json").read_text(encoding="utf8"))["items"]:
+        assert clip["city"] in {"Hyderabad", "Lucknow"}
+        tested["IN"] += 1
     with (src/"coverage.csv").open("w",encoding="utf8",newline="") as f:
         w=csv.writer(f,lineterminator="\n")
         w.writerow(["iso2","country_or_area","included_speech_clips","scope","target_or_lead","context_url"])
@@ -44,6 +47,9 @@ def write():
             w.writerow([key,a["country_or_area"],n,"pilot" if n else
                         "lead only" if key in LEADS else "not surveyed",*LEADS.get(key,("",""))])
     out=["# Listening directory","",
+         "[Hyderabad and Lucknow listening study](../urdu/README.md): eight Urdu clips from two "
+         "talks in India. The counts below also include four Hindi and four Urdu FLEURS clips. "
+         "These archival talks are distinct from the bulletin links below.","",
          f"The [coverage register](coverage.csv) starts from [UN M49]({UN}) countries and areas. "
          "It is a research checklist, not a distribution map. Zero is not evidence of absence. "
          "A broadcast location is not a speaker's birthplace, accent, caste or nationality.","",

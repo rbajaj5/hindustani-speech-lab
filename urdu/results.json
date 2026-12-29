@@ -1,0 +1,1319 @@
+{
+  "backend": "cuda",
+  "scalar_checked": true,
+  "seed": 281226,
+  "profiles": {
+    "routine": [
+      0.5,
+      0.05,
+      0.05,
+      9500
+    ],
+    "lost_payload": [
+      0.5,
+      0.05,
+      1,
+      9500
+    ]
+  },
+  "policies": {
+    "timer": [
+      1200,
+      false
+    ],
+    "queue": [
+      1200,
+      true
+    ]
+  },
+  "cut": 0.7,
+  "trials_per_pair": 1024,
+  "scores_sha256": "092739b73ec94b4f2ca35ccc1535eeebf5b0ccdcffb070d502429f6f0830e2d6",
+  "code": {
+    "compare.py": "63f3c1791af4c499e954526103bd72441bd7bc93d4eccf86d08dd077d8ea6363",
+    "prepare.py": "64af1cccd6f5b558a207092fe56a1f09dae8fc235b128282460bb029565aea96",
+    "replay.py": "1bbcd483f974e24c6950d00fb707afc9d5d5271ef100cc407cd6d4ed0bad1d58",
+    "cuts.json": "bf14f4b0f95ba3a7783c980b2d77f9f6b4f925ceca3223abfbfebe1d7fe4b7c1"
+  },
+  "pairs": {
+    "Hyderabad 1A+1B": {
+      "picks": [
+        null,
+        1
+      ],
+      "topic": "archive:1A+1B",
+      "versions": [
+        [
+          false,
+          false,
+          800,
+          800
+        ],
+        [
+          true,
+          true,
+          800,
+          800
+        ]
+      ],
+      "routine": {
+        "timer": {
+          "silence": 297,
+          "stale": 135,
+          "revised_later": 133,
+          "wrong_option": 0,
+          "intended_option": 459,
+          "mean_play_ms_if_played": 4490.78
+        },
+        "queue": {
+          "silence": 414,
+          "stale": 18,
+          "revised_later": 133,
+          "wrong_option": 0,
+          "intended_option": 459,
+          "mean_play_ms_if_played": 4654.5
+        },
+        "changes": {
+          "stale -> silence": 117
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 7,
+            "tape": [
+              2742,
+              4125,
+              1852,
+              1042,
+              9500,
+              1,
+              0,
+              1,
+              0
+            ],
+            "timer_ms": 3942,
+            "queue_ms": -1
+          }
+        }
+      },
+      "lost_payload": {
+        "timer": {
+          "silence": 512,
+          "stale": 135,
+          "revised_later": 133,
+          "wrong_option": 0,
+          "intended_option": 244,
+          "mean_play_ms_if_played": 3611.23
+        },
+        "queue": {
+          "silence": 627,
+          "stale": 20,
+          "revised_later": 133,
+          "wrong_option": 0,
+          "intended_option": 244,
+          "mean_play_ms_if_played": 3604.34
+        },
+        "changes": {
+          "stale -> silence": 115
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 7,
+            "tape": [
+              2742,
+              10000000,
+              1852,
+              1042,
+              9500,
+              1,
+              0,
+              1,
+              0
+            ],
+            "timer_ms": 3942,
+            "queue_ms": -1
+          }
+        }
+      }
+    },
+    "Hyderabad 1A+2A": {
+      "picks": [
+        null,
+        null
+      ],
+      "topic": "archive:1A+2A",
+      "versions": [
+        [
+          false,
+          false,
+          800,
+          800
+        ],
+        [
+          false,
+          false,
+          800,
+          800
+        ]
+      ],
+      "routine": {
+        "timer": {
+          "silence": 1024,
+          "stale": 0,
+          "revised_later": 0,
+          "wrong_option": 0,
+          "intended_option": 0,
+          "mean_play_ms_if_played": null
+        },
+        "queue": {
+          "silence": 1024,
+          "stale": 0,
+          "revised_later": 0,
+          "wrong_option": 0,
+          "intended_option": 0,
+          "mean_play_ms_if_played": null
+        },
+        "changes": {},
+        "first_examples": {}
+      },
+      "lost_payload": {
+        "timer": {
+          "silence": 1024,
+          "stale": 0,
+          "revised_later": 0,
+          "wrong_option": 0,
+          "intended_option": 0,
+          "mean_play_ms_if_played": null
+        },
+        "queue": {
+          "silence": 1024,
+          "stale": 0,
+          "revised_later": 0,
+          "wrong_option": 0,
+          "intended_option": 0,
+          "mean_play_ms_if_played": null
+        },
+        "changes": {},
+        "first_examples": {}
+      }
+    },
+    "Hyderabad 1A+2B": {
+      "picks": [
+        null,
+        1
+      ],
+      "topic": "archive:1A+2B",
+      "versions": [
+        [
+          false,
+          false,
+          800,
+          800
+        ],
+        [
+          true,
+          true,
+          800,
+          800
+        ]
+      ],
+      "routine": {
+        "timer": {
+          "silence": 301,
+          "stale": 139,
+          "revised_later": 106,
+          "wrong_option": 0,
+          "intended_option": 478,
+          "mean_play_ms_if_played": 4473.18
+        },
+        "queue": {
+          "silence": 417,
+          "stale": 23,
+          "revised_later": 106,
+          "wrong_option": 0,
+          "intended_option": 478,
+          "mean_play_ms_if_played": 4631.51
+        },
+        "changes": {
+          "stale -> silence": 116
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 3,
+            "tape": [
+              1755,
+              4098,
+              2431,
+              2014,
+              9500,
+              1,
+              0,
+              1,
+              0
+            ],
+            "timer_ms": 2955,
+            "queue_ms": -1
+          }
+        }
+      },
+      "lost_payload": {
+        "timer": {
+          "silence": 512,
+          "stale": 139,
+          "revised_later": 106,
+          "wrong_option": 0,
+          "intended_option": 267,
+          "mean_play_ms_if_played": 3560.84
+        },
+        "queue": {
+          "silence": 626,
+          "stale": 25,
+          "revised_later": 106,
+          "wrong_option": 0,
+          "intended_option": 267,
+          "mean_play_ms_if_played": 3536.33
+        },
+        "changes": {
+          "stale -> silence": 114
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 3,
+            "tape": [
+              1755,
+              10000000,
+              2431,
+              2014,
+              9500,
+              1,
+              0,
+              1,
+              0
+            ],
+            "timer_ms": 2955,
+            "queue_ms": -1
+          }
+        }
+      }
+    },
+    "Hyderabad 1B+2A": {
+      "picks": [
+        0,
+        null
+      ],
+      "topic": "archive:1B+2A",
+      "versions": [
+        [
+          true,
+          true,
+          800,
+          800
+        ],
+        [
+          false,
+          false,
+          800,
+          800
+        ]
+      ],
+      "routine": {
+        "timer": {
+          "silence": 297,
+          "stale": 139,
+          "revised_later": 127,
+          "wrong_option": 0,
+          "intended_option": 461,
+          "mean_play_ms_if_played": 4561.96
+        },
+        "queue": {
+          "silence": 409,
+          "stale": 27,
+          "revised_later": 127,
+          "wrong_option": 0,
+          "intended_option": 461,
+          "mean_play_ms_if_played": 4715.75
+        },
+        "changes": {
+          "stale -> silence": 112
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 14,
+            "tape": [
+              1789,
+              4590,
+              2709,
+              2223,
+              9500,
+              1,
+              0,
+              1,
+              0
+            ],
+            "timer_ms": 2989,
+            "queue_ms": -1
+          }
+        }
+      },
+      "lost_payload": {
+        "timer": {
+          "silence": 512,
+          "stale": 139,
+          "revised_later": 127,
+          "wrong_option": 0,
+          "intended_option": 246,
+          "mean_play_ms_if_played": 3611.36
+        },
+        "queue": {
+          "silence": 622,
+          "stale": 29,
+          "revised_later": 127,
+          "wrong_option": 0,
+          "intended_option": 246,
+          "mean_play_ms_if_played": 3581.67
+        },
+        "changes": {
+          "stale -> silence": 110
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 14,
+            "tape": [
+              1789,
+              10000000,
+              2709,
+              2223,
+              9500,
+              1,
+              0,
+              1,
+              0
+            ],
+            "timer_ms": 2989,
+            "queue_ms": -1
+          }
+        }
+      }
+    },
+    "Hyderabad 1B+2B": {
+      "picks": [
+        0,
+        1
+      ],
+      "topic": "archive:1B+2B",
+      "versions": [
+        [
+          true,
+          true,
+          800,
+          800
+        ],
+        [
+          true,
+          true,
+          800,
+          800
+        ]
+      ],
+      "routine": {
+        "timer": {
+          "silence": 0,
+          "stale": 255,
+          "revised_later": 262,
+          "wrong_option": 0,
+          "intended_option": 507,
+          "mean_play_ms_if_played": 3610.6
+        },
+        "queue": {
+          "silence": 13,
+          "stale": 49,
+          "revised_later": 262,
+          "wrong_option": 0,
+          "intended_option": 700,
+          "mean_play_ms_if_played": 3965.62
+        },
+        "changes": {
+          "stale -> silence": 13,
+          "stale -> intended_option": 193
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 8,
+            "tape": [
+              2702,
+              10000000,
+              2894,
+              2835,
+              9500,
+              1,
+              1,
+              1,
+              1
+            ],
+            "timer_ms": 3902,
+            "queue_ms": -1
+          },
+          "stale -> intended_option": {
+            "index": 10,
+            "tape": [
+              2791,
+              3976,
+              10000000,
+              1530,
+              9500,
+              1,
+              1,
+              1,
+              1
+            ],
+            "timer_ms": 3991,
+            "queue_ms": 5176
+          }
+        }
+      },
+      "lost_payload": {
+        "timer": {
+          "silence": 0,
+          "stale": 268,
+          "revised_later": 262,
+          "wrong_option": 0,
+          "intended_option": 494,
+          "mean_play_ms_if_played": 3616.65
+        },
+        "queue": {
+          "silence": 216,
+          "stale": 52,
+          "revised_later": 262,
+          "wrong_option": 0,
+          "intended_option": 494,
+          "mean_play_ms_if_played": 3579.43
+        },
+        "changes": {
+          "stale -> silence": 216
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 8,
+            "tape": [
+              2702,
+              10000000,
+              2894,
+              2835,
+              9500,
+              1,
+              1,
+              1,
+              1
+            ],
+            "timer_ms": 3902,
+            "queue_ms": -1
+          }
+        }
+      }
+    },
+    "Hyderabad 2A+2B": {
+      "picks": [
+        null,
+        1
+      ],
+      "topic": "archive:2A+2B",
+      "versions": [
+        [
+          false,
+          false,
+          800,
+          800
+        ],
+        [
+          true,
+          true,
+          800,
+          800
+        ]
+      ],
+      "routine": {
+        "timer": {
+          "silence": 294,
+          "stale": 125,
+          "revised_later": 131,
+          "wrong_option": 0,
+          "intended_option": 474,
+          "mean_play_ms_if_played": 4560.76
+        },
+        "queue": {
+          "silence": 399,
+          "stale": 20,
+          "revised_later": 131,
+          "wrong_option": 0,
+          "intended_option": 474,
+          "mean_play_ms_if_played": 4697.45
+        },
+        "changes": {
+          "stale -> silence": 105
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 1,
+            "tape": [
+              3071,
+              4482,
+              2612,
+              2133,
+              9500,
+              1,
+              0,
+              1,
+              0
+            ],
+            "timer_ms": 4271,
+            "queue_ms": -1
+          }
+        }
+      },
+      "lost_payload": {
+        "timer": {
+          "silence": 512,
+          "stale": 125,
+          "revised_later": 131,
+          "wrong_option": 0,
+          "intended_option": 256,
+          "mean_play_ms_if_played": 3638.79
+        },
+        "queue": {
+          "silence": 614,
+          "stale": 23,
+          "revised_later": 131,
+          "wrong_option": 0,
+          "intended_option": 256,
+          "mean_play_ms_if_played": 3613.51
+        },
+        "changes": {
+          "stale -> silence": 102
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 1,
+            "tape": [
+              3071,
+              10000000,
+              2612,
+              2133,
+              9500,
+              1,
+              0,
+              1,
+              0
+            ],
+            "timer_ms": 4271,
+            "queue_ms": -1
+          }
+        }
+      }
+    },
+    "Lucknow 1A+1B": {
+      "picks": [
+        null,
+        1
+      ],
+      "topic": "archive:1A+1B",
+      "versions": [
+        [
+          false,
+          false,
+          800,
+          800
+        ],
+        [
+          true,
+          true,
+          800,
+          800
+        ]
+      ],
+      "routine": {
+        "timer": {
+          "silence": 297,
+          "stale": 135,
+          "revised_later": 133,
+          "wrong_option": 0,
+          "intended_option": 459,
+          "mean_play_ms_if_played": 4490.78
+        },
+        "queue": {
+          "silence": 414,
+          "stale": 18,
+          "revised_later": 133,
+          "wrong_option": 0,
+          "intended_option": 459,
+          "mean_play_ms_if_played": 4654.5
+        },
+        "changes": {
+          "stale -> silence": 117
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 7,
+            "tape": [
+              2742,
+              4125,
+              1852,
+              1042,
+              9500,
+              1,
+              0,
+              1,
+              0
+            ],
+            "timer_ms": 3942,
+            "queue_ms": -1
+          }
+        }
+      },
+      "lost_payload": {
+        "timer": {
+          "silence": 512,
+          "stale": 135,
+          "revised_later": 133,
+          "wrong_option": 0,
+          "intended_option": 244,
+          "mean_play_ms_if_played": 3611.23
+        },
+        "queue": {
+          "silence": 627,
+          "stale": 20,
+          "revised_later": 133,
+          "wrong_option": 0,
+          "intended_option": 244,
+          "mean_play_ms_if_played": 3604.34
+        },
+        "changes": {
+          "stale -> silence": 115
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 7,
+            "tape": [
+              2742,
+              10000000,
+              1852,
+              1042,
+              9500,
+              1,
+              0,
+              1,
+              0
+            ],
+            "timer_ms": 3942,
+            "queue_ms": -1
+          }
+        }
+      }
+    },
+    "Lucknow 1A+2A": {
+      "picks": [
+        null,
+        null
+      ],
+      "topic": "archive:1A+2A",
+      "versions": [
+        [
+          false,
+          false,
+          800,
+          800
+        ],
+        [
+          false,
+          false,
+          800,
+          800
+        ]
+      ],
+      "routine": {
+        "timer": {
+          "silence": 1024,
+          "stale": 0,
+          "revised_later": 0,
+          "wrong_option": 0,
+          "intended_option": 0,
+          "mean_play_ms_if_played": null
+        },
+        "queue": {
+          "silence": 1024,
+          "stale": 0,
+          "revised_later": 0,
+          "wrong_option": 0,
+          "intended_option": 0,
+          "mean_play_ms_if_played": null
+        },
+        "changes": {},
+        "first_examples": {}
+      },
+      "lost_payload": {
+        "timer": {
+          "silence": 1024,
+          "stale": 0,
+          "revised_later": 0,
+          "wrong_option": 0,
+          "intended_option": 0,
+          "mean_play_ms_if_played": null
+        },
+        "queue": {
+          "silence": 1024,
+          "stale": 0,
+          "revised_later": 0,
+          "wrong_option": 0,
+          "intended_option": 0,
+          "mean_play_ms_if_played": null
+        },
+        "changes": {},
+        "first_examples": {}
+      }
+    },
+    "Lucknow 1A+2B": {
+      "picks": [
+        null,
+        1
+      ],
+      "topic": "archive:1A+2B",
+      "versions": [
+        [
+          false,
+          false,
+          800,
+          800
+        ],
+        [
+          true,
+          true,
+          800,
+          800
+        ]
+      ],
+      "routine": {
+        "timer": {
+          "silence": 301,
+          "stale": 139,
+          "revised_later": 106,
+          "wrong_option": 0,
+          "intended_option": 478,
+          "mean_play_ms_if_played": 4473.18
+        },
+        "queue": {
+          "silence": 417,
+          "stale": 23,
+          "revised_later": 106,
+          "wrong_option": 0,
+          "intended_option": 478,
+          "mean_play_ms_if_played": 4631.51
+        },
+        "changes": {
+          "stale -> silence": 116
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 3,
+            "tape": [
+              1755,
+              4098,
+              2431,
+              2014,
+              9500,
+              1,
+              0,
+              1,
+              0
+            ],
+            "timer_ms": 2955,
+            "queue_ms": -1
+          }
+        }
+      },
+      "lost_payload": {
+        "timer": {
+          "silence": 512,
+          "stale": 139,
+          "revised_later": 106,
+          "wrong_option": 0,
+          "intended_option": 267,
+          "mean_play_ms_if_played": 3560.84
+        },
+        "queue": {
+          "silence": 626,
+          "stale": 25,
+          "revised_later": 106,
+          "wrong_option": 0,
+          "intended_option": 267,
+          "mean_play_ms_if_played": 3536.33
+        },
+        "changes": {
+          "stale -> silence": 114
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 3,
+            "tape": [
+              1755,
+              10000000,
+              2431,
+              2014,
+              9500,
+              1,
+              0,
+              1,
+              0
+            ],
+            "timer_ms": 2955,
+            "queue_ms": -1
+          }
+        }
+      }
+    },
+    "Lucknow 1B+2A": {
+      "picks": [
+        0,
+        null
+      ],
+      "topic": "archive:1B+2A",
+      "versions": [
+        [
+          true,
+          true,
+          800,
+          800
+        ],
+        [
+          false,
+          false,
+          800,
+          800
+        ]
+      ],
+      "routine": {
+        "timer": {
+          "silence": 297,
+          "stale": 139,
+          "revised_later": 127,
+          "wrong_option": 0,
+          "intended_option": 461,
+          "mean_play_ms_if_played": 4561.96
+        },
+        "queue": {
+          "silence": 409,
+          "stale": 27,
+          "revised_later": 127,
+          "wrong_option": 0,
+          "intended_option": 461,
+          "mean_play_ms_if_played": 4715.75
+        },
+        "changes": {
+          "stale -> silence": 112
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 14,
+            "tape": [
+              1789,
+              4590,
+              2709,
+              2223,
+              9500,
+              1,
+              0,
+              1,
+              0
+            ],
+            "timer_ms": 2989,
+            "queue_ms": -1
+          }
+        }
+      },
+      "lost_payload": {
+        "timer": {
+          "silence": 512,
+          "stale": 139,
+          "revised_later": 127,
+          "wrong_option": 0,
+          "intended_option": 246,
+          "mean_play_ms_if_played": 3611.36
+        },
+        "queue": {
+          "silence": 622,
+          "stale": 29,
+          "revised_later": 127,
+          "wrong_option": 0,
+          "intended_option": 246,
+          "mean_play_ms_if_played": 3581.67
+        },
+        "changes": {
+          "stale -> silence": 110
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 14,
+            "tape": [
+              1789,
+              10000000,
+              2709,
+              2223,
+              9500,
+              1,
+              0,
+              1,
+              0
+            ],
+            "timer_ms": 2989,
+            "queue_ms": -1
+          }
+        }
+      }
+    },
+    "Lucknow 1B+2B": {
+      "picks": [
+        0,
+        1
+      ],
+      "topic": "archive:1B+2B",
+      "versions": [
+        [
+          true,
+          true,
+          800,
+          800
+        ],
+        [
+          true,
+          true,
+          800,
+          800
+        ]
+      ],
+      "routine": {
+        "timer": {
+          "silence": 0,
+          "stale": 255,
+          "revised_later": 262,
+          "wrong_option": 0,
+          "intended_option": 507,
+          "mean_play_ms_if_played": 3610.6
+        },
+        "queue": {
+          "silence": 13,
+          "stale": 49,
+          "revised_later": 262,
+          "wrong_option": 0,
+          "intended_option": 700,
+          "mean_play_ms_if_played": 3965.62
+        },
+        "changes": {
+          "stale -> silence": 13,
+          "stale -> intended_option": 193
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 8,
+            "tape": [
+              2702,
+              10000000,
+              2894,
+              2835,
+              9500,
+              1,
+              1,
+              1,
+              1
+            ],
+            "timer_ms": 3902,
+            "queue_ms": -1
+          },
+          "stale -> intended_option": {
+            "index": 10,
+            "tape": [
+              2791,
+              3976,
+              10000000,
+              1530,
+              9500,
+              1,
+              1,
+              1,
+              1
+            ],
+            "timer_ms": 3991,
+            "queue_ms": 5176
+          }
+        }
+      },
+      "lost_payload": {
+        "timer": {
+          "silence": 0,
+          "stale": 268,
+          "revised_later": 262,
+          "wrong_option": 0,
+          "intended_option": 494,
+          "mean_play_ms_if_played": 3616.65
+        },
+        "queue": {
+          "silence": 216,
+          "stale": 52,
+          "revised_later": 262,
+          "wrong_option": 0,
+          "intended_option": 494,
+          "mean_play_ms_if_played": 3579.43
+        },
+        "changes": {
+          "stale -> silence": 216
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 8,
+            "tape": [
+              2702,
+              10000000,
+              2894,
+              2835,
+              9500,
+              1,
+              1,
+              1,
+              1
+            ],
+            "timer_ms": 3902,
+            "queue_ms": -1
+          }
+        }
+      }
+    },
+    "Lucknow 2A+2B": {
+      "picks": [
+        null,
+        1
+      ],
+      "topic": "archive:2A+2B",
+      "versions": [
+        [
+          false,
+          false,
+          800,
+          800
+        ],
+        [
+          true,
+          true,
+          800,
+          800
+        ]
+      ],
+      "routine": {
+        "timer": {
+          "silence": 294,
+          "stale": 125,
+          "revised_later": 131,
+          "wrong_option": 0,
+          "intended_option": 474,
+          "mean_play_ms_if_played": 4560.76
+        },
+        "queue": {
+          "silence": 399,
+          "stale": 20,
+          "revised_later": 131,
+          "wrong_option": 0,
+          "intended_option": 474,
+          "mean_play_ms_if_played": 4697.45
+        },
+        "changes": {
+          "stale -> silence": 105
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 1,
+            "tape": [
+              3071,
+              4482,
+              2612,
+              2133,
+              9500,
+              1,
+              0,
+              1,
+              0
+            ],
+            "timer_ms": 4271,
+            "queue_ms": -1
+          }
+        }
+      },
+      "lost_payload": {
+        "timer": {
+          "silence": 512,
+          "stale": 125,
+          "revised_later": 131,
+          "wrong_option": 0,
+          "intended_option": 256,
+          "mean_play_ms_if_played": 3638.79
+        },
+        "queue": {
+          "silence": 614,
+          "stale": 23,
+          "revised_later": 131,
+          "wrong_option": 0,
+          "intended_option": 256,
+          "mean_play_ms_if_played": 3613.51
+        },
+        "changes": {
+          "stale -> silence": 102
+        },
+        "first_examples": {
+          "stale -> silence": {
+            "index": 1,
+            "tape": [
+              3071,
+              10000000,
+              2612,
+              2133,
+              9500,
+              1,
+              0,
+              1,
+              0
+            ],
+            "timer_ms": 4271,
+            "queue_ms": -1
+          }
+        }
+      }
+    }
+  },
+  "routine": {
+    "Hyderabad": {
+      "timer": {
+        "silence": 2213,
+        "stale": 793,
+        "revised_later": 759,
+        "wrong_option": 0,
+        "intended_option": 2379,
+        "mean_play_ms_if_played": 4284.42
+      },
+      "queue": {
+        "silence": 2676,
+        "stale": 137,
+        "revised_later": 759,
+        "wrong_option": 0,
+        "intended_option": 2572,
+        "mean_play_ms_if_played": 4468.25
+      },
+      "changes": {
+        "stale -> silence": 463,
+        "stale -> intended_option": 193
+      }
+    },
+    "Lucknow": {
+      "timer": {
+        "silence": 2213,
+        "stale": 793,
+        "revised_later": 759,
+        "wrong_option": 0,
+        "intended_option": 2379,
+        "mean_play_ms_if_played": 4284.42
+      },
+      "queue": {
+        "silence": 2676,
+        "stale": 137,
+        "revised_later": 759,
+        "wrong_option": 0,
+        "intended_option": 2572,
+        "mean_play_ms_if_played": 4468.25
+      },
+      "changes": {
+        "stale -> silence": 463,
+        "stale -> intended_option": 193
+      }
+    },
+    "pooled": {
+      "timer": {
+        "silence": 4426,
+        "stale": 1586,
+        "revised_later": 1518,
+        "wrong_option": 0,
+        "intended_option": 4758,
+        "mean_play_ms_if_played": 4284.42
+      },
+      "queue": {
+        "silence": 5352,
+        "stale": 274,
+        "revised_later": 1518,
+        "wrong_option": 0,
+        "intended_option": 5144,
+        "mean_play_ms_if_played": 4468.25
+      },
+      "changes": {
+        "stale -> silence": 926,
+        "stale -> intended_option": 386
+      }
+    }
+  },
+  "lost_payload": {
+    "Hyderabad": {
+      "timer": {
+        "silence": 3072,
+        "stale": 806,
+        "revised_later": 759,
+        "wrong_option": 0,
+        "intended_option": 1507,
+        "mean_play_ms_if_played": 3609.25
+      },
+      "queue": {
+        "silence": 3729,
+        "stale": 149,
+        "revised_later": 759,
+        "wrong_option": 0,
+        "intended_option": 1507,
+        "mean_play_ms_if_played": 3582.58
+      },
+      "changes": {
+        "stale -> silence": 657
+      }
+    },
+    "Lucknow": {
+      "timer": {
+        "silence": 3072,
+        "stale": 806,
+        "revised_later": 759,
+        "wrong_option": 0,
+        "intended_option": 1507,
+        "mean_play_ms_if_played": 3609.25
+      },
+      "queue": {
+        "silence": 3729,
+        "stale": 149,
+        "revised_later": 759,
+        "wrong_option": 0,
+        "intended_option": 1507,
+        "mean_play_ms_if_played": 3582.58
+      },
+      "changes": {
+        "stale -> silence": 657
+      }
+    },
+    "pooled": {
+      "timer": {
+        "silence": 6144,
+        "stale": 1612,
+        "revised_later": 1518,
+        "wrong_option": 0,
+        "intended_option": 3014,
+        "mean_play_ms_if_played": 3609.25
+      },
+      "queue": {
+        "silence": 7458,
+        "stale": 298,
+        "revised_later": 1518,
+        "wrong_option": 0,
+        "intended_option": 3014,
+        "mean_play_ms_if_played": 3582.58
+      },
+      "changes": {
+        "stale -> silence": 1314
+      }
+    }
+  }
+}

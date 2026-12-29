@@ -1,0 +1,178 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 0, 0",
+  "torch": "2.12.0.dev20260408+cu128",
+  "cuda": "12.8",
+  "peak_mib": 2944.5,
+  "model": "facebook/seamless-m4t-v2-large",
+  "revision": "5f8cc790b19fc3f67a61c105133b20b34e3dcb76",
+  "weights": {
+    "model-00001-of-00002.safetensors": "85cab984fbc111f8713827c440499453b9e66f262862866eeed8725c302ba2ac",
+    "model-00002-of-00002.safetensors": "9536dc05892a6ca8410bcfea763dde422e2430c3cc1f3acd26c55182c8989017"
+  },
+  "evidence": "ca5d7410e27cf666f40f35b4ea290d26d378df7d1428adf50b81264cac3b21f3",
+  "code": "4e43090780bebbaffeccb33c08106ded5dc03f1e17e38d3a91758eecf4867939",
+  "rows": [
+    {
+      "file": "HYD1A.wav",
+      "translation": "All human beings are fathers.",
+      "ms": 1298.61,
+      "token_ids": [
+        3,
+        256022,
+        3619,
+        10364,
+        488,
+        2958,
+        3180,
+        67259,
+        220,
+        247676,
+        3
+      ]
+    },
+    {
+      "file": "HYD1B.wav",
+      "translation": "But wealth is not just a blessing.",
+      "ms": 411.93,
+      "token_ids": [
+        3,
+        256022,
+        17966,
+        899,
+        11392,
+        254,
+        2984,
+        13674,
+        10,
+        85449,
+        96,
+        247676,
+        3
+      ]
+    },
+    {
+      "file": "HYD2A.wav",
+      "translation": "The Prophet (peace and blessings of Allaah be upon him) is Abu'l-Bashir.",
+      "ms": 662.21,
+      "token_ids": [
+        3,
+        256022,
+        1078,
+        215431,
+        107,
+        219142,
+        447,
+        85449,
+        2958,
+        290,
+        183271,
+        488,
+        79734,
+        14162,
+        247789,
+        254,
+        38625,
+        247729,
+        247670,
+        247711,
+        247772,
+        996,
+        36,
+        247676,
+        3
+      ]
+    },
+    {
+      "file": "HYD2B.wav",
+      "translation": "they are ready to use it as well.",
+      "ms": 377.62,
+      "token_ids": [
+        3,
+        256022,
+        10143,
+        3180,
+        110717,
+        243,
+        16819,
+        955,
+        443,
+        19794,
+        247676,
+        3
+      ]
+    },
+    {
+      "file": "LKO1A.wav",
+      "translation": "Every time, the name of Allah was given to me.",
+      "ms": 515.35,
+      "token_ids": [
+        3,
+        256022,
+        80430,
+        9164,
+        247681,
+        321,
+        23995,
+        290,
+        6721,
+        1322,
+        66671,
+        243,
+        389,
+        247676,
+        3
+      ]
+    },
+    {
+      "file": "LKO1B.wav",
+      "translation": "and the prophets were mentioned,",
+      "ms": 392.47,
+      "token_ids": [
+        3,
+        256022,
+        447,
+        321,
+        132795,
+        1924,
+        12154,
+        218719,
+        247681,
+        3
+      ]
+    },
+    {
+      "file": "LKO2A.wav",
+      "translation": "Did you teach me?",
+      "ms": 342.78,
+      "token_ids": [
+        3,
+        256022,
+        45460,
+        3626,
+        46850,
+        389,
+        247805,
+        3
+      ]
+    },
+    {
+      "file": "LKO2B.wav",
+      "translation": "And what have we seen in this house?",
+      "ms": 407.87,
+      "token_ids": [
+        3,
+        256022,
+        4275,
+        11456,
+        4942,
+        899,
+        14490,
+        70,
+        6642,
+        52599,
+        247805,
+        3
+      ]
+    }
+  ]
+}

@@ -21,7 +21,7 @@ class Lab(unittest.TestCase):
             rows=list(csv.DictReader(f))
         self.assertEqual(len({r["iso2"] for r in rows}),249)
         self.assertEqual({r["iso2"]:int(r["included_speech_clips"]) for r in rows
-                          if int(r["included_speech_clips"])},{"IN":4,"PK":4})
+                          if int(r["included_speech_clips"])},{"IN":12,"PK":4})
         for k in ("hyderabad","awadhi","braj"):
             urls=read("sources/"+k+".json")
             self.assertEqual(len(set(urls)),100)

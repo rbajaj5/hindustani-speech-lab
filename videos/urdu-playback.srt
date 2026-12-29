@@ -1,0 +1,83 @@
+1
+00:00:00,210 --> 00:00:08,573
+When a listener hears the wrong message, there are two questions to ask. Did the translator change its meaning? Or was the message already out of date?
+
+2
+00:00:09,133 --> 00:00:18,306
+Listen to four excerpts from two Urdu talks recorded in India. The voices are real. The order changes and delays we'll test are simulated.
+
+3
+00:00:18,866 --> 00:00:21,810
+First, Hyderabad. Listen for the word for father.
+
+4
+00:00:22,660 --> 00:00:25,280
+[Original Urdu, Hyderabad] He is the father of all human beings.
+
+5
+00:00:26,090 --> 00:00:34,794
+One father of all people became a claim that all people are fathers. Our meaning check withheld this clip. Listen to another line from the same talk.
+
+6
+00:00:35,644 --> 00:00:38,754
+[Original Urdu, Hyderabad] But wealth is not just a blessing.
+
+7
+00:00:39,564 --> 00:00:44,577
+Here the English translation matched our reference. The clip was eligible for playback.
+
+8
+00:00:45,137 --> 00:00:47,420
+Now, Lucknow. Listen to the question.
+
+9
+00:00:48,270 --> 00:00:49,810
+[Original Urdu, Lucknow] What did you teach us?
+
+10
+00:00:50,620 --> 00:00:57,191
+What did you teach us became Did you teach me. Both the question and the pronoun changed. Compare the next line.
+
+11
+00:00:58,041 --> 00:01:00,121
+[Original Urdu, Lucknow] And what did we see in this house?
+
+12
+00:01:00,931 --> 00:01:10,616
+This time the model kept the question intact. In all, four of the eight clips passed. That's a check against two English choices, not a guarantee of accuracy.
+
+13
+00:01:11,176 --> 00:01:22,632
+Now imagine an editor choosing which excerpt to play. The editor switches from a passage about the prophets to the question about the house. That's our simulated update, not a correction by the speaker.
+
+14
+00:01:23,192 --> 00:01:30,232
+Both players wait one point two seconds once a clip is ready. Watch what happens when a notice arrives during that wait.
+
+15
+00:01:30,792 --> 00:01:35,997
+The notice arrives. The timer starts the old clip anyway. The queue cancels that start.
+
+16
+00:01:36,557 --> 00:01:45,795
+The replacement arrives and passes the same wait. The queue starts the requested clip about two and a half seconds later than the timer started the old one.
+
+17
+00:01:46,355 --> 00:01:57,960
+We translated on a laptop G P U and replayed every possible pair within each talk. That gives twelve thousand, two hundred and eighty eight routine schedules, from just eight clips.
+
+18
+00:01:58,520 --> 00:02:04,109
+Checking the queue prevented thirteen hundred and twelve stale starts. What did listeners get instead?
+
+19
+00:02:04,669 --> 00:02:14,013
+Three hundred and eighty six times, they got the final requested option. More often, nine hundred and twenty six times, nothing played by the deadline.
+
+20
+00:02:14,573 --> 00:02:21,613
+What if every replacement goes missing? The queue still blocks old messages, but delivers no extra final matches.
+
+21
+00:02:22,173 --> 00:02:32,499
+So the queue can protect a listener from an outdated choice. It can't fix a mistranslation. And when a replacement is missing, the listener needs to know why the player went quiet.
