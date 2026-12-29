@@ -1,0 +1,693 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 0, 0",
+  "cuda": "12.8",
+  "torch": "2.12.0.dev20260408+cu128",
+  "numpy": "2.4.2",
+  "scipy": "1.17.1",
+  "peak_allocated_bytes": 331526656,
+  "test": {
+    "code": "77a17c4e64ca0491251b8e6a50f928b08725b8089e8b3da472bae72a519308b7",
+    "manifest": "35f154e5ad3dbb05ec631c9866489043ab6c30f816a9d402f509818c332c5580",
+    "settings": {
+      "rate": 16000,
+      "window": 2560,
+      "hop": 1280,
+      "lag": [
+        3200,
+        24000
+      ],
+      "min_rms": 0.005,
+      "threshold": 0.995,
+      "seed": 281226,
+      "gap": 1381
+    },
+    "counts": {
+      "single_original": {
+        "pass": 3,
+        "review": 0
+      },
+      "exact_retry": {
+        "pass": 0,
+        "review": 11
+      },
+      "gain_noise_retry": {
+        "pass": 0,
+        "review": 11
+      },
+      "stretch_retry": {
+        "pass": 11,
+        "review": 0
+      },
+      "intentional_copy": {
+        "pass": 0,
+        "review": 3
+      },
+      "edited_distinct": {
+        "pass": 6,
+        "review": 0
+      },
+      "natural_repeat": {
+        "pass": 8,
+        "review": 0
+      }
+    },
+    "rows": [
+      {
+        "kind": "single_original",
+        "source": "662",
+        "seconds": 7.799,
+        "input_sha256": "76af6a8d4cb4362a66b604b68deef6dc14883ec0ae10d9580a11e76d470f9d19",
+        "peak": 0.92305014,
+        "match_samples": [
+          47360,
+          62944
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "exact_retry",
+        "source": "662",
+        "seconds": 8.4653125,
+        "input_sha256": "3f7055621bed4800b40c9bf60843451ffc65ddf9773a3c25d9003b3e4caec906",
+        "peak": 1.0,
+        "match_samples": [
+          51200,
+          61861
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "gain_noise_retry",
+        "source": "662",
+        "seconds": 8.4653125,
+        "input_sha256": "9d035f1ed7e1107f278a5cfde1276ed16d5020dc59d4a19ce6fcbbdc9581c9c8",
+        "peak": 0.99963871,
+        "match_samples": [
+          55040,
+          65701
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "stretch_retry",
+        "source": "662",
+        "seconds": 8.48275,
+        "input_sha256": "6667361e15457c31eaa7c82e684bf097e04be0dd41b61c47f139d3947ddef47e",
+        "peak": 0.84783237,
+        "match_samples": [
+          90880,
+          105624
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "intentional_copy",
+        "source": "662",
+        "seconds": 8.4653125,
+        "input_sha256": "3f7055621bed4800b40c9bf60843451ffc65ddf9773a3c25d9003b3e4caec906",
+        "peak": 1.0,
+        "match_samples": [
+          51200,
+          61861
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "edited_distinct",
+        "source": "662+5486",
+        "seconds": 8.9353125,
+        "input_sha256": "37db731d33c35b108bdaebe8e977c82768f0f27c0b9d2fbd26d4fdfb256c80bf",
+        "peak": 0.78472196,
+        "match_samples": [
+          111360,
+          124254
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "edited_distinct",
+        "source": "662+701",
+        "seconds": 8.9053125,
+        "input_sha256": "87013f8b6c4e511acae5e0ea559df0fa4a1c2dff864f96f57a7ec471b19e9f9e",
+        "peak": 0.82602577,
+        "match_samples": [
+          111360,
+          124255
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "natural_repeat",
+        "source": "1079",
+        "seconds": 10.386,
+        "input_sha256": "22ff767893c38739a87c91c1f36dfc15d7abbd98ccb37ddfb3ada4289522c498",
+        "peak": 0.87268472,
+        "match_samples": [
+          10240,
+          24543
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "exact_retry",
+        "source": "1079",
+        "seconds": 10.8373125,
+        "input_sha256": "1e7001022dd2378c0e158d4b45c8f55b0bbaabce287ff0a9ad426225bbe2660c",
+        "peak": 1.0,
+        "match_samples": [
+          10240,
+          17461
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "gain_noise_retry",
+        "source": "1079",
+        "seconds": 10.8373125,
+        "input_sha256": "53d88540b6346e7108c6d45d80f4bec889102daa3ab37111900fde89d77b9692",
+        "peak": 0.99930094,
+        "match_samples": [
+          11520,
+          18741
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "stretch_retry",
+        "source": "1079",
+        "seconds": 10.8483125,
+        "input_sha256": "d1a86ac274dfc9239a95804e94ab7895c9e78cc970f09c83e86b5f026d374666",
+        "peak": 0.87268472,
+        "match_samples": [
+          10240,
+          31940
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "natural_repeat",
+        "source": "1619",
+        "seconds": 9.667,
+        "input_sha256": "9b6aef5502d25483913bf13ab6ef96469ebfde6bee86d6b72d0b9fd0db0ce7f0",
+        "peak": 0.91277108,
+        "match_samples": [
+          94720,
+          101928
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "exact_retry",
+        "source": "1619",
+        "seconds": 10.0933125,
+        "input_sha256": "31f025c20e3a97ef5a0ae6bbe7ace5bb61db3dc19d0c496f3a56dd1448e66728",
+        "peak": 1.0,
+        "match_samples": [
+          69120,
+          75941
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "gain_noise_retry",
+        "source": "1619",
+        "seconds": 10.0933125,
+        "input_sha256": "e52d93eff3eb08909d782a600c6478f9c940032b39723687479f6d8c9bfef931",
+        "peak": 0.99976954,
+        "match_samples": [
+          69120,
+          75941
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "stretch_retry",
+        "source": "1619",
+        "seconds": 10.1035625,
+        "input_sha256": "387f1e082a7a9e29b3aea030d5f9044a0f98d7c8d93c987ba7c3435303daffeb",
+        "peak": 0.89234337,
+        "match_samples": [
+          58880,
+          63631
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "natural_repeat",
+        "source": "1839",
+        "seconds": 15.339,
+        "input_sha256": "b029e164903921a6682be484a8ff38f619ab502e77670a3af49c6dd8c6c98fc7",
+        "peak": 0.91980111,
+        "match_samples": [
+          126720,
+          140289
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "exact_retry",
+        "source": "1839",
+        "seconds": 15.9653125,
+        "input_sha256": "0fcdb224e10ea069bad16802aea3151bc0911ee76126d322af155d85be4ac330",
+        "peak": 1.0,
+        "match_samples": [
+          160000,
+          170021
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "gain_noise_retry",
+        "source": "1839",
+        "seconds": 15.9653125,
+        "input_sha256": "f757564e1c5e88a774e9a9382153161e3fdbe4392801a9cc22262dd9ddbd70f0",
+        "peak": 0.99970859,
+        "match_samples": [
+          162560,
+          172581
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "stretch_retry",
+        "source": "1839",
+        "seconds": 15.9815625,
+        "input_sha256": "e1b1bc206d5a6f0c63d178f1aacc3868bbca80baf05ec4a899c3efbe5fe8e63d",
+        "peak": 0.91980111,
+        "match_samples": [
+          126720,
+          140289
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "natural_repeat",
+        "source": "1861",
+        "seconds": 10.426,
+        "input_sha256": "0250afe1fee3c661825890c48eaec4e5bd5cea725fdb92d606005852f6c3edb1",
+        "peak": 0.78836827,
+        "match_samples": [
+          124160,
+          136447
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "exact_retry",
+        "source": "1861",
+        "seconds": 10.8323125,
+        "input_sha256": "7ef409fcbbc97502b15fb6ec1beaf0989af126128038bc7727120c850dbcb9ea",
+        "peak": 1.0,
+        "match_samples": [
+          6400,
+          12901
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "gain_noise_retry",
+        "source": "1861",
+        "seconds": 10.8323125,
+        "input_sha256": "29e8705a2b846f1637e218dd1bc48c8a791e4fa995513a64b0d2115471df0d1a",
+        "peak": 0.99962167,
+        "match_samples": [
+          7680,
+          14181
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "stretch_retry",
+        "source": "1861",
+        "seconds": 10.8419375,
+        "input_sha256": "d872c6eeee7b987590598985d174b7b694d7758c82c3ee81d3bb0ba85288febc",
+        "peak": 0.83494892,
+        "match_samples": [
+          97280,
+          111984
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "natural_repeat",
+        "source": "3296",
+        "seconds": 8.628,
+        "input_sha256": "0a51c47b11ae97f713bae7125c6d10154768e4d108f03fb522474b0689d8a32a",
+        "peak": 0.87442758,
+        "match_samples": [
+          90880,
+          100703
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "exact_retry",
+        "source": "3296",
+        "seconds": 8.9943125,
+        "input_sha256": "c6ebe351244eb25255a3a9f9e8789c6f64b10557d51dae11ee861a945fbd3968",
+        "peak": 1.0,
+        "match_samples": [
+          124160,
+          130021
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "gain_noise_retry",
+        "source": "3296",
+        "seconds": 8.9943125,
+        "input_sha256": "1c68f7284e22b220e9126ebea6bc3b9f0e8dd999ade3acc40afdfc061605c467",
+        "peak": 0.99971712,
+        "match_samples": [
+          125440,
+          131301
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "stretch_retry",
+        "source": "3296",
+        "seconds": 9.00275,
+        "input_sha256": "d8c4cacfe76630512dde9be9036da25b453418091df360b31820b000d0eaf337",
+        "peak": 0.87442758,
+        "match_samples": [
+          90880,
+          100703
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "natural_repeat",
+        "source": "4023",
+        "seconds": 8.408,
+        "input_sha256": "9827c5ef9db69e28f8f57b9bf0f665fe0395e2ff234727e18898e1705e06c3c2",
+        "peak": 0.74159887,
+        "match_samples": [
+          43520,
+          49566
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "exact_retry",
+        "source": "4023",
+        "seconds": 8.7743125,
+        "input_sha256": "f1858ceb0a57f4cf40948de44753d9a1acf2ee1c10c3dd8d952c11f15f59832a",
+        "peak": 1.0,
+        "match_samples": [
+          42240,
+          48101
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "gain_noise_retry",
+        "source": "4023",
+        "seconds": 8.7743125,
+        "input_sha256": "025d308ac152d1641d9941b9c8e88d1437d75d8a3df73fc06b749ebb3ed20887",
+        "peak": 0.99965418,
+        "match_samples": [
+          40960,
+          46821
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "stretch_retry",
+        "source": "4023",
+        "seconds": 8.78275,
+        "input_sha256": "756954af52f7d8e55116cf4ba78d3c714573e3de76a98fb1d05f5b54c6fa24f3",
+        "peak": 0.82057478,
+        "match_samples": [
+          43520,
+          49426
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "natural_repeat",
+        "source": "5109",
+        "seconds": 9.667,
+        "input_sha256": "bb5b3d57085c12a95b9b06056845dd5127177503c2c94ce3d2445d2cebe9138d",
+        "peak": 0.85469402,
+        "match_samples": [
+          32000,
+          41796
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "exact_retry",
+        "source": "5109",
+        "seconds": 10.1433125,
+        "input_sha256": "ade86f3666b5e4148f51611020044d4ca70bff0fd916e8afbb35b2ad5b0a2f56",
+        "peak": 1.0,
+        "match_samples": [
+          67840,
+          75461
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "gain_noise_retry",
+        "source": "5109",
+        "seconds": 10.1433125,
+        "input_sha256": "5823c90f5d5aa22ab8c8bfba24fddaa18fde2ec1464f61d874d609ed0ce47a65",
+        "peak": 0.99963852,
+        "match_samples": [
+          67840,
+          75461
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "stretch_retry",
+        "source": "5109",
+        "seconds": 10.1550625,
+        "input_sha256": "7ec3ae53bf73a2b3eb04d3e2fbf4bb8d95586dcb6b9d2f832d6dd66da6c7d853",
+        "peak": 0.85469402,
+        "match_samples": [
+          32000,
+          41796
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "natural_repeat",
+        "source": "273",
+        "seconds": 24.1493125,
+        "input_sha256": "c2536cfca6a5929598f978f1b9de780e1e3d11a85cd2138c96416ad891bbc501",
+        "peak": 0.88157315,
+        "match_samples": [
+          204800,
+          216033
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "exact_retry",
+        "source": "273",
+        "seconds": 24.655625,
+        "input_sha256": "be74dcc8c346e4a31ae1aaa736dce2fc907706d2e85fdff2bbe9e8b8279342f6",
+        "peak": 1.0,
+        "match_samples": [
+          7680,
+          15781
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "gain_noise_retry",
+        "source": "273",
+        "seconds": 24.655625,
+        "input_sha256": "a770c43f69f449c1aa9338ff1c5cddffd7e29a678722644107b21bdb378ac8d7",
+        "peak": 0.99969504,
+        "match_samples": [
+          7680,
+          15781
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "stretch_retry",
+        "source": "273",
+        "seconds": 24.66825,
+        "input_sha256": "aad669eb12345b1a89484a060664979532d5f2564422ad56c4a9bcfecca5eee2",
+        "peak": 0.87305501,
+        "match_samples": [
+          213760,
+          224993
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "single_original",
+        "source": "5486",
+        "seconds": 10.24,
+        "input_sha256": "0c752a96ce1b435882585b011d73da33b11b011c410f8113accc5d3637ecb708",
+        "peak": 0.76640678,
+        "match_samples": [
+          15360,
+          30986
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "exact_retry",
+        "source": "5486",
+        "seconds": 11.3763125,
+        "input_sha256": "8c2a41de0d426ea2b4b2aad2d1486591b436290e62f3d66b4341ebbc4e71292b",
+        "peak": 1.0,
+        "match_samples": [
+          151040,
+          169221
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "gain_noise_retry",
+        "source": "5486",
+        "seconds": 11.3763125,
+        "input_sha256": "2d23d545cc89aae8159512bd28191ea60dad19268b266d639b3f98c28aea383b",
+        "peak": 0.99985034,
+        "match_samples": [
+          148480,
+          166661
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "stretch_retry",
+        "source": "5486",
+        "seconds": 11.4078125,
+        "input_sha256": "500dc108641c517ce7d670c0a4722d2f8d971fc5543b367071978bd76dad50d3",
+        "peak": 0.76640678,
+        "match_samples": [
+          15360,
+          30986
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "intentional_copy",
+        "source": "5486",
+        "seconds": 11.3763125,
+        "input_sha256": "8c2a41de0d426ea2b4b2aad2d1486591b436290e62f3d66b4341ebbc4e71292b",
+        "peak": 1.0,
+        "match_samples": [
+          151040,
+          169221
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "edited_distinct",
+        "source": "5486+662",
+        "seconds": 10.9063125,
+        "input_sha256": "93187b026ea21b696188043723ae1d7e65dd346a040fb9d4f29a84481c149085",
+        "peak": 0.76640678,
+        "match_samples": [
+          15360,
+          30986
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "edited_distinct",
+        "source": "5486+701",
+        "seconds": 11.3463125,
+        "input_sha256": "392df538981899f17499c7a8b0b531ea7c9cb4fb48f84197c54769fef69917d9",
+        "peak": 0.76640678,
+        "match_samples": [
+          15360,
+          30986
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "single_original",
+        "source": "701",
+        "seconds": 15.4645,
+        "input_sha256": "06098cb18bcfac35ffa7b3142207c905405fb7440cb1c877153fcd0687a19ec7",
+        "peak": 0.86178422,
+        "match_samples": [
+          128000,
+          149711
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "exact_retry",
+        "source": "701",
+        "seconds": 16.5708125,
+        "input_sha256": "8f187fa2876c5a27e9c78b4ac84293d36d3e6afd467bc07dfbd5433913cb795e",
+        "peak": 1.0,
+        "match_samples": [
+          231680,
+          249381
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "gain_noise_retry",
+        "source": "701",
+        "seconds": 16.5708125,
+        "input_sha256": "5ce2740389e207dc2354c3cd9703b5f705d33b8d4a9b5798e6a45b568a9d85d0",
+        "peak": 0.99982535,
+        "match_samples": [
+          240640,
+          258341
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "stretch_retry",
+        "source": "701",
+        "seconds": 16.6014375,
+        "input_sha256": "6d02491aa38be57cb790232d12c00a14c4fdfdb5ea993e27dd35dab5ca7f00dd",
+        "peak": 0.86178422,
+        "match_samples": [
+          128000,
+          149711
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "intentional_copy",
+        "source": "701",
+        "seconds": 16.5708125,
+        "input_sha256": "8f187fa2876c5a27e9c78b4ac84293d36d3e6afd467bc07dfbd5433913cb795e",
+        "peak": 1.0,
+        "match_samples": [
+          231680,
+          249381
+        ],
+        "action": "review"
+      },
+      {
+        "kind": "edited_distinct",
+        "source": "701+662",
+        "seconds": 16.1308125,
+        "input_sha256": "354b58a1c9850b0e8b8c9671b970183e13983602472ce4a0d78e1a512d737d95",
+        "peak": 0.86178422,
+        "match_samples": [
+          128000,
+          149711
+        ],
+        "action": "pass"
+      },
+      {
+        "kind": "edited_distinct",
+        "source": "701+5486",
+        "seconds": 16.6008125,
+        "input_sha256": "ec647261dee399d499e98a9731627247bf6195606ebd5b9e9c65cabca1a7710a",
+        "peak": 0.86178422,
+        "match_samples": [
+          128000,
+          149711
+        ],
+        "action": "pass"
+      }
+    ]
+  }
+}

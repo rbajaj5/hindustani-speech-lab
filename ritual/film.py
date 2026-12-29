@@ -5,8 +5,9 @@ import subprocess
 import json
 import wave
 from urdu.layout import *
-from urdu.mix import read_audio, draw_caption, stamp
-from .voice import LINES, WORK, file
+from urdu.mix import read_audio, draw_caption, draw_wave, stamp
+from .voice import LINES, WORK, file, BLIND
+from .listen import AFTER, EXAMPLES, DATA, build
 from .token import WORD, SAMPLE
 from .repeat import GAP, LIMIT
 from .compare import HERE, PRIVATE, read, sha
@@ -39,6 +40,11 @@ assert sum(r["routine"]["changes"].get("stale -> intended_option",0)>0 for r in 
 events=[]
 audio=[]
 samples=[]
+human=build()
+assert DATA["counts"]["natural_repeat"]=={"review":0,"pass":8}
+assert DATA["counts"]["exact_retry"]["review"]==DATA["counts"]["gain_noise_retry"]["review"]==11
+assert DATA["counts"]["edited_distinct"]["pass"]==6 and DATA["counts"]["stretch_retry"]["pass"]==11
+labels={k:v[-1] for k,v in EXAMPLES.items()}
 rep=read(HERE/"repeat.json")["test"]
 probe=read(HERE/"probe.json")["rows"]
 profiles=rep["profiles"]
@@ -79,12 +85,14 @@ def add(key):
         desc=LINES[key]
     elif key in sounds:
         desc=sound_labels[key]
+    elif key in human:
+        desc=labels[key]
     else:
         assert private
         path=PRIVATE/clips[key]["file"]
         assert sha(path)==clips[key]["sha256"]
         desc="[Hindi archival speech] "+clips[key]["option"]
-    sample=released(key) if key in sounds else read_audio(path)
+    sample=human[key][1] if key in human else released(key) if key in sounds else read_audio(path)
     on=start+.35
     off=on+len(sample)/SR
     audio.append((on,off,key,desc))
@@ -96,6 +104,8 @@ for label in LINES:
     if private and label in examples:
         add(examples[label])
     add(label)
+    if label in AFTER:
+        add(AFTER[label])
     if label=="packets":
         add("play_verse")
     if label=="again":
@@ -117,7 +127,8 @@ def export():
         mix[start:start+len(sample)]=sample
         entries.append(f"{i+1}\n{stamp(s)} --> {stamp(e)}\n{line_}\n")
         cues.append(dict(start=round(s,3),end=round(e,3),key=k,caption=line_,
-                         source="Kokoro" if k in LINES else "Kokoro hf_alpha" if k in sounds else k))
+                         source="Kokoro" if k in LINES else "Kokoro hf_alpha" if k in sounds else
+                         "Su-srota train "+EXAMPLES[k][1] if k in human else k))
     assert np.max(np.abs(mix))<1
     with wave.open(str(WORK/(NAME+".wav")),"wb") as out:
         out.setparams((1,2,SR,0,"NONE","not compressed"))
@@ -387,6 +398,89 @@ def results(d,key):
     txt(d,82,866,"Final match = selected the intended option on time. It does not certify the raw translation.",31,SUB,REG)
 
 
+@lru_cache(None)
+def envelope(key):
+    signal=np.abs(human[key][1])
+    return np.array([s.max() for s in np.array_split(signal,216)])/signal.max()
+
+
+def blind_panel(im,d,key,elapsed):
+    if key=="blind_intro":
+        heading(d,"Did the reader say it twice?","A Sanskrit listening test    /    No transcript, positions or message IDs")
+        hindi(im,82,446,"विनश्यति विनश्यति",108,GOLD,1450)
+        txt(d,83,602,"Human repetition or a copied sound?",51,WHITE,SEMI)
+        draw_wave(d,envelope("human_retry"),86,769,1728,188,A,.5)
+    elif key in human:
+        row,signal=human[key]
+        _,src,title,term,_=EXAMPLES[key]
+        edited=key=="human_retry"
+        heading(d,title,("Edited retry   /   " if edited else "Human reading   /   ")+
+                "Su-śrotā   /   Prathosh A P, IISc   /   CC BY 4.0   /   train "+src)
+        u=min(1,max(0,(elapsed-.35)*SR/len(signal)))
+        hindi(im,85,435,term,76,GOLD,1070)
+        col=ALERT if edited else A
+        txt(d,1835,436,"REVIEW" if edited else "PASS",49,col,BOLD,425,"rm")
+        draw_wave(d,envelope(key),86,630,1728,250,col,u)
+        line(d,85+1728*u,490,85+1728*u,774,WHITE,3)
+        txt(d,82,838,f"{u*len(signal)/SR:.1f} / {len(signal)/SR:.1f} s",35,WHITE,MONO)
+        txt(d,1838,837,f"Whole clip   /   strongest match {row['peak']:.4f}   /   review at 0.995",34,SUB,SEMI,1300,"rm")
+    elif key=="blind_source":
+        heading(d,"Which verse did we hear?","Two independent readings from the Su-śrotā speech corpus")
+        for i,(text_,desc,col) in enumerate([
+                ("विनश्यति विनश्यति","Kumārila, verse 49   /   text only, recording unverified",SUB),
+                ("तत्र तत्र","Bhāgavata Purāṇa 1.10.19   /   natural repetition",A),
+                ("विनश्यति","Bhagavad Gītā 4.40   /   one spoken occurrence",A)]):
+            y=430+i*157
+            line(d,82,y-73,1837,y-73)
+            hindi(im,82,y,text_,51,col)
+            txt(d,640,y,desc,39,WHITE,SEMI,1190)
+    elif key in AFTER:
+        blind_panel(im,d,AFTER[key],0)
+        d.rectangle((1090,350,1840,478),fill=BG)
+        txt(d,1835,433,"LISTEN NEXT",33,SUB,MONO,550,"rm")
+    elif key=="blind_method":
+        bands(d,"What counts as a possible copy?","Offline CUDA scan   /   16 kHz audio   /   No source labels",[
+            ("Compare","160 ms windows, starting every 80 ms",WHITE),
+            ("Search","All sample delays from 0.20 to 1.50 seconds",B),
+            ("Hold for review","Peak normalized correlation of 0.995 or higher",GOLD)])
+    elif key=="blind_results":
+        heading(d,"Which recordings triggered review?","11 source clips   /   Original and edited versions share audio   /   Not independent speakers")
+        for x,s in [(82,"Recording"),(1050,"Passed"),(1480,"Flagged")]:
+            txt(d,x,375,s,34,SUB,SEMI)
+        for j,(name,title) in enumerate([("natural_repeat","Natural repeated words"),("single_original","Original with one vinaśyati"),
+                         ("exact_retry","Exact copy inserted"),("gain_noise_retry","Copy with gain change and noise"),
+                         ("stretch_retry","Copy lengthened by 3%")]):
+            y=463+89*j
+            v=DATA["counts"][name]
+            line(d,82,y-44,1837,y-44)
+            c=ALERT if j==4 else WHITE
+            txt(d,82,y,title,39,c,SEMI)
+            txt(d,1050,y,v["pass"],40,c,MONO)
+            txt(d,1480,y,v["review"],40,c,MONO)
+    elif key=="blind_words":
+        heading(d,"Two pronunciations, joined by editing","Three human recordings   /   Six ordered pairs   /   No paired recitation of verse 49")
+        hindi(im,82,435,"विनश्यति",82,A)
+        txt(d,755,431,"+",70,WHITE,BOLD)
+        hindi(im,1030,435,"विनश्यति",82,GOLD)
+        txt(d,82,546,"Recording A",40,A,SEMI)
+        txt(d,1030,546,"Recording B",40,GOLD,SEMI)
+        line(d,82,649,1837,649)
+        txt(d,82,765,"6 of 6 passed the copy check. Intent was not inferred.",48,WHITE,SEMI)
+    elif key=="blind_limit":
+        heading(d,"Same sound, opposite intentions","Matched inputs   /   No position or delivery information")
+        for i,title in enumerate(("Network retry","Deliberate edit")):
+            y=440+170*i
+            txt(d,82,y,title,40,WHITE,BOLD)
+            draw_wave(d,envelope("human_retry")[::2],515,y,864,137,GOLD,1)
+            txt(d,1835,y,"REVIEW",33,ALERT,MONO,180,"rm")
+        txt(d,82,806,"All 3 intentional copies were flagged too.",46,GOLD,SEMI)
+    else:
+        bands(d,"A flag is not a verdict","What the listener needs to know",[
+            ("Sound","A close match can trigger review.",A),
+            ("Origin","The audio alone cannot prove a network retry.",GOLD),
+            ("Next","Why a Hindi lamp instruction raised this question",WHITE)])
+
+
 def frame(k):
     t=k/F
     start,end,key=next(s for s in events if s[0]<=t<s[1])
@@ -394,11 +488,14 @@ def frame(k):
           "02   /   TRANSFER" if key in ("transfer","port","error","check") else
           "03   /   PLAYBACK" if key in ("notice","clock","later") else "04   /   RESULT")
     context=key in ("gayatri","verse","grammar")
-    im=(bg("01   /   GPU REPLAY","SYNTHETIC   /   RTX 5070 Ti LAPTOP") if key in packet_keys else
+    im=(bg("SANSKRIT   /   AUDIO ONLY","RTX 5070 Ti LAPTOP   /   CUDA") if key in BLIND or key in human else
+        bg("01   /   GPU REPLAY","SYNTHETIC   /   RTX 5070 Ti LAPTOP") if key in packet_keys else
         bg("01   /   SANSKRIT","TEXT CONTEXT   /   NOT HINDI AUDIO") if context else
         bg(name,"PRIVATE LISTENING CUT" if private else "ARCHIVAL INPUT   /   ENGLISH NARRATION"))
     d=ImageDraw.Draw(im)
-    if key=="opening":
+    if key in BLIND or key in human:
+        blind_panel(im,d,key,t-start)
+    elif key=="opening":
         opening(im,d)
     elif key=="source":
         bands(d,"What was recorded?","Two public lecture collections • Not a live ceremony or a population study",[
@@ -436,7 +533,7 @@ def frame(k):
             ("Timing","Is this still the editor’s latest choice?",A),
             ("Next check","Independent Hindi review before playback",B)])
         txt(d,81,869,"Source links and timestamps: github.com/rbajaj5/hindustani-speech-lab/tree/main/ritual",29,SUB,REG,1700)
-    draw_caption(d,t,audio,LINES if key in LINES else sound_labels if key in sounds else clips)
+    draw_caption(d,t,audio,LINES if key in LINES else labels if key in human else sound_labels if key in sounds else clips)
     line(d,0,H-4,int(W*k/frames),H-4,A,8)
     return im
 
@@ -444,9 +541,9 @@ def frame(k):
 def render():
     export()
     if not private:
-        im=bg("HINDI    /    PLAYBACK","RESEARCH FILM")
+        im=bg("SANSKRIT    /    HINDI","RESEARCH FILM")
         d=ImageDraw.Draw(im)
-        opening(im,d)
+        blind_panel(im,d,"blind_intro",0)
         d.polygon([(87,964),(87,1024),(134,994)],fill=GOLD)
         txt(d,176,990,"Watch the narrated experiment",44,WHITE,BOLD)
         txt(d,1828,990,f"{frames//F//60}:{frames//F%60:02}    /    English captions",36,SUB,SEMI,620,"rm")
@@ -459,7 +556,7 @@ def render():
     p=subprocess.Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","rgb24","-s","1920x1080",
         "-r",str(F),"-i","-","-i",str(WORK/(NAME+".wav")),"-c:v","libx264","-threads","5","-preset","veryfast",
         "-crf","17","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-movflags","+faststart",
-        "-metadata","title=Hindi ritual explanations | When a lamp becomes a name",
+        "-metadata","title=Did the reader say it twice? | Sanskrit and Hindi speech",
         str(D/(NAME+".mp4"))],stdin=subprocess.PIPE)
     try:
         last=None
@@ -467,7 +564,7 @@ def render():
             t=k/F
             a,b,name=next(q for q in events if q[0]<=t<q[1])
             # Draw the moving scheduler at full frame rate.
-            state=(name,round(t*F) if name in ("clock","notice","later","arrival",*sounds)
+            state=(name,round(t*F) if name in ("clock","notice","later","arrival",*sounds,*human)
                    else int(t*8))
             if state!=last:
                 pixels=frame(k).tobytes()

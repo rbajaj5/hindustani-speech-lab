@@ -7,6 +7,8 @@ from .compare import ARMS, HERE, compute, read, sha
 from .sensitivity import sensitivity
 from .voice import LINES
 from . import repeat, probe
+from .listen import AFTER, EXAMPLES, build
+from . import blind
 
 
 class RitualTest(unittest.TestCase):
@@ -77,23 +79,54 @@ class RitualTest(unittest.TestCase):
         cues=read(video/"ritual-hindi.json")
         captions=(video/"ritual-hindi.srt").read_text("utf8")
         expected=dict(LINES)
+        expected.update({k:v[-1] for k,v in EXAMPLES.items()})
         expected.update(play_verse="[Synthetic voice] vinaśyati, vinaśyati",
                         play_retry="[Synthetic voice] vinaśyati")
         keys=list(LINES)
-        for name,key in [("packets","play_verse"),("again","play_retry")]:
+        for name,key in [*AFTER.items(),("packets","play_verse"),("again","play_retry")]:
             keys.insert(keys.index(name)+1,key)
         self.assertEqual([x["key"] for x in cues],keys)
         last=0
         for row in cues:
-            self.assertEqual(row["source"],"Kokoro" if row["key"] in LINES else "Kokoro hf_alpha")
+            k=row["key"]
+            self.assertEqual(row["source"],"Kokoro" if k in LINES else
+                             "Su-srota train "+EXAMPLES[k][1] if k in EXAMPLES else "Kokoro hf_alpha")
             self.assertEqual(row["caption"],expected[row["key"]])
             self.assertIn(row["caption"],captions)
             self.assertGreater(row["start"],last)
             self.assertGreater(row["end"],row["start"])
             last=row["end"]
-        self.assertAlmostEqual(last + .42, 6794/24, delta=1/24)
-        for i, key in enumerate(("gayatri","verse","grammar"), start=4):
+        self.assertAlmostEqual(last + .42, 9662/24, delta=1/24)
+        for i, key in enumerate(("gayatri","verse","grammar"), start=keys.index("opening")+4):
             self.assertEqual(cues[i]["key"],key)
+
+    def test_waveform_experiment(self):
+        import numpy as np
+        result=read(HERE/"blind.json")["test"]
+        self.assertEqual(result["code"],sha(HERE/"blind.py"))
+        self.assertEqual(result["manifest"],sha(HERE/"recitals/manifest.json"))
+        self.assertEqual(len(result["rows"]),53)
+        seen={}
+        for row in result["rows"]:
+            key=(row["kind"],row["source"])
+            self.assertNotIn(key,seen)
+            seen[key]=row
+            self.assertEqual(row["action"],"review" if row["peak"]>=blind.CUT else "pass")
+        for idx in blind.TOKENS:
+            self.assertEqual(seen["exact_retry",str(idx)]["input_sha256"],
+                             seen["intentional_copy",str(idx)]["input_sha256"])
+        for key,(row,a) in build().items():
+            self.assertEqual(row,seen[EXAMPLES[key][:2]])
+            self.assertAlmostEqual(len(a)/48000,row["seconds"])
+            self.assertLess(np.abs(a).max(),1)
+        self.assertEqual(blind.scan(np.zeros(7000),"cpu"),(0.,None,None))
+        with self.assertRaises(ValueError):
+            blind.scan(np.array([np.nan]),"cpu")
+        pulse=np.random.default_rng(72).normal(size=blind.WINDOW)
+        x=np.r_[pulse,np.zeros(1773),pulse]
+        score,left,right=blind.scan(x,"cpu")
+        self.assertAlmostEqual(score,1.)
+        self.assertEqual(right-left,4333)
 
     def test_occurrences(self):
         first=(10,10,5,1)

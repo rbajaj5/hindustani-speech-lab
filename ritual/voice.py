@@ -3,7 +3,18 @@ from pathlib import Path
 from urdu import voice as engine
 
 WORK = Path("private/ritual-film")
-LINES = {
+BLIND = {
+    "blind_intro": "Did the reader say the word twice, or did the network send it twice? This time, the detector gets only sound. No word positions, no transcript, and no message identifiers.",
+    "blind_source": "I could verify the text of the lamp verse, but not a recording of someone reading it. So these are different Sanskrit verses. Listen for the repeated word in this first complete reading.",
+    "blind_single": "The next speaker says the word from our lamp example once. Listen to the middle of this verse.",
+    "blind_copy": "Here is the same recording with a copy inserted. We play it for comparison, even though the detector flagged it for review.",
+    "blind_method": "The G P U scans the recording for a short stretch of sound that repeats almost exactly. It flags a possible copy. It does not delete anything.",
+    "blind_results": "All eight natural repetitions passed. The detector flagged all eleven exact copies, even with a volume change and added noise. But stretch the retry by three percent, and it misses every one.",
+    "blind_words": "We also joined separate recordings of the target word. All six edits passed. Those are constructed examples, not a speaker saying both words in the original verse.",
+    "blind_limit": "Now imagine an editor intentionally pastes the same recording twice. The samples are identical to a network retry. Without any other evidence, the queue cannot tell those stories apart.",
+    "blind_bridge": "So the queue can ask for review, but it cannot prove intent from audio alone. Here is how the question came up in the first place.",
+}
+LINES = {**BLIND,
     "opening": "A teacher explains how to prepare a lamp for a household ritual. The translator turns the lamp into a person named Deepak. Can a smarter playback queue fix that?",
     "source": "We studied sixteen short passages from four recorded Hindi lectures by two teachers. These are explanations of ritual and symbolism, not recordings of a live ceremony.",
     "lamp": "In the first example, the speaker asks the listener to take a plate. The English output addresses Deepak and says the plate has already been taken.",

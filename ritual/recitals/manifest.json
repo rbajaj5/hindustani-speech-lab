@@ -1,0 +1,106 @@
+{
+  "dataset": "prathoshap/sushrota-sanskrit-asr-data",
+  "revision": "9ea73b50734901a5fabbb98233e062a05d1b71f0",
+  "license": "CC-BY-4.0",
+  "items": [
+    {
+      "file": "train_662.wav",
+      "split": "train",
+      "index": 662,
+      "source": "recitation_corpus",
+      "transcript": "अज्ञश्चाश्रद्दधानश्च संशयात्मा विनश्यति नायं लोको स्ति न परो न सुखं संशयात्मनः",
+      "samples": 124784,
+      "sha256": "1fbeb110f86dbb707ac490f7bf0666cb26988de2e2ecc611af02a6186d637d02"
+    },
+    {
+      "file": "train_1733.wav",
+      "split": "train",
+      "index": 1733,
+      "source": "recitation_corpus",
+      "transcript": "क्रोधाद् भवति सम्मोहः सम्मोहात् स्मृतिविभ्रमः स्मृतिभ्रंशाद् बुद्धिनाशो बुद्धिनाशाद् विनश्यति",
+      "samples": 132240,
+      "sha256": "d4e29d10eb7cd900934acccd9af4610212443b3e76d4f3f1d71fa81338d3d2ee"
+    },
+    {
+      "file": "train_3352.wav",
+      "split": "train",
+      "index": 3352,
+      "source": "recitation_corpus",
+      "transcript": "विशेषरूपनाशेन भेदमात्रावसायिता नाश इत्युच्यते सद्भिर्भेदो नहि विनश्यति",
+      "samples": 194112,
+      "sha256": "d403c84b3eaaa14ed7a1a810225909a9001bd6c15a415df153628c7a916b943c"
+    },
+    {
+      "file": "train_1079.wav",
+      "split": "train",
+      "index": 1079,
+      "source": "scholar",
+      "transcript": "तत्र तत्र पतञ्छ्रान्तो मूर्च्छितः पुनरुत्थितः तथा पापीयसा नीतस्तमसा यमसादनम्",
+      "samples": 166176,
+      "sha256": "d0ed491740793da9a6fcb948b238585ce7ee36756460509c442ea4cca6145605"
+    },
+    {
+      "file": "train_1619.wav",
+      "split": "train",
+      "index": 1619,
+      "source": "scholar",
+      "transcript": "ऊर्वक्षिबाहवो मह्यं स्फुरन्त्यङ्ग पुनः पुनः वेपथुश् चापि हृदये आराद्दास्यन्ति विप्रियम्",
+      "samples": 154672,
+      "sha256": "e099f7bb2fa41f6ed820280dfeda9b363dd9bde342ae1d1248bd409fd42ec37e"
+    },
+    {
+      "file": "train_1839.wav",
+      "split": "train",
+      "index": 1839,
+      "source": "scholar",
+      "transcript": "दिविस्पृशौ हेमकिरीटकोटिभिर्निरुद्धकाष्ठौ स्फुरदङ्गदैर्भुजैः गां कम्पयन्तौ चरणैः पदे पदे कट्या सुकाञ्च्या र्कमतीत्य तस्थतुः",
+      "samples": 245424,
+      "sha256": "6bff159d32700f0caeb8acf62acb92b304df1b15ddc18f46eacb2815dfd4c61a"
+    },
+    {
+      "file": "train_1861.wav",
+      "split": "train",
+      "index": 1861,
+      "source": "scholar",
+      "transcript": "यं यमर्थमुपादत्ते दुःखेन सुखहेतवे तं तं धुनोति भगवान् पुमाञ्छोचति यत्कृते",
+      "samples": 166816,
+      "sha256": "3010081b062223f2f60164a8f4a6f210e5c9b83aec7439f9bb707b8843d09338"
+    },
+    {
+      "file": "train_3296.wav",
+      "split": "train",
+      "index": 3296,
+      "source": "scholar",
+      "transcript": "सर्वे ते निमिषैरक्षैस्तमनुद्रुतचेतसः वीक्षन्तः स्नेहसंबन्धाद्विचेरुस्तत्र तत्र ह",
+      "samples": 138048,
+      "sha256": "036db00c6d22c8133ff0e2a23e01a2ada36cd8148981f9323cf9f307cfef75cd"
+    },
+    {
+      "file": "train_4023.wav",
+      "split": "train",
+      "index": 4023,
+      "source": "scholar",
+      "transcript": "अश्रूयन्ताशिषः सत्यास्तत्र तत्र द्विजेरिताः नानुरूपानुरूपाश् च निर्गुणस्य गुणात्मनः",
+      "samples": 134528,
+      "sha256": "ebddf0b7172d94a60294b3635ad663f1d232125128cbc54fb6a511565c358660"
+    },
+    {
+      "file": "train_5109.wav",
+      "split": "train",
+      "index": 5109,
+      "source": "scholar",
+      "transcript": "वार्तायां लुप्यमानायामारब्धायां पुनः पुनः लोभाभिभूतो निःसत्त्वः परार्थे कुरुते स्पृहाम्",
+      "samples": 154672,
+      "sha256": "06cf7d08f6a89561f93ab32a39ef239018dec405c7d38236ee76848531574555"
+    },
+    {
+      "file": "in_the_wild_test_273.wav",
+      "split": "in_the_wild_test",
+      "index": 273,
+      "source": "flywheel",
+      "transcript": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहं परित्राणाय साधूनां विनाशाय च दुष्कृतां धर्मसंस्थापनार्थाय सम्भवामि युगे युगे",
+      "samples": 386389,
+      "sha256": "6a6199d8363bac2c69114a0daab5c3bbd35b8c4d805fe8fef67327801be8df3c"
+    }
+  ]
+}
