@@ -1,0 +1,95 @@
+{
+  "corpus": "google/fleurs",
+  "split": "validation",
+  "license": "CC-BY-4.0",
+  "items": [
+    {
+      "language": "hi_in",
+      "id": 1512,
+      "utterance": "16133974077879140534.wav",
+      "original_wav_sha256": "b975c6f277ca31fd5e314c0e6cf4d6afdc2cd714f873a704baa1bf939f74a72a",
+      "file": "hi_in_1512.wav",
+      "samples": 317760,
+      "sha256": "0ace78acf1a17a61da3367413305ebab2d225e7f94b640c26a20e129c8bc865f",
+      "text": "इस नई जगह में अलग-अलग संसाधन और प्रतियोगी हैं, इसलिए नई आबादी को पहले के मुकाबले एक मजबूत प्रतियोगी बनने के लिए अलग-अलग खासियत या बदलाव अपनाने की ज़रूरत होगी.",
+      "english": "This new environment has different resources and different competitors, so the new population will need different features or adaptations to be a strong competitor than what they had needed before."
+    },
+    {
+      "language": "ur_pk",
+      "id": 1512,
+      "utterance": "15434194299610454020.wav",
+      "original_wav_sha256": "01d969e6b17c363b8509b2d34e5a429785c153ee47f569829cbd30027d1ddd79",
+      "file": "ur_pk_1512.wav",
+      "samples": 334080,
+      "sha256": "3cd8e62debb2eebf2f3210008d3455bb6edfd6013ab68466f38483ba96349792",
+      "text": "نئے ماحول میں مختلف طرز کے مصادر اور مختلف منافسین ہیں۔ لہذا آبادی کو پُر زور منافست کی غرض سے مختلف طرز کے فیچرس یا تطبیعات کی ضرورت ہوگی بہ نسبت ان کے جن کے وہ سابق میں ضرورتمند تھے۔",
+      "english": "This new environment has different resources and different competitors, so the new population will need different features or adaptations to be a strong competitor than what they had needed before."
+    },
+    {
+      "language": "hi_in",
+      "id": 1513,
+      "utterance": "10769152509110502346.wav",
+      "original_wav_sha256": "9273fbf1b7fcd909100311968e047127d0f5a942fcbb0b10c967bf39048a81b4",
+      "file": "hi_in_1513.wav",
+      "samples": 111360,
+      "sha256": "a3078983cc400b5f79b4a39399c01652ab45a447d2dbd771891286a0fdebdfa5",
+      "text": "अर्जेंटीना दुनिया में सबसे अच्छी पोलो टीम और खिलाड़ियों के लिए जाना जाता है.",
+      "english": "Argentina is well known for having one of the best polo teams and players in the world."
+    },
+    {
+      "language": "ur_pk",
+      "id": 1513,
+      "utterance": "12585356725639526044.wav",
+      "original_wav_sha256": "4f1db5909ec6b9973aa620a6eef5318f5a9fc6b73c32c4e6b20bf56bc51d27bb",
+      "file": "ur_pk_1513.wav",
+      "samples": 92160,
+      "sha256": "8cb5c031c2254d41a81ff22c2136818f623b81b7b5b98e40f9f9122ac09baaec",
+      "text": "ارجنٹائن دنیا میں سب سے بہترین پولو ٹیموں اور کھلاڑیوں کی وجہ سے مشہور ہے۔",
+      "english": "Argentina is well known for having one of the best polo teams and players in the world."
+    },
+    {
+      "language": "hi_in",
+      "id": 1528,
+      "utterance": "13939004686503523604.wav",
+      "original_wav_sha256": "dd918b00eac9dd55931c46aabd19e4b8a0ecfdd1d20dce76640af37210faae79",
+      "file": "hi_in_1528.wav",
+      "samples": 107520,
+      "sha256": "a6f06c0f71893e5735a062759fd8f58e7f8cff2df94a62a119752143204c97b3",
+      "text": "कुछ फ़ेस्टिवल में छोटे बच्चों के साथ आने वाले परिवारों के लिए कैंप लगाने के ख़ास इलाके होते हैं.",
+      "english": "Some festivals have special camping areas for families with young children."
+    },
+    {
+      "language": "ur_pk",
+      "id": 1528,
+      "utterance": "1581247063518338174.wav",
+      "original_wav_sha256": "90da55a435c1e02b1fa736912e270b77fc7e8dee81025c250f76158cc420a8f0",
+      "file": "ur_pk_1528.wav",
+      "samples": 80640,
+      "sha256": "b769a538d479956779beb7dcc34f2a08afc67959101757bbadac662e5309abed",
+      "text": "کچھ فیسٹول میں فیملی والوں اور چھوٹے بچوں کے قیام کی خصوصی جگہیں ہوتی ہیں۔",
+      "english": "Some festivals have special camping areas for families with young children."
+    },
+    {
+      "language": "hi_in",
+      "id": 1531,
+      "utterance": "14156493267883433925.wav",
+      "original_wav_sha256": "c82cfa07876aefd0d2219eab6df2f8234c7547df55e2170b5a8d038860ce573f",
+      "file": "hi_in_1531.wav",
+      "samples": 115200,
+      "sha256": "a84f266d9564ddfd192a6eed29744723286e5c04c546d8cb6ecd4706a18297d0",
+      "text": "पूर्वी अफ्रीकी द्वीप, अफ्रीका के पूर्वी तट के परे हिंद महासागर में हैं।",
+      "english": "The East African Islands are in the Indian Ocean off the eastern coast of Africa."
+    },
+    {
+      "language": "ur_pk",
+      "id": 1531,
+      "utterance": "14939203005867572743.wav",
+      "original_wav_sha256": "7565aa2cd69e776b2c1187b285ea72c7a92dc0c4ddd5c657e56f386c003d8c07",
+      "file": "ur_pk_1531.wav",
+      "samples": 91200,
+      "sha256": "dba6370faa0633e71f9dbc7c41303a580b081b51bb5eff82c7fb17fc5e044a2c",
+      "text": "مشرقی افریقی جزیرہ بحر ہند میں ہے اور افریقہ کے مشرقی ساحل سے دور ہے۔",
+      "english": "The East African Islands are in the Indian Ocean off the eastern coast of Africa."
+    }
+  ]
+}

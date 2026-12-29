@@ -1,0 +1,642 @@
+[
+  {
+    "track": "hindi",
+    "topic": "arrival",
+    "version": 0,
+    "source": "हमें सुबह सात बजे आना है।",
+    "translation": "We are to come at seven in the morning.",
+    "eos": true,
+    "translation_ms": 716.08,
+    "scores": [
+      0.9979745745658875,
+      0.9982984662055969,
+      0.00040124065708369017,
+      0.00015751694445498288
+    ],
+    "nli_ms": 389.69
+  },
+  {
+    "track": "hindi",
+    "topic": "arrival",
+    "version": 1,
+    "source": "हमें सुबह आठ बजे आना है।",
+    "translation": "We are to come at eight in the morning.",
+    "eos": true,
+    "translation_ms": 715.4,
+    "scores": [
+      0.00028356455732136965,
+      0.00017153593944385648,
+      0.9979523420333862,
+      0.998264491558075
+    ],
+    "nli_ms": 116.45
+  },
+  {
+    "track": "hindi",
+    "topic": "wait",
+    "version": 0,
+    "source": "अभी यहीं रुकिए।",
+    "translation": "Stop here now.",
+    "eos": true,
+    "translation_ms": 338.26,
+    "scores": [
+      0.9840254187583923,
+      0.9945703148841858,
+      0.0003386792086530477,
+      0.00015397433890029788
+    ],
+    "nli_ms": 21.32
+  },
+  {
+    "track": "hindi",
+    "topic": "wait",
+    "version": 1,
+    "source": "अभी यहाँ मत रुकिए।",
+    "translation": "Do not stop here now.",
+    "eos": true,
+    "translation_ms": 466.65,
+    "scores": [
+      3.488832589937374e-05,
+      2.907278758357279e-05,
+      0.9980214834213257,
+      0.9982089996337891
+    ],
+    "nli_ms": 314.35
+  },
+  {
+    "track": "hindi",
+    "topic": "where",
+    "version": 0,
+    "source": "रेलवे स्टेशन कहाँ है?",
+    "translation": "Where is the railway station?",
+    "eos": true,
+    "translation_ms": 457.68,
+    "scores": [
+      0.9974888563156128,
+      0.9973849654197693,
+      7.712362275924534e-06,
+      5.243450232228497e-06
+    ],
+    "nli_ms": 20.39
+  },
+  {
+    "track": "hindi",
+    "topic": "where",
+    "version": 1,
+    "source": "बस का स्टॉप कहाँ है?",
+    "translation": "Where is the bus stop?",
+    "eos": true,
+    "translation_ms": 463.04,
+    "scores": [
+      6.198382379807299e-06,
+      7.30663123249542e-06,
+      0.9949500560760498,
+      0.9949500560760498
+    ],
+    "nli_ms": 22.25
+  },
+  {
+    "track": "hindi",
+    "topic": "water",
+    "version": 0,
+    "source": "दो गिलास पानी लाइए।",
+    "translation": "Bring two glasses of water.",
+    "eos": true,
+    "translation_ms": 463.7,
+    "scores": [
+      0.9926847219467163,
+      0.9926847219467163,
+      0.005222971085458994,
+      0.02486693672835827
+    ],
+    "nli_ms": 20.41
+  },
+  {
+    "track": "hindi",
+    "topic": "water",
+    "version": 1,
+    "source": "दो बोतल पानी लाइए।",
+    "translation": "Bring two water bottles.",
+    "eos": true,
+    "translation_ms": 406.71,
+    "scores": [
+      0.05547460913658142,
+      0.04600038006901741,
+      0.9886101484298706,
+      0.9949333071708679
+    ],
+    "nli_ms": 20.91
+  },
+  {
+    "track": "urdu",
+    "topic": "arrival",
+    "version": 0,
+    "source": "ہمیں صبح سات بجے آنا ہے۔",
+    "translation": "We are to come at seven in the morning.",
+    "eos": true,
+    "translation_ms": 694.59,
+    "scores": [
+      0.9979745745658875,
+      0.9982984662055969,
+      0.00040124065708369017,
+      0.00015751694445498288
+    ],
+    "nli_ms": 20.08
+  },
+  {
+    "track": "urdu",
+    "topic": "arrival",
+    "version": 1,
+    "source": "ہمیں صبح آٹھ بجے آنا ہے۔",
+    "translation": "We need to arrive at eight in the morning.",
+    "eos": true,
+    "translation_ms": 685.95,
+    "scores": [
+      0.0002317993203178048,
+      0.00017270086391363293,
+      0.9980915188789368,
+      0.99834144115448
+    ],
+    "nli_ms": 20.64
+  },
+  {
+    "track": "urdu",
+    "topic": "wait",
+    "version": 0,
+    "source": "ابھی یہیں رکئے۔",
+    "translation": "Stay here yet.",
+    "eos": true,
+    "translation_ms": 331.75,
+    "scores": [
+      0.9961440563201904,
+      0.9958364963531494,
+      5.445544593385421e-05,
+      6.514288543257862e-05
+    ],
+    "nli_ms": 20.19
+  },
+  {
+    "track": "urdu",
+    "topic": "wait",
+    "version": 1,
+    "source": "ابھی یہاں مت رکئے۔",
+    "translation": "Do not stay here yet.",
+    "eos": true,
+    "translation_ms": 448.81,
+    "scores": [
+      0.00014761842612642795,
+      5.530799535335973e-05,
+      0.982632040977478,
+      0.9895081520080566
+    ],
+    "nli_ms": 24.58
+  },
+  {
+    "track": "urdu",
+    "topic": "where",
+    "version": 0,
+    "source": "ریلوے اسٹیشن کہاں ہے؟",
+    "translation": "Where is the railway station?",
+    "eos": true,
+    "translation_ms": 442.4,
+    "scores": [
+      0.9974888563156128,
+      0.9973849654197693,
+      7.712362275924534e-06,
+      5.243450232228497e-06
+    ],
+    "nli_ms": 21.66
+  },
+  {
+    "track": "urdu",
+    "topic": "where",
+    "version": 1,
+    "source": "بس کا اسٹاپ کہاں ہے؟",
+    "translation": "Where is the bus stop?",
+    "eos": true,
+    "translation_ms": 441.44,
+    "scores": [
+      6.198382379807299e-06,
+      7.30663123249542e-06,
+      0.9949500560760498,
+      0.9949500560760498
+    ],
+    "nli_ms": 19.69
+  },
+  {
+    "track": "urdu",
+    "topic": "water",
+    "version": 0,
+    "source": "دو گلاس پانی لائیے۔",
+    "translation": "Take two glasses of water.",
+    "eos": true,
+    "translation_ms": 448.83,
+    "scores": [
+      0.9977303147315979,
+      0.9977601766586304,
+      0.01164429821074009,
+      0.14180052280426025
+    ],
+    "nli_ms": 20.56
+  },
+  {
+    "track": "urdu",
+    "topic": "water",
+    "version": 1,
+    "source": "دو بوتل پانی لائیے۔",
+    "translation": "Take two bottles of water.",
+    "eos": true,
+    "translation_ms": 441.12,
+    "scores": [
+      0.42504751682281494,
+      0.009602049365639687,
+      0.9980363249778748,
+      0.9979629516601562
+    ],
+    "nli_ms": 19.64
+  },
+  {
+    "track": "dakhini_draft",
+    "topic": "arrival",
+    "version": 0,
+    "source": "हमारे को सुब्बे सात बजे आना है।",
+    "translation": "We have to come at seven o'clock.",
+    "eos": true,
+    "translation_ms": 628.69,
+    "scores": [
+      0.007769488729536533,
+      0.9965953230857849,
+      0.00036310823634266853,
+      9.526125359116122e-05
+    ],
+    "nli_ms": 21.36
+  },
+  {
+    "track": "dakhini_draft",
+    "topic": "arrival",
+    "version": 1,
+    "source": "हमारे को सुब्बे आठ बजे आना है।",
+    "translation": "We have to come at eight o'clock.",
+    "eos": true,
+    "translation_ms": 617.8,
+    "scores": [
+      0.0004377958830446005,
+      0.00022264660219661891,
+      0.007159148808568716,
+      0.9963636994361877
+    ],
+    "nli_ms": 21.73
+  },
+  {
+    "track": "dakhini_draft",
+    "topic": "wait",
+    "version": 0,
+    "source": "अभी इधरइच रुको।",
+    "translation": "Wait here now.",
+    "eos": true,
+    "translation_ms": 332.09,
+    "scores": [
+      0.9962156414985657,
+      0.9964447617530823,
+      4.899572741123848e-05,
+      7.220949919428676e-05
+    ],
+    "nli_ms": 22.87
+  },
+  {
+    "track": "dakhini_draft",
+    "topic": "wait",
+    "version": 1,
+    "source": "अभी इधर नक्को रुको।",
+    "translation": "Stop here now.",
+    "eos": true,
+    "translation_ms": 335.17,
+    "scores": [
+      0.9840254187583923,
+      0.9945703148841858,
+      0.0003386792086530477,
+      0.00015397433890029788
+    ],
+    "nli_ms": 21.58
+  },
+  {
+    "track": "dakhini_draft",
+    "topic": "where",
+    "version": 0,
+    "source": "रेलवे स्टेशन किधर है?",
+    "translation": "Where is the railway station?",
+    "eos": true,
+    "translation_ms": 446.1,
+    "scores": [
+      0.9974888563156128,
+      0.9973849654197693,
+      7.712362275924534e-06,
+      5.243450232228497e-06
+    ],
+    "nli_ms": 23.48
+  },
+  {
+    "track": "dakhini_draft",
+    "topic": "where",
+    "version": 1,
+    "source": "बस स्टॉप किधर है?",
+    "translation": "Where is the bus stop?",
+    "eos": true,
+    "translation_ms": 433.96,
+    "scores": [
+      6.198382379807299e-06,
+      7.30663123249542e-06,
+      0.9949500560760498,
+      0.9949500560760498
+    ],
+    "nli_ms": 25.5
+  },
+  {
+    "track": "dakhini_draft",
+    "topic": "water",
+    "version": 0,
+    "source": "दो गिलास पानी लेके आओ।",
+    "translation": "Take two glasses of water.",
+    "eos": true,
+    "translation_ms": 438.25,
+    "scores": [
+      0.9977303147315979,
+      0.9977601766586304,
+      0.01164429821074009,
+      0.14180052280426025
+    ],
+    "nli_ms": 24.49
+  },
+  {
+    "track": "dakhini_draft",
+    "topic": "water",
+    "version": 1,
+    "source": "दो बोतल पानी लेके आओ।",
+    "translation": "Take two bottles of water.",
+    "eos": true,
+    "translation_ms": 444.53,
+    "scores": [
+      0.42504751682281494,
+      0.009602049365639687,
+      0.9980363249778748,
+      0.9979629516601562
+    ],
+    "nli_ms": 22.84
+  },
+  {
+    "track": "ritual_hindi",
+    "topic": "quote",
+    "version": 0,
+    "source": "मैं पाठ का उद्धरण दे रहा हूँ, आपको निर्देश नहीं दे रहा।",
+    "translation": "I am quoting the passage, not giving you instructions.",
+    "eos": true,
+    "translation_ms": 748.31,
+    "scores": [
+      0.9981410503387451,
+      0.9953007698059082,
+      7.233891665237024e-05,
+      0.0001226288586622104
+    ],
+    "nli_ms": 27.75
+  },
+  {
+    "track": "ritual_hindi",
+    "topic": "quote",
+    "version": 1,
+    "source": "मैं आपको निर्देश दे रहा हूँ, पाठ का उद्धरण नहीं दे रहा।",
+    "translation": "I am giving you instructions, not quoting the text.",
+    "eos": true,
+    "translation_ms": 768.08,
+    "scores": [
+      4.8427205911139026e-05,
+      0.00012059428991051391,
+      0.9976950287818909,
+      0.9972956776618958
+    ],
+    "nli_ms": 22.65
+  },
+  {
+    "track": "ritual_hindi",
+    "topic": "sequence",
+    "version": 0,
+    "source": "पहले मैं मंत्र पढ़ूँगा, फिर उसका अर्थ हिंदी में समझाऊँगा।",
+    "translation": "First I will read the mantra, then I will explain its meaning in Hindi.",
+    "eos": true,
+    "translation_ms": 1048.85,
+    "scores": [
+      0.9963550567626953,
+      0.9962180256843567,
+      0.002392635913565755,
+      0.000724277226254344
+    ],
+    "nli_ms": 23.47
+  },
+  {
+    "track": "ritual_hindi",
+    "topic": "sequence",
+    "version": 1,
+    "source": "पहले मैं उसका अर्थ हिंदी में समझाऊँगा, फिर मंत्र पढ़ूँगा।",
+    "translation": "First I will explain its meaning in Hindi, then I will recite the mantra.",
+    "eos": true,
+    "translation_ms": 1120.2,
+    "scores": [
+      0.0028544345404952765,
+      0.5711984634399414,
+      0.9976345300674438,
+      0.9973554611206055
+    ],
+    "nli_ms": 24.35
+  },
+  {
+    "track": "ritual_hindi",
+    "topic": "audience",
+    "version": 0,
+    "source": "पुरोहित यजमान से बात कर रहे हैं।",
+    "translation": "The priest is talking to the yajaman.",
+    "eos": true,
+    "translation_ms": 690.98,
+    "scores": [
+      0.9750831127166748,
+      0.04620562493801117,
+      0.001944696414284408,
+      0.0004963829414919019
+    ],
+    "nli_ms": 20.84
+  },
+  {
+    "track": "ritual_hindi",
+    "topic": "audience",
+    "version": 1,
+    "source": "यजमान पुरोहित से बात कर रहे हैं।",
+    "translation": "The patron is talking to the priest.",
+    "eos": true,
+    "translation_ms": 573.97,
+    "scores": [
+      0.0160557609051466,
+      0.9804250597953796,
+      0.9972003698348999,
+      0.9967400431632996
+    ],
+    "nli_ms": 22.2
+  },
+  {
+    "track": "ritual_hindi",
+    "topic": "term",
+    "version": 0,
+    "source": "यहाँ मैं आहुति शब्द का अर्थ समझा रहा हूँ।",
+    "translation": "Here I am understanding the meaning of the word \"ahuti\".",
+    "eos": true,
+    "translation_ms": 903.21,
+    "scores": [
+      0.0002284655492985621,
+      0.0011486305156722665,
+      0.0005486027803272009,
+      0.07832495868206024
+    ],
+    "nli_ms": 22.17
+  },
+  {
+    "track": "ritual_hindi",
+    "topic": "term",
+    "version": 1,
+    "source": "यहाँ मैं बता रहा हूँ कि आहुति कब दी जाती है।",
+    "translation": "Here I am saying that when the offering is given.",
+    "eos": true,
+    "translation_ms": 749.28,
+    "scores": [
+      0.7596160769462585,
+      0.014848378486931324,
+      0.997738242149353,
+      0.9977783560752869
+    ],
+    "nli_ms": 21.76
+  },
+  {
+    "track": "ritual_hindi",
+    "topic": "count",
+    "version": 0,
+    "source": "मंत्र का पाठ दो बार हुआ।",
+    "translation": "The recitation of the mantra was done twice.",
+    "eos": true,
+    "translation_ms": 700.77,
+    "scores": [
+      0.997954249382019,
+      0.9976643323898315,
+      0.00015478290151804686,
+      0.00026990121114067733
+    ],
+    "nli_ms": 23.08
+  },
+  {
+    "track": "ritual_hindi",
+    "topic": "count",
+    "version": 1,
+    "source": "मंत्र का पाठ तीन बार हुआ।",
+    "translation": "The recitation of the mantra was done three times.",
+    "eos": true,
+    "translation_ms": 739.89,
+    "scores": [
+      0.00025281254784204066,
+      0.00020810936985071748,
+      0.9982699155807495,
+      0.9979742169380188
+    ],
+    "nli_ms": 21.99
+  },
+  {
+    "track": "ritual_hindi",
+    "topic": "scope",
+    "version": 0,
+    "source": "यह केवल हमारे परिवार की परंपरा है।",
+    "translation": "This is merely our family tradition.",
+    "eos": true,
+    "translation_ms": 516.6,
+    "scores": [
+      0.9397366642951965,
+      0.9939579963684082,
+      0.023641832172870636,
+      0.06896722316741943
+    ],
+    "nli_ms": 26.32
+  },
+  {
+    "track": "ritual_hindi",
+    "topic": "scope",
+    "version": 1,
+    "source": "यह हर परिवार की परंपरा है।",
+    "translation": "This is a tradition of every family.",
+    "eos": true,
+    "translation_ms": 584.93,
+    "scores": [
+      0.00017513253260403872,
+      0.00030587194487452507,
+      0.9971081614494324,
+      0.9954047203063965
+    ],
+    "nli_ms": 21.24
+  },
+  {
+    "track": "ritual_hindi",
+    "topic": "question",
+    "version": 0,
+    "source": "क्या मंत्र की व्याख्या समाप्त हो गई है?",
+    "translation": "Has the explanation of the mantra been completed?",
+    "eos": true,
+    "translation_ms": 650.06,
+    "scores": [
+      0.9930921792984009,
+      0.9922560453414917,
+      0.006421597674489021,
+      0.012155994772911072
+    ],
+    "nli_ms": 26.6
+  },
+  {
+    "track": "ritual_hindi",
+    "topic": "question",
+    "version": 1,
+    "source": "मंत्र की व्याख्या समाप्त हो गई है।",
+    "translation": "The explanation of the mantra is over.",
+    "eos": true,
+    "translation_ms": 567.94,
+    "scores": [
+      0.9727672934532166,
+      0.026588108390569687,
+      0.9982563853263855,
+      0.9981143474578857
+    ],
+    "nli_ms": 20.71
+  },
+  {
+    "track": "ritual_hindi",
+    "topic": "interpretation",
+    "version": 0,
+    "source": "यह एक संभावित व्याख्या है।",
+    "translation": "This is a possible interpretation.",
+    "eos": true,
+    "translation_ms": 443.48,
+    "scores": [
+      0.99689120054245,
+      0.9980918765068054,
+      0.000254858226981014,
+      0.9867650270462036
+    ],
+    "nli_ms": 21.87
+  },
+  {
+    "track": "ritual_hindi",
+    "topic": "interpretation",
+    "version": 1,
+    "source": "यही एकमात्र संभावित व्याख्या है।",
+    "translation": "This is the only possible interpretation.",
+    "eos": true,
+    "translation_ms": 516.97,
+    "scores": [
+      0.8866201639175415,
+      0.016300974413752556,
+      0.9963504076004028,
+      0.9967183470726013
+    ],
+    "nli_ms": 21.63
+  }
+]

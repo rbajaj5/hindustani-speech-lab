@@ -1,0 +1,217 @@
+{
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "cuda": "12.8",
+  "seed": 281226,
+  "threshold": 0.7,
+  "profiles": {
+    "routine": [
+      0.5,
+      0.05,
+      0.05,
+      9500
+    ],
+    "lost_payload": [
+      0.5,
+      0.05,
+      1,
+      9500
+    ]
+  },
+  "trials": 1024,
+  "policies": {
+    "timer": [
+      1200,
+      false
+    ],
+    "queue": [
+      1200,
+      true
+    ]
+  },
+  "sha256": {
+    "replay.py": "1bbcd483f974e24c6950d00fb707afc9d5d5271ef100cc407cd6d4ed0bad1d58",
+    "translations.json": "b719979d860e71e5c1050877988ca149e4f4cab6a4380d3ad0171a1e64132a13"
+  },
+  "results": {
+    "hindi": {
+      "options": {
+        "intended": 8
+      },
+      "routine": {
+        "timer": {
+          "silence": 0,
+          "stale": 1005,
+          "revised_later": 1004,
+          "wrong_option": 0,
+          "intended_option": 2087
+        },
+        "queue": {
+          "silence": 49,
+          "stale": 203,
+          "revised_later": 1004,
+          "wrong_option": 0,
+          "intended_option": 2840
+        },
+        "paired_changes": {
+          "stale -> intended_option": 753,
+          "stale -> silence": 49
+        }
+      },
+      "lost_payload": {
+        "timer": {
+          "silence": 0,
+          "stale": 1044,
+          "revised_later": 1004,
+          "wrong_option": 0,
+          "intended_option": 2048
+        },
+        "queue": {
+          "silence": 828,
+          "stale": 216,
+          "revised_later": 1004,
+          "wrong_option": 0,
+          "intended_option": 2048
+        },
+        "paired_changes": {
+          "stale -> silence": 828
+        }
+      }
+    },
+    "urdu": {
+      "options": {
+        "intended": 8
+      },
+      "routine": {
+        "timer": {
+          "silence": 0,
+          "stale": 1005,
+          "revised_later": 1004,
+          "wrong_option": 0,
+          "intended_option": 2087
+        },
+        "queue": {
+          "silence": 49,
+          "stale": 203,
+          "revised_later": 1004,
+          "wrong_option": 0,
+          "intended_option": 2840
+        },
+        "paired_changes": {
+          "stale -> intended_option": 753,
+          "stale -> silence": 49
+        }
+      },
+      "lost_payload": {
+        "timer": {
+          "silence": 0,
+          "stale": 1044,
+          "revised_later": 1004,
+          "wrong_option": 0,
+          "intended_option": 2048
+        },
+        "queue": {
+          "silence": 828,
+          "stale": 216,
+          "revised_later": 1004,
+          "wrong_option": 0,
+          "intended_option": 2048
+        },
+        "paired_changes": {
+          "stale -> silence": 828
+        }
+      }
+    },
+    "dakhini_draft": {
+      "options": {
+        "abstain": 2,
+        "intended": 5,
+        "wrong": 1
+      },
+      "routine": {
+        "timer": {
+          "silence": 1024,
+          "stale": 753,
+          "revised_later": 747,
+          "wrong_option": 270,
+          "intended_option": 1302
+        },
+        "queue": {
+          "silence": 1060,
+          "stale": 152,
+          "revised_later": 747,
+          "wrong_option": 363,
+          "intended_option": 1774
+        },
+        "paired_changes": {
+          "stale -> intended_option": 472,
+          "stale -> wrong_option": 93,
+          "stale -> silence": 36
+        }
+      },
+      "lost_payload": {
+        "timer": {
+          "silence": 1024,
+          "stale": 780,
+          "revised_later": 747,
+          "wrong_option": 263,
+          "intended_option": 1282
+        },
+        "queue": {
+          "silence": 1643,
+          "stale": 161,
+          "revised_later": 747,
+          "wrong_option": 263,
+          "intended_option": 1282
+        },
+        "paired_changes": {
+          "stale -> silence": 619
+        }
+      }
+    },
+    "ritual_hindi": {
+      "options": {
+        "intended": 14,
+        "abstain": 2
+      },
+      "routine": {
+        "timer": {
+          "silence": 607,
+          "stale": 1791,
+          "revised_later": 1719,
+          "wrong_option": 0,
+          "intended_option": 4075
+        },
+        "queue": {
+          "silence": 885,
+          "stale": 329,
+          "revised_later": 1719,
+          "wrong_option": 0,
+          "intended_option": 5259
+        },
+        "paired_changes": {
+          "stale -> intended_option": 1184,
+          "stale -> silence": 278
+        }
+      },
+      "lost_payload": {
+        "timer": {
+          "silence": 1024,
+          "stale": 1851,
+          "revised_later": 1719,
+          "wrong_option": 0,
+          "intended_option": 3598
+        },
+        "queue": {
+          "silence": 2531,
+          "stale": 344,
+          "revised_later": 1719,
+          "wrong_option": 0,
+          "intended_option": 3598
+        },
+        "paired_changes": {
+          "stale -> silence": 1507
+        }
+      }
+    }
+  }
+}

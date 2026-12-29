@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+private/
+models/
+*.wav
+!audio/hi_in_15??.wav
+!audio/ur_pk_15??.wav
+*.mp3
+*.m4a
+*.mp4
+*.flac
+.env
