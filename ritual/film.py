@@ -88,9 +88,9 @@ def export():
     print(NAME,frames,frames/F,flush=True)
 
 
-def hindi(im,x,y,s,size,color=GOLD):
+def hindi(im,x,y,s,size,color=GOLD,max_width=860):
     m=shape(s,size,FONTS/"Nirmala.ttc",1)
-    assert m.width<860
+    assert m.width<max_width, (s, m.width)
     im.paste(color,(x,round(y-m.height/2),x+m.width,round(y-m.height/2)+m.height),m)
 
 
@@ -153,6 +153,43 @@ def example(im,d,name):
         line(d,80,y-77,1834,y-77)
         txt(d,81,y,label,34,color,BOLD,319)
         txt(d,414,y,body,50,WHITE,SEMI,1412)
+
+
+def reading(im,d,key):
+    if key=="grammar":
+        heading(d,"One sound, two grammatical roles","Kumārila Bhaṭṭa   /   Ślokavārttika, Perception 49   /   First line")
+        hindi(im,82,417,"दीपप्रभा यथा",65,WHITE)
+        hindi(im,537,417,"तस्मिन् विनश्यति",65,GOLD)
+        hindi(im,1160,417,"विनश्यति ।",65,A)
+        for x,word,role,gloss,color in [
+            (82,"dīpaprabhā yathā","Subject + comparison","just as the lamp’s light",WHITE),
+            (537,"tasmin vinaśyati","Locative absolute","when the lamp goes out",GOLD),
+            (1160,"vinaśyati","Main verb","disappears",A)]:
+            txt(d,x,515,word,39,color,SEMI)
+            txt(d,x,610,role,31,SUB,REG)
+            txt(d,x,677,gloss,37,color,BOLD,423 if x==82 else 590)
+        line(d,82,761,1837,761)
+        txt(d,82,833,"What would a transcript lose if it deleted the repeated word?",45,WHITE,SEMI)
+        return
+    if key=="gayatri":
+        heading(d,"The verse named in the Hindi instruction","Gāyatrī   /   Rigveda 3.62.10   /   Text without accent marks")
+        rows=[("तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि ।","tat savitur vareṇyaṃ bhargo devasya dhīmahi"),
+              ("धियो यो नः प्रचोदयात् ॥","dhiyo yo naḥ pracodayāt")]
+        gloss=("We meditate on the radiant splendor of the god Savitṛ.",
+               "May he inspire our thoughts.")
+    else:
+        heading(d,"What disappears when a lamp goes out?","Kumārila Bhaṭṭa   /   Ślokavārttika, Perception 49   /   A separate comparison")
+        rows=[("दीपप्रभा यथा तस्मिन् विनश्यति विनश्यति ।","dīpaprabhā yathā tasmin vinaśyati vinaśyati"),
+              ("तथा बहिर्गताप्येषा मूलच्छेदाद्विनश्यति ॥४९॥","tathā bahirgatāpy eṣā mūlacchedād vinaśyati")]
+        gloss=("As lamplight vanishes when the lamp goes out, so the outward activity",
+               "of a sense ceases when cut off from its source.")
+    for i,(dev,roman) in enumerate(rows):
+        y=389+i*181
+        hindi(im,82,y,dev,60,GOLD,1720)
+        txt(d,82,y+78,roman,38,WHITE,REG)
+    line(d,82,710,1837,710)
+    for i,s in enumerate(gloss):
+        txt(d,82,774+i*59,s,42,A,SEMI,1710)
 
 
 def timeline(d,t):
@@ -225,7 +262,9 @@ def frame(k):
     name=("01   /   HINDI" if key in ("opening","source","lamp","lamp2","fire") or key in clips else
           "02   /   TRANSFER" if key in ("transfer","port","error","check") else
           "03   /   PLAYBACK" if key in ("notice","clock","later") else "04   /   RESULT")
-    im=bg(name,"PRIVATE LISTENING CUT" if private else "ARCHIVAL INPUT   /   ENGLISH NARRATION")
+    context=key in ("gayatri","verse","grammar")
+    im=(bg("01   /   SANSKRIT","READING NOTE   /   NOT TEST DATA") if context else
+        bg(name,"PRIVATE LISTENING CUT" if private else "ARCHIVAL INPUT   /   ENGLISH NARRATION"))
     d=ImageDraw.Draw(im)
     if key=="opening":
         opening(im,d)
@@ -236,6 +275,8 @@ def frame(k):
             ("Scope","Hindi explanations, not Sanskrit recitation",B)])
     elif key in examples or key in clips:
         example(im,d,key)
+    elif context:
+        reading(im,d,key)
     elif key=="check":
         bands(d,"Why zero stale starts can mislead","Fixed verifier  /  At least 0.70 in each direction, for exactly one option",[
             ("48 decisions","16 clips, each paired with 3 other choices",B),

@@ -84,4 +84,6 @@ class RitualTest(unittest.TestCase):
             self.assertGreater(row["start"],last)
             self.assertGreater(row["end"],row["start"])
             last=row["end"]
-        self.assertLess(last,4090/24)
+        self.assertAlmostEqual(last + .42, 4884/24, delta=1/24)
+        for i, key in enumerate(("gayatri","verse","grammar"), start=4):
+            self.assertEqual(cues[i]["key"],key)

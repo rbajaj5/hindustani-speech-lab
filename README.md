@@ -4,7 +4,9 @@
 
 [![Watch the Hindi ritual lecture experiment with English narration](videos/ritual-preview.png)](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4)
 
-**[Watch the narrated MP4 · 2:50](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4)** · [English captions](videos/ritual-hindi.srt) · [Source recordings, timestamps and results](ritual/README.md) · [PyTorch port and transfer experiment](ritual/transfer.py)
+**[Watch the narrated MP4 · 3:23.5](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4)** · [English captions](videos/ritual-hindi.srt) · [Source recordings, timestamps and results](ritual/README.md) · [PyTorch port and transfer experiment](ritual/transfer.py)
+
+**[The lamp and its light](ritual/README.md#the-lamp-and-its-light)** · At 00:43, see the Gāyatrī named in the lecture. At 00:54, compare Kumārila’s Sanskrit lamp analogy. Why does **विनश्यति विनश्यति** need both words? These reading notes are separate from the Hindi experiment.
 
 A teacher explains a lamp offering. The translator reads **दीपक** as a person's name and turns an instruction into a report. Can a queue solve that? We tested 16 Hindi excerpts from four recorded lectures by two teachers on an RTX 5070 Ti Laptop GPU. The film uses original English commentary. Listen to the Hindi at the linked archives; their recordings are not redistributed here.
 

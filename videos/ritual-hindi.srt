@@ -15,49 +15,61 @@ In the first example, the speaker asks the listener to take a plate. The English
 The next passage asks for twenty four recitations. The model keeps the number but turns an instruction into a report. A number alone cannot tell us if the meaning survived.
 
 5
-00:00:43,473 --> 00:00:53,905
-The second teacher moves between physical and figurative fire. Here the teacher contrasts the stomach with the outside world. The translator puts the fire inside a house.
+00:00:43,473 --> 00:00:53,179
+Here is the verse the teacher names. It asks for guidance for our thoughts. The lamp and the count of twenty four come from the Hindi instructions, not from the verse.
 
 6
-00:00:54,675 --> 00:01:06,024
-We gave the system two English choices for each passage. Our original rule checked meaning in both directions. It withheld every choice. No stale messages, but no service either.
+00:00:53,949 --> 00:01:04,573
+Now compare a different Sanskrit text, outside our recordings. Just as a lamp's light disappears when the lamp goes out, the activity of a sense ceases when it loses its source.
 
 7
-00:01:06,794 --> 00:01:17,290
-We trained a small scoring rule on twelve earlier Bengali speech examples, then froze its weights. Only the English comparison scores and word overlap go into the rule.
+00:01:05,343 --> 00:01:15,818
+Look at the two identical words. The first tells us when the lamp goes out. The second tells us what happens to its light. Removing a supposed duplicate would break the sentence.
 
 8
-00:01:18,060 --> 00:01:28,129
-The training step uses a matrix gradient translated from Haskell into PyTorch. Both gradients matched PyTorch's built in calculation on our test.
+00:01:16,588 --> 00:01:27,020
+The second teacher moves between physical and figurative fire. Here the teacher contrasts the stomach with the outside world. The translator puts the fire inside a house.
 
 9
-00:01:28,899 --> 00:01:39,011
-Three Hindi passages now passed, including the one about the stomach. The rule picked the intended option despite a real translation error. Those are different tests.
+00:01:27,790 --> 00:01:39,139
+We gave the system two English choices for each passage. Our original rule checked meaning in both directions. It withheld every choice. No stale messages, but no service either.
 
 10
-00:01:39,781 --> 00:01:48,699
-Now suppose an editor changes the requested passage. Watch the two players. The clips are real, but this change and the clock are simulated.
+00:01:39,909 --> 00:01:50,405
+We trained a small scoring rule on twelve earlier Bengali speech examples, then froze its weights. Only the English comparison scores and word overlap go into the rule.
 
 11
-00:01:49,469 --> 00:01:56,679
-A notice has arrived. The timer starts the old selection anyway. The queue checks for a pending update and blocks that start.
+00:01:51,175 --> 00:02:01,245
+The training step uses a matrix gradient translated from Haskell into PyTorch. Both gradients matched PyTorch's built in calculation on our test.
 
 12
-00:01:57,449 --> 00:02:06,900
-After the replacement arrives, the queue waits the same one point two seconds. It starts the requested option, but over two and a half seconds later than the timer.
+00:02:02,015 --> 00:02:12,127
+Three Hindi passages now passed, including the one about the stomach. The rule picked the intended option despite a real translation error. Those are different tests.
 
 13
-00:02:07,670 --> 00:02:16,459
-We replayed twenty four thousand five hundred and seventy six matched schedules per player. The queue prevented nine hundred and thirty five stale starts.
+00:02:12,897 --> 00:02:21,814
+Now suppose an editor changes the requested passage. Watch the two players. The clips are real, but this change and the clock are simulated.
 
 14
-00:02:17,229 --> 00:02:27,427
-Only a hundred and seventy five became final option matches. The other seven hundred and sixty became silence. All the extra matches came from a single pair.
+00:02:22,584 --> 00:02:29,795
+A notice has arrived. The timer starts the old selection anyway. The queue checks for a pending update and blocks that start.
 
 15
-00:02:28,197 --> 00:02:36,431
-So we ran a follow up. What happens if we withhold the clip where stomach became house? The entire gain in final matches disappears.
+00:02:30,565 --> 00:02:40,015
+After the replacement arrives, the queue waits the same one point two seconds. It starts the requested option, but over two and a half seconds later than the timer.
 
 16
-00:02:37,201 --> 00:02:49,959
+00:02:40,785 --> 00:02:49,575
+We replayed twenty four thousand five hundred and seventy six matched schedules per player. The queue prevented nine hundred and thirty five stale starts.
+
+17
+00:02:50,345 --> 00:03:00,542
+Only a hundred and seventy five became final option matches. The other seven hundred and sixty became silence. All the extra matches came from a single pair.
+
+18
+00:03:01,312 --> 00:03:09,547
+So we ran a follow up. What happens if we withhold the clip where stomach became house? The entire gain in final matches disappears.
+
+19
+00:03:10,317 --> 00:03:23,074
 The queue still prevented late delivery of old selections. That matters. But choosing the latest message and translating it faithfully are separate jobs. This pilot only measures the first one directly.

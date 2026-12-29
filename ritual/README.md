@@ -1,6 +1,6 @@
 # Can a queue fix a translation?
 
-[Watch the 2:50 research film](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4) · [English subtitles](../videos/ritual-hindi.srt) · [Timed commentary](../videos/ritual-hindi.json)
+[Watch the research film (3 min 23.5 s)](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4) · [English subtitles](../videos/ritual-hindi.srt) · [Timed commentary](../videos/ritual-hindi.json)
 
 **It can stop an outdated choice from starting. It cannot establish that the English is faithful.** When a model turned “fire in the stomach” into fire inside a house, our transferred verifier still selected the reference with the right ID. That discrepancy explains why we report option matches, never “correct translations.”
 
@@ -16,6 +16,28 @@
 The first two are lectures from the collection of **Shriram Sharma Acharya**, the others from **Swami Akhandanand Saraswati**. [AWGP's biography](https://www.awgp.org/hi/literature/book/pranvan_pratibhao_evam_jagruti_aatmao_ko_mahakal_ka_aahvaan/v1.3) and [Anand Sudha's profile](https://www.anandsudha.org/swami-akhandanand.html) describe their family backgrounds. Those are biographical sources, not evidence of how either speaker self-identified for research. No caste or speaker classification. We study speech content, not community differences.
 
 These lectures are **not** field recordings of officiants in live ceremonies. This is a small convenience sample of explanations, reported speech, figurative language and instructions. It does not cover all Vedic traditions. We excluded the Sanskrit recitation itself. The film has synthetic English narration (Kokoro af_heart), no cloned speech and no source audio. The catalog does not establish permission for public reuse of the recordings. Full recordings and private review files are excluded from Git. [Field collection and consent plan](../RITUAL_HINDI.md).
+
+## The lamp and its light
+
+**00:43 · The verse named in Lamp4.** In the [Hindi recording at 06:08.86](https://www.awgp.org/en/audio?aid=18&id=1166), the teacher mentions the Gāyatrī mantra. Here is [Rigveda 3.62.10](https://vedicheritage.gov.in/hi/samhitas/rigveda/shakala-samhita/rigveda-shakala-samhita-mandal-03-sukta-062/) without Vedic accents:
+
+> तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि ।<br>
+> धियो यो नः प्रचोदयात् ॥१०॥
+
+Our reading: “We meditate on the radiant splendor of the god Savitṛ. May he inspire our thoughts.” The lamp and the count of 24 belong to the teacher's instructions, not the Sanskrit verse.
+
+**00:54 · A different text, not quoted by the teacher in our clips.** Kumārila Bhaṭṭa, *Ślokavārttika*, section on perception (Pratyakṣa), [verse 49 in Devanagari](https://www.transliteral.org/pages/z161111192650/view) and [Roman edition, ŚlōVā.PAS.49ab–cd](https://github.com/aso2101/mimamsa-texts/blob/main/iast/txt/kumarila/slokavarttika/slokavarttika.txt#L941-L942):
+
+> दीपप्रभा यथा तस्मिन् विनश्यति विनश्यति ।<br>
+> तथा बहिर्गताप्येषा मूलच्छेदाद्विनश्यति ॥४९॥
+
+*dīpaprabhā yathā tasmin vinaśyati vinaśyati / tathā bahirgatāpy eṣā mūlacchedād vinaśyati*
+
+Our reading: “Just as the light of a lamp disappears when the lamp goes out, so the outward activity of a sense ceases when cut off from its source.” The preceding verses supply the sensory context. The compound **दीपप्रभा** means lamplight (*dīpa* + *prabhā*). It is not the same word as Hindi **दीपक**, the lamp in the recording.
+
+**01:05 · Why keep both occurrences of विनश्यति?** The first is a participle. With तस्मिन् it forms a [locative absolute](https://www.cambridge.org/highereducation/books/the-cambridge-introduction-to-sanskrit/F582EC3F55C22CFDC95FACAE05C0A5D6/absolute-constructions-pronouns-iv/99BCD9C6B3A9E930A91A05A11A1A0268): “when the lamp goes out.” The second is the main verb: the light “disappears.” The final verb in the second line applies the comparison to perception.
+
+For a speech system, two identical words at different positions are not necessarily duplicate deliveries. A queue can use message IDs and positions to detect retransmission; repeated text alone is insufficient. This is a proposed test case, not a measured system failure. Both Sanskrit readings are editorial context, outside the 16 Hindi clips, training data and replay scores.
 
 ## Inspect the excerpts
 
@@ -90,4 +112,4 @@ python -X utf8 -m ritual.compare --model models/nli-deberta-v3-base --out privat
 python -X utf8 -m ritual.compare --out private/ritual --frozen private/ritual/frozen.json
 ```
 
-The post hoc script uses the published results and writes ritual/veto.json with `python -X utf8 -m ritual.sensitivity --cuda`. The film uses the published scores. Follow the [Urdu film setup](../urdu/README.md#reproduce) with Nirmala.ttc for Hindi. The public render needs no source audio. Render with `python -X utf8 -m ritual.voice`, then `python -X utf8 -m ritual.film`. The H.264/AAC film is 1920 × 1080 at 24 fps (4,090 frames), rendered and encoded on CPU in 45.16 s excluding synthesis, setup and GPU inference. The optional local-only `--listen` cut requires the four prepared WAV excerpts and is not for publication.
+The post hoc script uses the published results and writes ritual/veto.json with `python -X utf8 -m ritual.sensitivity --cuda`. The film uses the published scores. Follow the [Urdu film setup](../urdu/README.md#reproduce) with Nirmala.ttc for Hindi. The public render needs no source audio. Render with `python -X utf8 -m ritual.voice`, then `python -X utf8 -m ritual.film`. The H.264/AAC film is 1920 × 1080 at 24 fps (4,884 frames), rendered and encoded on CPU in 41.53 s excluding synthesis, setup and GPU inference. The optional local-only `--listen` cut requires the four prepared WAV excerpts and is not for publication.
