@@ -67,125 +67,157 @@ Here is that false alarm. Listen for the repeated words at the end. We added not
 What if the pitch stays the same? On the same excerpts, the fixed delay test flagged eight edits, and time warping flagged eleven. It still missed thirteen. A flag asks for review. It never erases speech.
 
 18
-00:02:54,252 --> 00:03:06,156
-We also joined separate recordings of the target word. With the stricter cutoff, all six edits passed. Those are constructed examples, not a speaker saying both words in the original verse.
+00:02:54,252 --> 00:03:05,537
+Could we keep that natural repetition and still catch more copies? We gave the same recordings to Whisper. Instead of asking for words, we compared the patterns its encoder learns from sound.
 
 19
-00:03:06,926 --> 00:03:18,424
-Now imagine an editor intentionally pastes the same recording twice. The samples are identical to a network retry. Without any other evidence, the queue cannot tell those stories apart.
+00:03:06,307 --> 00:03:18,830
+Each column is one recording. A plus marks an edited clip sent for review. We chose the fourth encoder block as our main test. It cleared the false alarm, but flagged just two of twenty four edits.
 
 20
-00:03:19,194 --> 00:03:26,682
-So the queue can ask for review, but it cannot prove intent from audio alone. Here is how the question came up in the first place.
+00:03:19,600 --> 00:03:31,141
+Now look one stage earlier, before the attention blocks. Every pitch preserving edit triggered review. But one match was in the wrong place, and two other untouched readings triggered false alarms.
 
 21
-00:03:27,452 --> 00:03:37,202
-A teacher explains how to prepare a lamp for a household ritual. The translator turns the lamp into a person named Deepak. Can a smarter playback queue fix that?
+00:03:31,911 --> 00:03:42,514
+Listen to the ending again. First, the original. Then the same reading with an extra copy of a short excerpt, made six percent longer without deliberately lowering the pitch.
 
 22
-00:03:37,972 --> 00:03:49,214
-We studied sixteen short passages from four recorded Hindi lectures by two teachers. These are explanations of ritual and symbolism, not recordings of a live ceremony.
+00:03:43,284 --> 00:03:51,013
+[Reading, then edited replay] yuge yuge • 6% longer copy added in the second ending
 
 23
-00:03:49,984 --> 00:03:58,454
-In the first example, the speaker asks the listener to take a plate. The English output addresses Deepak and says the plate has already been taken.
+00:03:51,783 --> 00:04:03,154
+The early features let the original through and flagged the edit. They also flagged all twenty four edited clips with a fixed delay. So we cannot credit time warping alone for that improvement.
 
 24
-00:03:59,224 --> 00:04:09,805
-The next passage asks for twenty four recitations. The model keeps the number but turns an instruction into a report. A number alone cannot tell us if the meaning survived.
+00:04:03,924 --> 00:04:15,422
+After seeing the results, we tried a tighter cutoff. This time, the detector located twenty two edits and cleared all eight originals. That is a tuning result. It needs a separate test.
 
 25
-00:04:10,575 --> 00:04:20,282
-Here is the verse the teacher names. It asks for guidance for our thoughts. The lamp and the count of twenty four come from the Hindi instructions, not from the verse.
+00:04:16,192 --> 00:04:29,142
+On eight different readings, early features with time warping located all twenty four edits. Waveforms located seventeen. But the new rule flagged one untouched reading. Review it. Don't erase it.
 
 26
-00:04:21,052 --> 00:04:31,676
-Now compare a different Sanskrit text, outside our recordings. Just as a lamp's light disappears when the lamp goes out, the activity of a sense ceases when it loses its source.
+00:04:29,912 --> 00:04:40,941
+Back to the waveform test. We joined separate recordings of the target word. All six edits passed the stricter check. No speaker read both words in the original verse for this test.
 
 27
-00:04:32,446 --> 00:04:42,920
-Look at the two identical words. The first tells us when the lamp goes out. The second tells us what happens to its light. Removing a supposed duplicate would break the sentence.
+00:04:41,711 --> 00:04:53,210
+Now imagine an editor intentionally pastes the same recording twice. The samples are identical to a network retry. Without any other evidence, the queue cannot tell those stories apart.
 
 28
-00:04:43,690 --> 00:04:55,466
-Can we tell real repetition from a network retry? We sent the very same synthetic sound twice in both tests. First, listen to the queue when the words occupy positions four and five.
+00:04:53,980 --> 00:05:01,468
+So the queue can ask for review, but it cannot prove intent from audio alone. Here is how the question came up in the first place.
 
 29
-00:04:56,236 --> 00:04:59,164
-[Synthetic voice] vinaśyati, vinaśyati
+00:05:02,238 --> 00:05:11,987
+A teacher explains how to prepare a lamp for a household ritual. The translator turns the lamp into a person named Deepak. Can a smarter playback queue fix that?
 
 30
-00:04:59,934 --> 00:05:05,737
-Now listen when both deliveries point to position four. The sender has retried a single word.
+00:05:12,757 --> 00:05:24,000
+We studied sixteen short passages from four recorded Hindi lectures by two teachers. These are explanations of ritual and symbolism, not recordings of a live ceremony.
 
 31
-00:05:06,507 --> 00:05:07,851
-[Synthetic voice] vinaśyati
+00:05:24,770 --> 00:05:33,239
+In the first example, the speaker asks the listener to take a plate. The English output addresses Deepak and says the plate has already been taken.
 
 32
-00:05:08,621 --> 00:05:19,096
-Playing every delivery adds a word to the retry. Merging identical sounds deletes a word from the verse. With reliable positions, the queue preserves both histories.
+00:05:34,009 --> 00:05:44,590
+The next passage asks for twenty four recitations. The model keeps the number but turns an instruction into a report. A number alone cannot tell us if the meaning survived.
 
 33
-00:05:19,866 --> 00:05:29,594
-We also gave a language model the text and the rule. It kept both words for the verse, but also kept both for the retry. That is one model, with one prompt.
+00:05:45,360 --> 00:05:55,067
+Here is the verse the teacher names. It asks for guidance for our thoughts. The lamp and the count of twenty four come from the Hindi instructions, not from the verse.
 
 34
-00:05:30,364 --> 00:05:40,070
-What if the positions arrive late? Both sounds are here by three hundred and fifty eight milliseconds. The queue waits for both labels, then releases the words in order.
+00:05:55,837 --> 00:06:06,461
+Now compare a different Sanskrit text, outside our recordings. Just as a lamp's light disappears when the lamp goes out, the activity of a sense ceases when it loses its source.
 
 35
-00:05:40,840 --> 00:05:51,976
-With delayed or missing labels, the queue got the word count right in about seventy two percent of trials. It held the rest. Waiting the full deadline gave the same counts, but took longer.
+00:06:07,231 --> 00:06:17,706
+Look at the two identical words. The first tells us when the lamp goes out. The second tells us what happens to its light. Removing a supposed duplicate would break the sentence.
 
 36
-00:05:52,746 --> 00:06:05,802
-The queue trusts the sender. Give a retry a fresh position, and it plays twice. Reuse a position for two intended words, and one disappears. This is a delivery check, not a test of Sanskrit understanding.
+00:06:18,476 --> 00:06:30,252
+Can we tell real repetition from a network retry? We sent the very same synthetic sound twice in both tests. First, listen to the queue when the words occupy positions four and five.
 
 37
-00:06:06,572 --> 00:06:17,004
-The second teacher moves between physical and figurative fire. Here the teacher contrasts the stomach with the outside world. The translator puts the fire inside a house.
+00:06:31,022 --> 00:06:33,950
+[Synthetic voice] vinaśyati, vinaśyati
 
 38
-00:06:17,774 --> 00:06:29,124
-We gave the system two English choices for each passage. Our original rule checked meaning in both directions. It withheld every choice. No stale messages, but no service either.
+00:06:34,720 --> 00:06:40,522
+Now listen when both deliveries point to position four. The sender has retried a single word.
 
 39
-00:06:29,894 --> 00:06:40,390
-We trained a small scoring rule on twelve earlier Bengali speech examples, then froze its weights. Only the English comparison scores and word overlap go into the rule.
+00:06:41,292 --> 00:06:42,636
+[Synthetic voice] vinaśyati
 
 40
-00:06:41,160 --> 00:06:51,229
-The training step uses a matrix gradient translated from Haskell into PyTorch. Both gradients matched PyTorch's built in calculation on our test.
+00:06:43,406 --> 00:06:53,881
+Playing every delivery adds a word to the retry. Merging identical sounds deletes a word from the verse. With reliable positions, the queue preserves both histories.
 
 41
-00:06:51,999 --> 00:07:02,111
-Three Hindi passages now passed, including the one about the stomach. The rule picked the intended option despite a real translation error. Those are different tests.
+00:06:54,651 --> 00:07:04,379
+We also gave a language model the text and the rule. It kept both words for the verse, but also kept both for the retry. That is one model, with one prompt.
 
 42
-00:07:02,881 --> 00:07:11,798
-Now suppose an editor changes the requested passage. Watch the two players. The clips are real, but this change and the clock are simulated.
+00:07:05,149 --> 00:07:14,856
+What if the positions arrive late? Both sounds are here by three hundred and fifty eight milliseconds. The queue waits for both labels, then releases the words in order.
 
 43
-00:07:12,568 --> 00:07:19,779
-A notice has arrived. The timer starts the old selection anyway. The queue checks for a pending update and blocks that start.
+00:07:15,626 --> 00:07:26,762
+With delayed or missing labels, the queue got the word count right in about seventy two percent of trials. It held the rest. Waiting the full deadline gave the same counts, but took longer.
 
 44
-00:07:20,549 --> 00:07:30,000
-After the replacement arrives, the queue waits the same one point two seconds. It starts the requested option, but over two and a half seconds later than the timer.
+00:07:27,532 --> 00:07:40,588
+The queue trusts the sender. Give a retry a fresh position, and it plays twice. Reuse a position for two intended words, and one disappears. This is a delivery check, not a test of Sanskrit understanding.
 
 45
-00:07:30,770 --> 00:07:39,559
-We replayed twenty four thousand five hundred and seventy six matched schedules per player. The queue prevented nine hundred and thirty five stale starts.
+00:07:41,358 --> 00:07:51,790
+The second teacher moves between physical and figurative fire. Here the teacher contrasts the stomach with the outside world. The translator puts the fire inside a house.
 
 46
-00:07:40,329 --> 00:07:50,526
-Only a hundred and seventy five became final option matches. The other seven hundred and sixty became silence. All the extra matches came from a single pair.
+00:07:52,560 --> 00:08:03,909
+We gave the system two English choices for each passage. Our original rule checked meaning in both directions. It withheld every choice. No stale messages, but no service either.
 
 47
-00:07:51,296 --> 00:07:59,531
-So we ran a follow up. What happens if we withhold the clip where stomach became house? The entire gain in final matches disappears.
+00:08:04,679 --> 00:08:15,175
+We trained a small scoring rule on twelve earlier Bengali speech examples, then froze its weights. Only the English comparison scores and word overlap go into the rule.
 
 48
-00:08:00,301 --> 00:08:09,730
+00:08:15,945 --> 00:08:26,014
+The training step uses a matrix gradient translated from Haskell into PyTorch. Both gradients matched PyTorch's built in calculation on our test.
+
+49
+00:08:26,784 --> 00:08:36,896
+Three Hindi passages now passed, including the one about the stomach. The rule picked the intended option despite a real translation error. Those are different tests.
+
+50
+00:08:37,666 --> 00:08:46,584
+Now suppose an editor changes the requested passage. Watch the two players. The clips are real, but this change and the clock are simulated.
+
+51
+00:08:47,354 --> 00:08:54,564
+A notice has arrived. The timer starts the old selection anyway. The queue checks for a pending update and blocks that start.
+
+52
+00:08:55,334 --> 00:09:04,785
+After the replacement arrives, the queue waits the same one point two seconds. It starts the requested option, but over two and a half seconds later than the timer.
+
+53
+00:09:05,555 --> 00:09:14,344
+We replayed twenty four thousand five hundred and seventy six matched schedules per player. The queue prevented nine hundred and thirty five stale starts.
+
+54
+00:09:15,114 --> 00:09:25,312
+Only a hundred and seventy five became final option matches. The other seven hundred and sixty became silence. All the extra matches came from a single pair.
+
+55
+00:09:26,082 --> 00:09:34,316
+So we ran a follow up. What happens if we withhold the clip where stomach became house? The entire gain in final matches disappears.
+
+56
+00:09:35,086 --> 00:09:44,516
 A queue can track which word belongs where and which message is current. It cannot tell us whether the translation is faithful. That still needs a separate check.

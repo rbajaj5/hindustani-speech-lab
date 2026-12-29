@@ -9,7 +9,7 @@ from scipy.signal import resample_poly
 from .blind import inputs, trials, read_pcm
 
 AFTER={"blind_source":"human_repeat","blind_single":"human_word","blind_copy":"human_retry",
-       "dtw_audio":"human_stretch","dtw_false":"human_false"}
+       "dtw_audio":"human_stretch","dtw_false":"human_false","embedding_pair":"human_compare"}
 EXAMPLES={
     "human_repeat":("natural_repeat","4023","Bhāgavata Purāṇa 1.10.19","तत्र तत्र",
                     "[Human reading] tatra tatra • here and there"),
@@ -21,6 +21,8 @@ EXAMPLES={
                      "[Edited replay] vinaśyati • second copy 3% longer"),
     "human_false":("natural","2072","An untouched reading flagged for review","युगे युगे",
                    "[Human reading] yuge yuge • no inserted copy"),
+    "human_compare":("pitch","2072","One reading, two endings","युगे युगे",
+                     "[Reading, then edited replay] yuge yuge • 6% longer copy added in the second ending"),
 }
 DATA=json.loads(Path(__file__).with_name("blind.json").read_text("utf8"))["test"]
 
@@ -43,5 +45,17 @@ def build():
     mix=resample_poly(x,3,1)
     samples["human_false"]=({**row,"seconds":len(x)/16000},
                             mix*min(.88/np.abs(mix).max(),.14/np.sqrt(np.mean(mix**2))))
+    from .tempo import stretch
+    test=json.loads((here/"tempo.json").read_text("utf8"))
+    hit=next(r for r in test["rows"] if r["source"]=="2072" and r["kind"]=="106")
+    a=hit["source_start"]
+    b=a+6144
+    y=np.r_[x[:b],np.zeros(997),stretch(x[a:b],106),x[b:]]
+    assert hashlib.sha256(y.astype("<f8").tobytes()).hexdigest()==hit["input_sha256"]
+    # Only crop for listening, after checking the full test waveform.
+    first,second=x[4*16000:],y[4*16000:]
+    mix=resample_poly(np.r_[first,np.zeros(12800),second],3,1)
+    samples["human_compare"]=({**hit,"seconds":len(mix)/48000,"first_end":len(first)/16000},
+                              mix*min(.88/np.abs(mix).max(),.14/np.sqrt(np.mean(mix**2))))
     assert set(samples)==set(EXAMPLES)
     return samples

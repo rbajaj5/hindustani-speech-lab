@@ -4,9 +4,13 @@
 
 [![Hear human Sanskrit readings and compare a simulated retry](videos/ritual-preview.png)](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4)
 
-**[Watch the narrated MP4 · 8:10](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4)** · [English captions](videos/ritual-hindi.srt) · [Source recordings, timestamps and results](ritual/README.md) · [PyTorch port and transfer experiment](ritual/transfer.py)
+**[Watch the narrated MP4 · 9:45](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4)** · [English captions](videos/ritual-hindi.srt) · [Source recordings, timestamps and results](ritual/README.md) · [PyTorch port and transfer experiment](ritual/transfer.py)
 
-**[New: dynamic time warping on the GPU](ritual/DTW.md)** · At **01:37** hear a slower copy of विनश्यति. At **01:46** watch the alignment drift by 5.75 ms. At **02:33** hear the false alarm on an unedited reading with युगे युगे.
+**[New: speech embeddings or raw audio?](ritual/EMBEDDINGS.md)** · Start at **02:54**. Hear the unedited **युगे युगे** ending and its pitch-preserving edit back to back at **03:43**. Early Whisper features passed the original and flagged the edit without word positions. The fourth encoder block missed that edit.
+
+At **04:16**, see what happened on eight different recordings. Early features with dynamic time warping located **24/24** pitch-preserving edits versus **17/24** for raw audio, but flagged **1/8** untouched clips versus **0/8**. Fixed timing on the same features already flagged 23/24. These are simulated edits on a small corpus, not evidence of speaker intent.
+
+**[Earlier: dynamic time warping on the GPU](ritual/DTW.md)** · At **01:37** hear a slower copy of विनश्यति. At **01:46** watch the alignment drift by 5.75 ms. At **02:33** hear the false alarm on an unedited reading with युगे युगे.
 
 We fixed the cutoff before testing eight new recordings. DTW flagged **18/24** resampled copies versus **0/24** with a fixed delay. With pitch preservation enabled it flagged **11/24** versus **8/24**. It also flagged **1/8** untouched readings. The queue sends suspect clips for review. It never deletes speech on this evidence alone.
 
@@ -18,7 +22,7 @@ Without word positions, the original correlation check passed 8/8 natural repeti
 
 ### Repetition or retry?
 
-**[Hear विनश्यति विनश्यति at 04:56 and the retry at 05:07](ritual/README.md#repetition-or-retry).** Both histories received the same synthetic sound twice. In [Kumārila’s verse](ritual/README.md#the-lamp-and-its-light) those words belong to positions 4 and 5. In the retry, both deliveries belong to position 4. Only the sender can supply that distinction here.
+**[Hear विनश्यति विनश्यति at 06:31 and the retry at 06:41](ritual/README.md#repetition-or-retry).** Both histories received the same synthetic sound twice. In [Kumārila’s verse](ritual/README.md#the-lamp-and-its-light) those words belong to positions 4 and 5. In the retry, both deliveries belong to position 4. Only the sender can supply that distinction here.
 
 With reliable, on-time positions the queue played the intended count in all 4,096 schedules per history. With delayed or lost positions it played the right count in **2,939** and withheld **1,157** per history. It decided **230 ms sooner** on average than checking at the deadline, with the same counts. A falsely renumbered retry fooled it every time. These are matched network simulations, not independent speakers or a test of Sanskrit comprehension.
 

@@ -1,0 +1,79 @@
+{
+  "dataset": "prathoshap/sushrota-sanskrit-asr-data",
+  "revision": "9ea73b50734901a5fabbb98233e062a05d1b71f0",
+  "license": "CC-BY-4.0",
+  "items": [
+    {
+      "file": "train_63.wav",
+      "split": "train",
+      "index": 63,
+      "source": "recitation_corpus",
+      "transcript": "उदकात्मको बुधस्तस्या उषा नामात्मिका ततः ततः शनिः पृथिव्यात्मा कर्मात्मा पुष्करस्ततः",
+      "samples": 244512,
+      "sha256": "e3fe6fb6645c233557bd40af6b18391a2968bc3586d066e5b9a1d8921bc44248"
+    },
+    {
+      "file": "train_79.wav",
+      "split": "train",
+      "index": 79,
+      "source": "recitation_corpus",
+      "transcript": "योगे योगे त॒वस्त॑रं॒ वाजे वाजे हवामहे सखा य॒ इन्द्र॑मू॒तये",
+      "samples": 160528,
+      "sha256": "a5b6050b5a160d32cf443c6dca59c0cdcbd088b27a326d4fa84ffc8ec89eb6b6"
+    },
+    {
+      "file": "train_895.wav",
+      "split": "train",
+      "index": 895,
+      "source": "scholar",
+      "transcript": "यद् वनस्पतयो भीता लताश्चौषधिभिः सह स्वे स्वे काले भिगृह्णन्ति पुष्पाणि च फलानि च",
+      "samples": 150832,
+      "sha256": "60899847136c30d76094117e04e25f06414277e1cc75e169ea53452c577bbf9a"
+    },
+    {
+      "file": "train_1015.wav",
+      "split": "train",
+      "index": 1015,
+      "source": "recitation_corpus",
+      "transcript": "यो वा एतामेवं वेदापहत्य पाप्मानमनन्ते स्वर्गे लोके ज्येये प्रतितिष्ठति प्रतितिष्ठति",
+      "samples": 240784,
+      "sha256": "fc8e1b8ce255f9f230ff38f098a6acc150b863778048534529dd93fbbcaa7f71"
+    },
+    {
+      "file": "train_1573.wav",
+      "split": "train",
+      "index": 1573,
+      "source": "scholar",
+      "transcript": "न ब्रह्मदण्डदग्धस्य न भूतभयदस्य च नारक्यश्चानुगृह्णन्ति यां यां योनिमसौ गतः",
+      "samples": 118864,
+      "sha256": "cf24a95af4246e5236588d6a46b36e2c9853c6e4c9585de85f51ecc0bb1891cd"
+    },
+    {
+      "file": "train_1662.wav",
+      "split": "train",
+      "index": 1662,
+      "source": "scholar",
+      "transcript": "तमिममहमजं शरीरभाजां हृदि हृदि विष् ठितमात्मकल्पितानाम् प्रतिदृशमिव नैकधा र्कमेकं समधिगतो स्मि विधूतभेदमोहः",
+      "samples": 197488,
+      "sha256": "58f37bff386443ccd8cfb12021bf36fbcc01e55916bbe61eeffe27db59469681"
+    },
+    {
+      "file": "train_1714.wav",
+      "split": "train",
+      "index": 1714,
+      "source": "scholar",
+      "transcript": "यां यां शक्तिमुपाश्रित्य पुरुशक्तिः परः पुमान् आत्मानं क्रीडयन्क्रीडन्करोति विकरोति च",
+      "samples": 139968,
+      "sha256": "8893f72065a04a391745b2b07df86d83af76acf69ac921313fd4f4df91573124"
+    },
+    {
+      "file": "train_1925.wav",
+      "split": "train",
+      "index": 1925,
+      "source": "scholar",
+      "transcript": "कच्चित्त्वं नागमो गम्यां गम्यां वा सत्कृतां स् त्रियम् पराजितो वा थ भवान्नोत्तमैर्नाधमैः पथि",
+      "samples": 141248,
+      "sha256": "abe54d5c9675240b1d49ecdba70b51702715d547e063f1b2f82c85234260f24e"
+    }
+  ]
+}

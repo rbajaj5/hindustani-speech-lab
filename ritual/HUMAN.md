@@ -10,7 +10,8 @@
 - **00:38** · Train 662. [Bhagavad Gītā 4.40](https://vedabase.io/en/library/bg/4/40/), with one विनश्यति. Peak 0.9231.
 - **00:55** · The same reading with a **simulated retry**, inserting a copy of the sound at 3.145–3.725 s after a short gap. Peak 1.0000. We let the viewer hear this example although the test rule quarantines it.
 - **01:15** · Correlation results. **01:28** · [Dynamic time warping](DTW.md), with a slowed retry (01:37) and an unaltered reading that triggered review (02:33).
-- **04:44** · Separate test with explicit word positions, using a synthetic voice.
+- **02:54** · [Speech embeddings](EMBEDDINGS.md). Hear the original and the inserted excerpt at **03:43**.
+- **06:18** · Separate test with explicit word positions, using a synthetic voice.
 
 The first two readings are complete corpus clips. Captioned words identify what to listen for, not full translations. The graph follows playback; the decision shown is for the whole clip, not a real-time signal. The subtitles mark each edit.
 

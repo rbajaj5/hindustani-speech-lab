@@ -96,7 +96,7 @@ class RitualTest(unittest.TestCase):
             self.assertGreater(row["start"],last)
             self.assertGreater(row["end"],row["start"])
             last=row["end"]
-        self.assertAlmostEqual(last + .42, 11764/24, delta=1/24)
+        self.assertAlmostEqual(last + .42, 14039/24, delta=1/24)
         for i, key in enumerate(("gayatri","verse","grammar"), start=keys.index("opening")+4):
             self.assertEqual(cues[i]["key"],key)
 
@@ -116,7 +116,13 @@ class RitualTest(unittest.TestCase):
             self.assertEqual(seen["exact_retry",str(idx)]["input_sha256"],
                              seen["intentional_copy",str(idx)]["input_sha256"])
         for key,(row,a) in build().items():
-            if key=="human_false":
+            if key=="human_compare":
+                saved=read(HERE/"embeddings.json")
+                example=next(r for r in saved["rows"] if r["group"]=="pitch"
+                             and r["source"]=="2072" and r["ratio"]=="106")
+                self.assertEqual(row["input_sha256"],example["input_sha256"])
+                self.assertLess(example["results"]["stem"]["cost"],saved["cuts"]["stem"])
+            elif key=="human_false":
                 fresh=read(HERE/"warp_check.json")
                 recorded=next(r for r in fresh["rows"] if (r["kind"],r["source"])==EXAMPLES[key][:2])
                 self.assertEqual(row["input_sha256"],recorded["input_sha256"])
@@ -200,6 +206,72 @@ class RitualTest(unittest.TestCase):
         self.assertFalse(rows)
         source={"first":0,"second":1000,"offsets":[[0,0],[767,0]]}
         self.assertEqual(tempo.coverage(source,0,3003,3072),round(3003/3072,5))
+
+    def test_embedding_dtw(self):
+        import torch
+        from . import embeddings as e
+        torch.set_num_threads(2)
+        self.assertIsNone(e.pair_indices(torch.zeros(12000)))
+        self.assertIsNone(e.pair_indices(torch.zeros(0)))
+        g=torch.Generator().manual_seed(404)
+        x=torch.randn(130*e.HOP,generator=g)
+        z=torch.randn(130,16,generator=g)
+        pairs=e.pair_indices(x)
+        self.assertTrue(torch.all((pairs[:,1]-pairs[:,0])>=e.LOW))
+        z[70:94]=z[10:34]
+        direct=e.search(z,pairs)
+        self.assertAlmostEqual(direct["cost"],0,places=6)
+        self.assertEqual((direct["first"],direct["second"]),(10*e.HOP,70*e.HOP))
+        z[79:95]=z[18:34]
+        warped=e.search(z,pairs)
+        self.assertLess(warped["cost"],warped["fixed"])
+        self.assertGreater(warped["steps"],e.N)
+        self.assertEqual(e.overlap(warped,(10*e.HOP,70*e.HOP-997,25*e.HOP)),1.0)
+
+    def test_embedding_results(self):
+        from . import embeddings as e
+        data=read(HERE/"embeddings.json")
+        for name,value in data["metadata"]["hashes"].items():
+            self.assertEqual(sha(HERE/name),value)
+        self.assertEqual(data["metadata"]["params"],e.PARAMS)
+        self.assertEqual(data["cuts"],e.calibration(data["development"]))
+        self.assertEqual(data["counts"],e.summarize(data["rows"],data["cuts"]))
+        self.assertEqual(len({r["source"] for r in data["development"]}),9)
+        self.assertTrue({r["source"] for r in data["development"]}.isdisjoint(
+            r["source"] for r in data["rows"]))
+        base={r["input_sha256"]:r for name in ("warp_check.json","tempo.json")
+              for r in read(HERE/name)["rows"]}
+        self.assertEqual(len(base),56)
+        for r in data["rows"]:
+            old=base.pop(r["input_sha256"])
+            self.assertEqual((old["source"],old["kind"],old["dtw"]),
+                             (r["source"],r["ratio"],r["wave"]))
+            for hit in r["results"].values():
+                self.assertLessEqual(hit["cost"],hit["fixed"])
+                self.assertEqual(len(hit["path"]),hit["steps"])
+        self.assertFalse(base)
+
+    def test_fresh_embeddings(self):
+        from . import embedding_check as follow
+        a=read(HERE/"embedding_check.json")
+        m=a["summary"]
+        self.assertEqual(m["prior"],sha(HERE/"embeddings.json"))
+        self.assertEqual(m["cut"],follow.CUT)
+        self.assertEqual(m["code"],sha(HERE/"embedding_check.py"))
+        self.assertEqual(m["manifest"],sha(follow.AUDIO/"manifest.json"))
+        self.assertEqual(m["counts"],follow.summarize(a["rows"]))
+        self.assertEqual(len(a["rows"]),32)
+        trained=read(HERE/"embeddings.json")
+        seen={r["input_sha256"] for r in trained["development"]+trained["rows"]}
+        self.assertTrue(seen.isdisjoint(r["input_sha256"] for r in a["rows"]))
+        for item in read(follow.AUDIO/"manifest.json")["items"]:
+            self.assertEqual(item["sha256"],sha(follow.AUDIO/item["file"]))
+            rows=[r for r in a["rows"] if r["source"]==item["index"]]
+            self.assertEqual(sorted(r["ratio"] for r in rows),[97,100,103,106])
+        self.assertEqual([r["source"] for r in a["rows"] if r["group"]=="natural"
+                          and r["cost"]<=m["cut"]],[1015])
+        self.assertEqual([r["source"] for r in a["rows"] if r["group"]=="pitch"
+                          and r["cost"]<=m["cut"]<r["fixed"]],[1573])
 
     def test_occurrences(self):
         first=(10,10,5,1)

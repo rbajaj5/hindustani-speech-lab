@@ -41,6 +41,14 @@ events=[]
 audio=[]
 samples=[]
 human=build()
+embedding=read(HERE/"embeddings.json")
+assert all(sha(HERE/file_name)==value for file_name,value in embedding["metadata"]["hashes"].items())
+tone=embedding["counts"]["pitch"]
+assert [tone[k] for k in ("wave","block4","stem","stem_localized","stem_fixed")]==[11,2,24,23,24]
+assert [embedding["counts"]["natural"][k] for k in ("wave","block4","stem")]==[1,0,2]
+paired=[next(r for r in embedding["rows"] if r["input_sha256"]==human[name][0]["input_sha256"])
+        for name in ("human_false","human_compare")]
+assert paired[0]["results"]["stem"]["cost"]>embedding["cuts"]["stem"]>=paired[1]["results"]["stem"]["cost"]
 warped=read(HERE/"warp.json")["test"]
 check=read(HERE/"warp_check.json")["summary"]
 tempo=read(HERE/"tempo.json")["summary"]
@@ -487,12 +495,142 @@ def warp_counts(d,key):
     txt(d,82,871,"A flag on an untouched reading is a false alarm. No audio is deleted.",31,SUB)
 
 
+def embedding_grid(d,elapsed):
+    heading(d,"Which clips went to review?","Eight readings   /   The same pitch-preserving edits   /   One column per source")
+    rows=embedding["rows"]
+    sources=[r["source"] for r in rows if r["group"]=="natural"]
+    lookup={(r["source"],r["ratio"]):r for r in rows if r["group"]!="resample"}
+    end=next(e-s for s,e,k in events if k=="embedding_grid")
+    for side,(name,tag) in enumerate([("Waveform","wave"),("Whisper  /  block 4","block4")]):
+        left=411+side*742
+        txt(d,left+328,373,name,35,WHITE,SEMI,632,"mm")
+        for i,src in enumerate(sources):
+            x=left+82*i
+            txt(d,x+35,445,src,26,GOLD if src=="2072" else SUB,MONO,79,"mm")
+            for j,(ratio,label) in enumerate([("natural","Original"),("97","3% shorter"),("103","3% longer"),("106","6% longer")]):
+                y=491+j*78
+                if side==0 and i==0:
+                    txt(d,82,y+29,label,33,WHITE if j else GOLD,SEMI,290)
+                r=lookup[src,ratio]
+                flag=r["wave"]<=.055 if side==0 else r["results"][tag]["cost"]<=embedding["cuts"][tag]
+                show=elapsed/end>.05+.38*side+.07*j
+                color=(A if j else ALERT) if show and flag else EDGE
+                d.rounded_rectangle((x,y,x+69,y+55),6,fill=color)
+                if show:
+                    txt(d,x+35,y+27,("!" if not j else "+") if flag else "·",37,BG if flag else SUB,BOLD,62,"mm")
+    for x,label,col in [(82,"+  Edited clip flagged",A),(682,"!  Untouched clip flagged",ALERT),(1410,"·  Passed through",SUB)]:
+        txt(d,x,852,label,32,col,SEMI)
+
+
+def embedding_counts(d):
+    heading(d,"What did the learned features add?","Same recordings   /   Review counts   /   Lower false alarms are better")
+    for x,s in [(82,"Representation"),(887,"Pitch kept"),(1230,"Pitch changed"),(1580,"Untouched")]:
+        txt(d,x,375,s,32,SUB,SEMI,310)
+    for j,(key,name) in enumerate([("wave","Raw waveform"),("mel","Log-mel spectrum"),
+                                    ("stem","Whisper convolutions"),("block4","Whisper block 4")]):
+        y=470+j*100
+        line(d,82,y-49,1837,y-49)
+        txt(d,82,y,name,40,GOLD if key=="block4" else WHITE,SEMI,740)
+        for x,group in [(887,"pitch"),(1230,"resample"),(1580,"natural")]:
+            totals=embedding["counts"][group]
+            count=totals[key]
+            color=ALERT if group=="natural" and count else A if group=="natural" or key=="block4" else WHITE
+            txt(d,x,y,f"{count} / {totals['n']}",40,color,MONO)
+    txt(d,82,861,"Each feature has its own cutoff. The waveform comparison also uses a different search.",31,SUB)
+
+
+def compare_ending(im,d,elapsed):
+    heading(d,"Same voice, two endings","Su-śrotā   /   train 2072   /   Prathosh A P, IISc   /   CC BY 4.0   /   Excerpts")
+    row,sound=human["human_compare"]
+    split=row["first_end"]
+    t=elapsed-.35
+    for j,(start,end,label,color) in enumerate([(0,split,"Original",A),(split+.8,row["seconds"],"6% longer copy added",GOLD)]):
+        y=456+j*225
+        txt(d,82,y-42,label,34,color,SEMI,417)
+        if not j:
+            hindi(im,82,y+33,"युगे युगे",48,WHITE)
+        else:
+            txt(d,82,y+33,"Pitch preserved",34,WHITE)
+        samples=np.abs(sound[round(start*SR):round(end*SR)])
+        peak=samples.max()
+        bars=[a.max()/peak for a in np.array_split(samples,976//8)]
+        u=max(0,min((t-start)/(end-start),1))
+        draw_wave(d,bars,553,y,976,147,color,u)
+        if 0<=t-start<=end-start:
+            x=553+976*u
+            line(d,x,y-94,x,y+94,WHITE,4)
+        score=paired[j]["results"]["stem"]["cost"]
+        txt(d,1836,y-33,f"{score:.4f}",41,WHITE,MONO,242,"rm")
+        txt(d,1836,y+31,"REVIEW" if j else "PASS",34,color,BOLD,242,"rm")
+    txt(d,82,859,"Early Whisper features   /   Full recording scores   /   Review at 0.1120 or below",33,SUB)
+
+
+new_run=read(HERE/"embedding_check.json")["summary"]
+assert new_run["prior"]==sha(HERE/"embeddings.json") and new_run["cut"]==.05
+assert new_run["counts"]["pitch"]==dict(n=24,wave=17,wave_located=17,fixed=23,cost=24,cost_located=24)
+assert new_run["counts"]["natural"]==dict(n=8,wave=0,fixed=1,cost=1)
+assert sum(r["results"]["stem"]["cost"]<=.05 for r in embedding["rows"] if r["group"]=="natural")==0
+assert sum(r["results"]["stem"]["cost"]<=.05 and r["results"]["stem"]["overlap"]>=.5
+           for r in embedding["rows"] if r["group"]=="pitch")==22
+
+
+def new_comparison(d):
+    heading(d,"Does that cutoff transfer?","8 different readings   /   3 pitch-preserving edits per reading   /   Early feature cutoff held at 0.0500")
+    for x,label in [(82,"Method"),(1080,"Edits flagged"),(1480,"False alarms")]:
+        txt(d,x,377,label,34,SUB,SEMI)
+    for i,(method,label) in enumerate([("wave","Waveform with time warping"),
+              ("fixed","Early features, fixed delay"),("cost","Early features with time warping")]):
+        y=479+119*i
+        line(d,82,y-59,1834,y-59)
+        txt(d,82,y,label,42,WHITE,SEMI,935)
+        sent=new_run["counts"]["pitch"][method]
+        fp=new_run["counts"]["natural"][method]
+        txt(d,1080,y,f"{sent} / 24",43,A,MONO)
+        txt(d,1480,y,f"{fp} / 8",43,ALERT if fp else A,MONO)
+    txt(d,83,851,"One extra flag from time warping. The false alarm was on recording 1015.",35,GOLD,SEMI)
+
+
+def embedding_panel(im,d,key,elapsed):
+    if key=="embedding_intro":
+        bands(d,"Compare speech patterns instead of samples","Whisper medium   /   GPU   /   No text, word positions or message IDs",[
+            ("Input","The same 8 recordings and 24 pitch-preserving edits",WHITE),
+            ("Representation","A learned vector every 10 milliseconds",A),
+            ("Decision","Match two short sequences, then review or pass",GOLD)])
+    elif key=="embedding_grid":
+        embedding_grid(d,elapsed)
+    elif key=="embedding_early":
+        embedding_counts(d)
+    elif key=="embedding_pair":
+        heading(d,"Would the original pass?","Listen for the ending   /   One reader   /   Su-śrotā train 2072")
+        hindi(im,82,450,"युगे युगे",96,GOLD,960)
+        txt(d,82,602,"First, an untouched recording.",51,A,BOLD)
+        txt(d,82,720,"Then, a copy of 384 ms near the end.",49,WHITE,SEMI)
+        txt(d,82,836,"The copy is 6% longer. The detector never sees the edit location.",35,SUB)
+    elif key=="embedding_reason":
+        bands(d,"Was time warping responsible?","Early Whisper features   /   Same cutoff   /   24 pitch-preserving edits",[
+            ("Constant delay","24 clips flagged",B),
+            ("Dynamic time warping","24 flagged, but only 23 matches located the edit",A),
+            ("Untouched readings","Both methods sent 2 of 8 to review",ALERT)])
+    elif key=="embedding_strict":
+        bands(d,"Try a stricter cutoff","Exploratory   /   Chosen after looking at these eight recordings",[
+            ("Early features","Review at 0.0500 instead of 0.1120",GOLD),
+            ("Copies located","22 of 24 pitch-preserving edits",A),
+            ("False alarms","0 of 8 untouched readings",A)])
+    else:
+        assert key=="embedding_check"
+        new_comparison(d)
+
+
 def blind_panel(im,d,key,elapsed):
     if key=="blind_intro":
         heading(d,"Did the reader say it twice?","A Sanskrit listening test    /    No transcript, positions or message IDs")
         hindi(im,82,446,"विनश्यति विनश्यति",108,GOLD,1450)
-        txt(d,83,602,"Can time warping catch a slower copy?",51,WHITE,SEMI)
+        txt(d,83,602,"Can speech embeddings tell a copy from a repeat?",51,WHITE,SEMI)
         draw_wave(d,envelope("human_retry"),86,769,1728,188,A,.5)
+    elif key=="human_compare":
+        compare_ending(im,d,elapsed)
+    elif key.startswith("embedding_"):
+        embedding_panel(im,d,key,elapsed)
     elif key in human:
         row,signal=human[key]
         _,src,title,term,_=EXAMPLES[key]
@@ -639,8 +777,9 @@ def render():
         d=ImageDraw.Draw(im)
         blind_panel(im,d,"blind_intro",0)
         d.polygon([(87,964),(87,1024),(134,994)],fill=GOLD)
-        txt(d,176,990,"Hear the time-warping test",44,WHITE,BOLD)
-        txt(d,1828,990,f"{frames//F//60}:{frames//F%60:02}    /    English captions",36,SUB,SEMI,620,"rm")
+        txt(d,176,990,"Compare the two endings",44,WHITE,BOLD)
+        runtime=round(frames/F)
+        txt(d,1828,990,f"{runtime//60}:{runtime%60:02}    /    English captions",36,SUB,SEMI,620,"rm")
         im.resize((1280,720),Image.Resampling.LANCZOS).save(D/"ritual-preview.png")
     if "--preview" in sys.argv:
         for i,(on,off,key) in enumerate(events):
@@ -658,7 +797,7 @@ def render():
             t=k/F
             a,b,name=next(q for q in events if q[0]<=t<q[1])
             # Draw the moving scheduler at full frame rate.
-            state=(name,round(t*F) if name in ("clock","notice","later","arrival","dtw_path",*sounds,*human)
+            state=(name,round(t*F) if name in ("clock","notice","later","arrival","dtw_path","embedding_grid",*sounds,*human)
                    else int(t*8))
             if state!=last:
                 pixels=frame(k).tobytes()
