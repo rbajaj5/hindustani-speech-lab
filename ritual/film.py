@@ -3,9 +3,12 @@ import sys
 import time
 import subprocess
 import json
+import wave
 from urdu.layout import *
 from urdu.mix import read_audio, draw_caption, stamp
 from .voice import LINES, WORK, file
+from .token import WORD, SAMPLE
+from .repeat import GAP, LIMIT
 from .compare import HERE, PRIVATE, read, sha
 from replay import tape, scalar, POLICIES
 
@@ -36,6 +39,37 @@ assert sum(r["routine"]["changes"].get("stale -> intended_option",0)>0 for r in 
 events=[]
 audio=[]
 samples=[]
+rep=read(HERE/"repeat.json")["test"]
+probe=read(HERE/"probe.json")["rows"]
+profiles=rep["profiles"]
+delays=profiles["delayed"]
+demo=delays["verse"]["example"]
+assert rep["word"]==WORD and rep["sha256"][SAMPLE.name]==sha(SAMPLE)
+assert [r["output"] for r in probe.values()]==["HOLD","TWO","TWO","TWO"]
+assert demo["decisions"]["queue"]==[12,865] and demo["arrivals"][1][0]==358
+assert delays["verse"]["counts"]["queue"]["exact"]==2939
+assert all(delays[case]["counts"][arm]["exact"]==2939 for case in delays for arm in ("queue","deadline"))
+sounds={"play_verse":"verse","play_retry":"retry"}
+sound_labels={"play_verse":"[Synthetic voice] vinaśyati, vinaśyati","play_retry":"[Synthetic voice] vinaśyati"}
+packet_keys=("packets","play_verse","again","play_retry","contrast","probe","arrival","wait","broken")
+with wave.open(str(SAMPLE)) as sound:
+    word_seconds=sound.getnframes()/sound.getframerate()
+
+
+def released(key):
+    import hashlib
+    from scipy.signal import resample_poly
+    trace=delays[sounds[key]]["example"]
+    mask=trace["decisions"]["queue"][0]
+    with wave.open(str(SAMPLE)) as f:
+        assert f.getframerate()==24000
+        token=f.readframes(f.getnframes())
+    pcm=bytes(GAP*24*2).join([token for slot in str(mask) if slot!="0"])
+    assert hashlib.sha256(pcm).hexdigest()==trace["pcm_sha256"]
+    a=resample_poly(np.frombuffer(pcm,"<i2").astype(float)/32768,2,1)
+    return a*(.86/np.max(np.abs(a)))
+
+
 examples={"lamp":"Lamp1","lamp2":"Lamp4","fire":"Fire2","error":"Fire3"}
 topics={"Lamp1":"दीपक यज्ञ","Lamp4":"गायत्री मंत्र","Fire2":"पेट और आग","Fire3":"अग्नि"}
 def add(key):
@@ -43,12 +77,14 @@ def add(key):
     if key in LINES:
         path=file(key)
         desc=LINES[key]
+    elif key in sounds:
+        desc=sound_labels[key]
     else:
         assert private
         path=PRIVATE/clips[key]["file"]
         assert sha(path)==clips[key]["sha256"]
         desc="[Hindi archival speech] "+clips[key]["option"]
-    sample=read_audio(path)
+    sample=released(key) if key in sounds else read_audio(path)
     on=start+.35
     off=on+len(sample)/SR
     audio.append((on,off,key,desc))
@@ -60,6 +96,10 @@ for label in LINES:
     if private and label in examples:
         add(examples[label])
     add(label)
+    if label=="packets":
+        add("play_verse")
+    if label=="again":
+        add("play_retry")
 frames=int(np.ceil(events[-1][1]*F))
 clock0=next(s for s,_,key in events if key=="clock")
 def rel(key):
@@ -69,7 +109,6 @@ cue_y=[0,notice,b,queue]
 
 
 def export():
-    import wave
     mix=np.zeros(frames*(SR//F))
     entries=[]
     cues=[]
@@ -78,7 +117,7 @@ def export():
         mix[start:start+len(sample)]=sample
         entries.append(f"{i+1}\n{stamp(s)} --> {stamp(e)}\n{line_}\n")
         cues.append(dict(start=round(s,3),end=round(e,3),key=k,caption=line_,
-                         source="Kokoro" if k in LINES else k))
+                         source="Kokoro" if k in LINES else "Kokoro hf_alpha" if k in sounds else k))
     assert np.max(np.abs(mix))<1
     with wave.open(str(WORK/(NAME+".wav")),"wb") as out:
         out.setparams((1,2,SR,0,"NONE","not compressed"))
@@ -121,13 +160,13 @@ def lamp_art(d,x,y,scale,color):
 
 def opening(im,d):
     txt(d,77,216,"When a lamp becomes a name",78,WHITE,BOLD,1338)
-    txt(d,82,318,"Hindi ritual explanations and a playback queue",43,SUB,REG,1280)
+    txt(d,82,318,"Hindi translation and a Sanskrit repetition test",43,SUB,REG,1280)
     hindi(im,80,535,"दीपक",145)
     txt(d,505,503,"lamp",64,A,BOLD)
     txt(d,506,590,"or Deepak?",57,ALERT,SEMI)
     lamp_art(d,1486,537,1.19,GOLD)
     line(d,81,780,1838,780)
-    txt(d,82,846,"2 teachers     /     4 lectures     /     16 clips     /     Bengali-to-Hindi verifier transfer",35,SUB,SEMI,1720)
+    txt(d,82,846,"16 Hindi clips    /    1 Sanskrit word    /    Can a queue tell repetition from a retry?",35,SUB,SEMI,1720)
 
 
 def bands(d,title,note,rows):
@@ -190,6 +229,98 @@ def reading(im,d,key):
     line(d,82,710,1837,710)
     for i,s in enumerate(gloss):
         txt(d,82,774+i*59,s,42,A,SEMI,1710)
+
+
+def packet_view(im,d,key,elapsed,duration):
+    if key=="contrast":
+        heading(d,"Identical audio, different answers","Positions on time   /   Correct playback count out of 4,096 schedules per history")
+        for x,label in [(82,"Policy"),(780,"Verse: keep two"),(1310,"Retry: keep one")]:
+            txt(d,x,397,label,36,SUB,SEMI)
+        for i,(k,label) in enumerate([("play_all","Play every delivery"),("content","Merge identical words"),("queue","Check source positions")]):
+            y=512+i*142
+            line(d,82,y-71,1837,y-71)
+            txt(d,82,y,label,44,WHITE,SEMI,660)
+            for x,c in [(780,"verse"),(1310,"retry")]:
+                v=profiles["intact"][c]["counts"][k]
+                txt(d,x,y,f"{v['exact']:,}",50,A if v["exact"] else ALERT,MONO)
+                if not v["exact"]:
+                    txt(d,x+70,y,"Missing word" if v["omission"] else "Extra word",35,ALERT,SEMI)
+        return
+    if key=="probe":
+        heading(d,"The model kept the retry","Qwen3-4B-Instruct-2507   /   CUDA   /   Greedy text replies to one explicit rule")
+        for x,label in [(82,"Source positions"),(625,"Qwen"),(1100,"Queue rule")]:
+            txt(d,x,387,label,34,SUB,BOLD)
+        for i,(k,pos,target) in enumerate([("hidden","Unknown","HOLD"),("two","4, 5","TWO"),
+                                           ("reversed","5, 4","TWO"),("retry","4, 4","ONE")]):
+            y=478+105*i
+            answer=probe[k]["output"]
+            line(d,82,y-52,1837,y-52)
+            txt(d,82,y,pos,47,WHITE,SEMI)
+            txt(d,625,y,answer,47,ALERT if answer!=target else WHITE,MONO)
+            txt(d,1100,y,target,47,A,MONO)
+            if answer!=target:
+                txt(d,1450,y,"Extra word",39,ALERT,BOLD)
+        return
+    if key=="wait":
+        heading(d,"What did waiting buy?","Delayed or lost positions   /   4,096 schedules per history   /   Decision time after both sounds arrive")
+        for x,label in [(82,"Policy"),(733,"Right count"),(1100,"Held"),(1460,"Mean wait")]:
+            txt(d,x,390,label,33,SUB,SEMI)
+        for i,(k,label) in enumerate([("immediate","Check immediately"),("deadline","Wait to deadline"),("queue","Release when ready")]):
+            v=delays["verse"]["counts"][k]
+            assert v==delays["retry"]["counts"][k] and v["omission"]==v["extra"]==0
+            y=491+i*122
+            line(d,82,y-60,1837,y-60)
+            color=A if k=="queue" else WHITE
+            txt(d,82,y,label,44,color,BOLD,600)
+            for x,value in zip([733,1100,1460],[f"{v['exact']:,}",f"{v['hold']:,}",f"{v['mean_extra_wait_ms']:.0f} ms"]):
+                txt(d,x,y,value,44,color,MONO)
+        diff=delays["verse"]["counts"]["deadline"]["mean_extra_wait_ms"]-v["mean_extra_wait_ms"]
+        txt(d,82,855,f"Same counts in both histories. Early release saved {diff:.0f} ms on average, including holds.",35,GOLD,SEMI)
+        return
+    if key=="broken":
+        bands(d,"What if the positions are wrong?","Fault injection   /   4,096 schedules for each affected history",[
+            ("Missing positions",f"Queue held all {profiles['stripped']['verse']['counts']['queue']['hold']:,} in each history.",GOLD),
+            ("Retry labeled 4, 5",f"Played an extra word {profiles['retry_renumbered']['retry']['counts']['queue']['extra']:,} times.",ALERT),
+            ("Verse labeled 4, 4",f"Dropped an intended word {profiles['collision']['verse']['counts']['queue']['omission']:,} times.",ALERT)])
+        return
+    if key=="arrival":
+        heading(d,"The sound arrives before its label","Verse   /   Simulated schedule 0   /   Slowed replay   /   1,200 ms deadline")
+        now=min(LIMIT,round(LIMIT*elapsed/(duration*.92)))
+        x=lambda ms: 501+ms*1.04
+        for i,(at,header,pos,_) in enumerate(demo["arrivals"]):
+            y=478+i*158
+            txt(d,82,y,f"Delivery {i+1}",42,WHITE,BOLD)
+            line(d,x(0),y,x(LIMIT),y,EDGE,7)
+            if now>=at:
+                line(d,x(at),y,x(min(now,header)),y,GOLD,13)
+                txt(d,x(at),y-60,f"Audio {at}",30,GOLD,SEMI,205,"mm")
+            if now>=header:
+                line(d,x(header),y,x(now),y,A,13)
+                txt(d,x(header),y+57,f"ID {pos} at {header}",31,A,SEMI,230,"mm")
+        line(d,x(now),352,x(now),739,WHITE,3)
+        txt(d,82,821,f"{now:,} ms",47,WHITE,MONO)
+        ready=now>=demo["decisions"]["queue"][1]
+        txt(d,502,821,"Play both at 865 ms" if ready else "Waiting for both positions",47,A if ready else GOLD,BOLD)
+        return
+    case="verse" if key in ("packets","play_verse") else "retry"
+    trace=delays[case]["example"]
+    heading(d,"Two words in the verse" if case=="verse" else "One word sent twice",
+            "Same two audio payloads   /   One utterance   /   Positions assigned before transmission")
+    picking=key in sounds
+    mask=trace["decisions"]["queue"][0]
+    for i,(_,_,p,_) in enumerate(trace["arrivals"]):
+        x=82+i*862
+        keep=str(i+1) in str(mask)
+        begin=.35+i*(word_seconds+GAP/1000)
+        active=picking and keep and begin<=elapsed<begin+word_seconds
+        col=A if keep else ALERT
+        line(d,x,380,x+758,380,col,6)
+        txt(d,x,443,f"Delivery {i+1}     /     Position {p}",37,WHITE,SEMI)
+        hindi(im,x,566,WORD,99,col if active else GOLD)
+        txt(d,x,688,"Playing" if active else "Keep" if keep else "Skip retry",42,col,BOLD)
+    line(d,82,765,1837,765)
+    txt(d,82,842,"Playback: two occurrences" if mask==12 else "Playback: one occurrence",43,WHITE,BOLD)
+    txt(d,1825,842,"Synthetic pronunciation",33,SUB,REG,630,"rm")
 
 
 def timeline(d,t):
@@ -263,7 +394,8 @@ def frame(k):
           "02   /   TRANSFER" if key in ("transfer","port","error","check") else
           "03   /   PLAYBACK" if key in ("notice","clock","later") else "04   /   RESULT")
     context=key in ("gayatri","verse","grammar")
-    im=(bg("01   /   SANSKRIT","READING NOTE   /   NOT TEST DATA") if context else
+    im=(bg("01   /   GPU REPLAY","SYNTHETIC   /   RTX 5070 Ti LAPTOP") if key in packet_keys else
+        bg("01   /   SANSKRIT","TEXT CONTEXT   /   NOT HINDI AUDIO") if context else
         bg(name,"PRIVATE LISTENING CUT" if private else "ARCHIVAL INPUT   /   ENGLISH NARRATION"))
     d=ImageDraw.Draw(im)
     if key=="opening":
@@ -277,6 +409,8 @@ def frame(k):
         example(im,d,key)
     elif context:
         reading(im,d,key)
+    elif key in packet_keys:
+        packet_view(im,d,key,t-start,end-start)
     elif key=="check":
         bands(d,"Why zero stale starts can mislead","Fixed verifier  /  At least 0.70 in each direction, for exactly one option",[
             ("48 decisions","16 clips, each paired with 3 other choices",B),
@@ -302,7 +436,7 @@ def frame(k):
             ("Timing","Is this still the editor’s latest choice?",A),
             ("Next check","Independent Hindi review before playback",B)])
         txt(d,81,869,"Source links and timestamps: github.com/rbajaj5/hindustani-speech-lab/tree/main/ritual",29,SUB,REG,1700)
-    draw_caption(d,t,audio,LINES if key in LINES else clips)
+    draw_caption(d,t,audio,LINES if key in LINES else sound_labels if key in sounds else clips)
     line(d,0,H-4,int(W*k/frames),H-4,A,8)
     return im
 
@@ -333,7 +467,7 @@ def render():
             t=k/F
             a,b,name=next(q for q in events if q[0]<=t<q[1])
             # Draw the moving scheduler at full frame rate.
-            state=(name,round(t*F) if name in ("clock","notice","later")
+            state=(name,round(t*F) if name in ("clock","notice","later","arrival",*sounds)
                    else int(t*8))
             if state!=last:
                 pixels=frame(k).tobytes()

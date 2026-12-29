@@ -6,6 +6,7 @@ from replay import OUTCOMES, POLICIES, scalar, tape
 from .compare import ARMS, HERE, compute, read, sha
 from .sensitivity import sensitivity
 from .voice import LINES
+from . import repeat, probe
 
 
 class RitualTest(unittest.TestCase):
@@ -75,15 +76,55 @@ class RitualTest(unittest.TestCase):
         video=HERE.parent/"videos"
         cues=read(video/"ritual-hindi.json")
         captions=(video/"ritual-hindi.srt").read_text("utf8")
-        self.assertEqual([x["key"] for x in cues],list(LINES))
+        expected=dict(LINES)
+        expected.update(play_verse="[Synthetic voice] vinaśyati, vinaśyati",
+                        play_retry="[Synthetic voice] vinaśyati")
+        keys=list(LINES)
+        for name,key in [("packets","play_verse"),("again","play_retry")]:
+            keys.insert(keys.index(name)+1,key)
+        self.assertEqual([x["key"] for x in cues],keys)
         last=0
         for row in cues:
-            self.assertEqual(row["source"],"Kokoro")
-            self.assertEqual(row["caption"],LINES[row["key"]])
+            self.assertEqual(row["source"],"Kokoro" if row["key"] in LINES else "Kokoro hf_alpha")
+            self.assertEqual(row["caption"],expected[row["key"]])
             self.assertIn(row["caption"],captions)
             self.assertGreater(row["start"],last)
             self.assertGreater(row["end"],row["start"])
             last=row["end"]
-        self.assertAlmostEqual(last + .42, 4884/24, delta=1/24)
+        self.assertAlmostEqual(last + .42, 6794/24, delta=1/24)
         for i, key in enumerate(("gayatri","verse","grammar"), start=4):
             self.assertEqual(cues[i]["key"],key)
+
+    def test_occurrences(self):
+        first=(10,10,5,1)
+        for second,answer in [((20,20,4,1),(21,20)), ((20,20,5,1),(1,20)),
+                              ((20,20,5,2),(0,20)), ((20,20,0,1),(0,20)),
+                              ((20,1200,4,1),(21,1200)), ((20,1201,4,1),(0,1200))]:
+            self.assertEqual(repeat.scalar([first,second])["queue"],answer)
+        schedules=list(repeat.tapes())
+        make=lambda k,pos:repeat.batch(schedules,k,pos)
+        self.assertEqual(make("stripped",(4,5)),make("stripped",(4,4)))
+        self.assertEqual(make("intact",(4,5)),make("retry_renumbered",(4,4)))
+        self.assertEqual(make("intact",(4,4)),make("collision",(4,5)))
+
+    def test_repetition_replay(self):
+        artifact=read(HERE/"repeat.json")
+        self.assertEqual(json.loads(json.dumps(repeat.run("cpu"))),artifact["test"])
+        self.assertEqual(artifact["scalar_checks"],204800)
+        for case in ("verse","retry"):
+            profiles=artifact["test"]["profiles"]
+            counts=profiles["delayed"][case]["counts"]
+            self.assertEqual(counts["queue"]["exact"],2939)
+            self.assertEqual(counts["queue"]["hold"],1157)
+            self.assertLess(counts["queue"]["mean_extra_wait_ms"],counts["deadline"]["mean_extra_wait_ms"])
+            for k in repeat.LABELS:
+                self.assertEqual(counts["queue"][k],counts["deadline"][k])
+            self.assertEqual(profiles["intact"][case]["counts"]["queue"]["exact"],4096)
+            self.assertEqual(profiles["stripped"][case]["counts"]["queue"]["hold"],4096)
+
+    def test_prompt_evidence(self):
+        saved=read(HERE/"probe.json")
+        self.assertEqual(saved["code"],sha(HERE/"probe.py"))
+        self.assertEqual(saved["rows"]["retry"]["output"],"TWO")
+        for name,pos in probe.PROBES.items():
+            self.assertEqual(saved["rows"][name]["input"],probe.message(pos))

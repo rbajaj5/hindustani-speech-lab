@@ -11,6 +11,13 @@ LINES = {
     "gayatri": "Here is the verse the teacher names. It asks for guidance for our thoughts. The lamp and the count of twenty four come from the Hindi instructions, not from the verse.",
     "verse": "Now compare a different Sanskrit text, outside our recordings. Just as a lamp's light disappears when the lamp goes out, the activity of a sense ceases when it loses its source.",
     "grammar": "Look at the two identical words. The first tells us when the lamp goes out. The second tells us what happens to its light. Removing a supposed duplicate would break the sentence.",
+    "packets": "Can we tell real repetition from a network retry? We sent the very same synthetic sound twice in both tests. First, listen to the queue when the words occupy positions four and five.",
+    "again": "Now listen when both deliveries point to position four. The sender has retried a single word.",
+    "contrast": "Playing every delivery adds a word to the retry. Merging identical sounds deletes a word from the verse. With reliable positions, the queue preserves both histories.",
+    "probe": "We also gave a language model the text and the rule. It kept both words for the verse, but also kept both for the retry. That is one model, with one prompt.",
+    "arrival": "What if the positions arrive late? Both sounds are here by three hundred and fifty eight milliseconds. The queue waits for both labels, then releases the words in order.",
+    "wait": "With delayed or missing labels, the queue got the word count right in about seventy two percent of trials. It held the rest. Waiting the full deadline gave the same counts, but took longer.",
+    "broken": "The queue trusts the sender. Give a retry a fresh position, and it plays twice. Reuse a position for two intended words, and one disappears. This is a delivery check, not a test of Sanskrit understanding.",
     "fire": "The second teacher moves between physical and figurative fire. Here the teacher contrasts the stomach with the outside world. The translator puts the fire inside a house.",
     "check": "We gave the system two English choices for each passage. Our original rule checked meaning in both directions. It withheld every choice. No stale messages, but no service either.",
     "transfer": "We trained a small scoring rule on twelve earlier Bengali speech examples, then froze its weights. Only the English comparison scores and word overlap go into the rule.",
@@ -22,7 +29,7 @@ LINES = {
     "counts": "We replayed twenty four thousand five hundred and seventy six matched schedules per player. The queue prevented nine hundred and thirty five stale starts.",
     "price": "Only a hundred and seventy five became final option matches. The other seven hundred and sixty became silence. All the extra matches came from a single pair.",
     "veto": "So we ran a follow up. What happens if we withhold the clip where stomach became house? The entire gain in final matches disappears.",
-    "end": "The queue still prevented late delivery of old selections. That matters. But choosing the latest message and translating it faithfully are separate jobs. This pilot only measures the first one directly."
+    "end": "A queue can track which word belongs where and which message is current. It cannot tell us whether the translation is faithful. That still needs a separate check."
 }
 
 

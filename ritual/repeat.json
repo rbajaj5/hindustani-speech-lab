@@ -1,0 +1,882 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 0, 0",
+  "torch": "2.12.0.dev20260408+cu128",
+  "cuda": "12.8",
+  "peak_bytes": 1191936,
+  "scalar_checks": 204800,
+  "test": {
+    "line": "दीपप्रभा यथा तस्मिन् विनश्यति विनश्यति ।",
+    "word": "विनश्यति",
+    "seed": 281226,
+    "per_history": 4096,
+    "deadline_ms": 1200,
+    "sha256": {
+      "repeat.py": "d5b82c7a25160d8f7c6db472bc0cacb628a2d9a16b6d88de285e12be6c44e4e5",
+      "vinashyati.wav": "b85def7d5d84a0cce3c1738f6b7d09d3984feb1d6ec4a2ced5af894e345d4251",
+      "token.py": "2d63de45131de5b110e5c20c98117d95be6a06326899d121675ebb10c4124397",
+      "replay.py": "1bbcd483f974e24c6950d00fb707afc9d5d5271ef100cc407cd6d4ed0bad1d58"
+    },
+    "profiles": {
+      "intact": {
+        "verse": {
+          "counts": {
+            "play_all": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "content": {
+              "hold": 0,
+              "exact": 0,
+              "omission": 4096,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "immediate": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "deadline": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 792.97,
+              "p95_extra_wait_ms": 1050
+            },
+            "queue": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            }
+          },
+          "example": {
+            "arrivals": [
+              [
+                181,
+                181,
+                4,
+                1
+              ],
+              [
+                358,
+                358,
+                5,
+                1
+              ]
+            ],
+            "decisions": {
+              "play_all": [
+                12,
+                358
+              ],
+              "content": [
+                1,
+                358
+              ],
+              "immediate": [
+                12,
+                358
+              ],
+              "deadline": [
+                12,
+                1200
+              ],
+              "queue": [
+                12,
+                358
+              ]
+            },
+            "pcm_sha256": "209994e36eec4ee8c1ae470039f77781ab8815062d82f2dd231df10f6e9902fb",
+            "samples": 70272
+          },
+          "trace_sha256": "eb0c964fc84779f7e9d646e7fcab897ab960117998aa7881f0c18f1d32aedf89"
+        },
+        "retry": {
+          "counts": {
+            "play_all": {
+              "hold": 0,
+              "exact": 0,
+              "omission": 0,
+              "extra": 4096,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "content": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "immediate": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "deadline": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 792.97,
+              "p95_extra_wait_ms": 1050
+            },
+            "queue": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            }
+          },
+          "example": {
+            "arrivals": [
+              [
+                181,
+                181,
+                4,
+                1
+              ],
+              [
+                358,
+                358,
+                4,
+                1
+              ]
+            ],
+            "decisions": {
+              "play_all": [
+                12,
+                358
+              ],
+              "content": [
+                1,
+                358
+              ],
+              "immediate": [
+                1,
+                358
+              ],
+              "deadline": [
+                1,
+                1200
+              ],
+              "queue": [
+                1,
+                358
+              ]
+            },
+            "pcm_sha256": "c2800292ef2cab8f1d72d6f839e22c956a94075c2ed2ce6a3c440c00bdc3e3f1",
+            "samples": 32256
+          },
+          "trace_sha256": "401484597fea99054c9cb4af5a31724b6473c8d775f4298eb18d651ce48f1241"
+        }
+      },
+      "delayed": {
+        "verse": {
+          "counts": {
+            "play_all": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "content": {
+              "hold": 0,
+              "exact": 0,
+              "omission": 4096,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "immediate": {
+              "hold": 4095,
+              "exact": 1,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "deadline": {
+              "hold": 1157,
+              "exact": 2939,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 792.97,
+              "p95_extra_wait_ms": 1050
+            },
+            "queue": {
+              "hold": 1157,
+              "exact": 2939,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 562.6,
+              "p95_extra_wait_ms": 872
+            }
+          },
+          "example": {
+            "arrivals": [
+              [
+                181,
+                372,
+                4,
+                1
+              ],
+              [
+                358,
+                865,
+                5,
+                1
+              ]
+            ],
+            "decisions": {
+              "play_all": [
+                12,
+                358
+              ],
+              "content": [
+                1,
+                358
+              ],
+              "immediate": [
+                0,
+                358
+              ],
+              "deadline": [
+                12,
+                1200
+              ],
+              "queue": [
+                12,
+                865
+              ]
+            },
+            "pcm_sha256": "209994e36eec4ee8c1ae470039f77781ab8815062d82f2dd231df10f6e9902fb",
+            "samples": 70272
+          },
+          "trace_sha256": "66492fb856033b7a04c9b004e61d8f3385e84e39b63de73c9ad3339203436c40"
+        },
+        "retry": {
+          "counts": {
+            "play_all": {
+              "hold": 0,
+              "exact": 0,
+              "omission": 0,
+              "extra": 4096,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "content": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "immediate": {
+              "hold": 4095,
+              "exact": 1,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "deadline": {
+              "hold": 1157,
+              "exact": 2939,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 792.97,
+              "p95_extra_wait_ms": 1050
+            },
+            "queue": {
+              "hold": 1157,
+              "exact": 2939,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 562.6,
+              "p95_extra_wait_ms": 872
+            }
+          },
+          "example": {
+            "arrivals": [
+              [
+                181,
+                372,
+                4,
+                1
+              ],
+              [
+                358,
+                865,
+                4,
+                1
+              ]
+            ],
+            "decisions": {
+              "play_all": [
+                12,
+                358
+              ],
+              "content": [
+                1,
+                358
+              ],
+              "immediate": [
+                0,
+                358
+              ],
+              "deadline": [
+                1,
+                1200
+              ],
+              "queue": [
+                1,
+                865
+              ]
+            },
+            "pcm_sha256": "c2800292ef2cab8f1d72d6f839e22c956a94075c2ed2ce6a3c440c00bdc3e3f1",
+            "samples": 32256
+          },
+          "trace_sha256": "ab7ef71742f9a78cff13e510b3d56824bba02c40e42b1487ab4b7d7208613406"
+        }
+      },
+      "stripped": {
+        "verse": {
+          "counts": {
+            "play_all": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "content": {
+              "hold": 0,
+              "exact": 0,
+              "omission": 4096,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "immediate": {
+              "hold": 4096,
+              "exact": 0,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "deadline": {
+              "hold": 4096,
+              "exact": 0,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 792.97,
+              "p95_extra_wait_ms": 1050
+            },
+            "queue": {
+              "hold": 4096,
+              "exact": 0,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 792.97,
+              "p95_extra_wait_ms": 1050
+            }
+          },
+          "example": {
+            "arrivals": [
+              [
+                181,
+                10000000,
+                0,
+                1
+              ],
+              [
+                358,
+                10000000,
+                0,
+                1
+              ]
+            ],
+            "decisions": {
+              "play_all": [
+                12,
+                358
+              ],
+              "content": [
+                1,
+                358
+              ],
+              "immediate": [
+                0,
+                358
+              ],
+              "deadline": [
+                0,
+                1200
+              ],
+              "queue": [
+                0,
+                1200
+              ]
+            },
+            "pcm_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "samples": 0
+          },
+          "trace_sha256": "077cf24fc61dbf0db7fa2ee747c2ed67f56d61e1663dd96e3b90a2f920fb03ba"
+        },
+        "retry": {
+          "counts": {
+            "play_all": {
+              "hold": 0,
+              "exact": 0,
+              "omission": 0,
+              "extra": 4096,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "content": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "immediate": {
+              "hold": 4096,
+              "exact": 0,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "deadline": {
+              "hold": 4096,
+              "exact": 0,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 792.97,
+              "p95_extra_wait_ms": 1050
+            },
+            "queue": {
+              "hold": 4096,
+              "exact": 0,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 792.97,
+              "p95_extra_wait_ms": 1050
+            }
+          },
+          "example": {
+            "arrivals": [
+              [
+                181,
+                10000000,
+                0,
+                1
+              ],
+              [
+                358,
+                10000000,
+                0,
+                1
+              ]
+            ],
+            "decisions": {
+              "play_all": [
+                12,
+                358
+              ],
+              "content": [
+                1,
+                358
+              ],
+              "immediate": [
+                0,
+                358
+              ],
+              "deadline": [
+                0,
+                1200
+              ],
+              "queue": [
+                0,
+                1200
+              ]
+            },
+            "pcm_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "samples": 0
+          },
+          "trace_sha256": "077cf24fc61dbf0db7fa2ee747c2ed67f56d61e1663dd96e3b90a2f920fb03ba"
+        }
+      },
+      "retry_renumbered": {
+        "verse": {
+          "counts": {
+            "play_all": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "content": {
+              "hold": 0,
+              "exact": 0,
+              "omission": 4096,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "immediate": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "deadline": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 792.97,
+              "p95_extra_wait_ms": 1050
+            },
+            "queue": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            }
+          },
+          "example": {
+            "arrivals": [
+              [
+                181,
+                181,
+                4,
+                1
+              ],
+              [
+                358,
+                358,
+                5,
+                1
+              ]
+            ],
+            "decisions": {
+              "play_all": [
+                12,
+                358
+              ],
+              "content": [
+                1,
+                358
+              ],
+              "immediate": [
+                12,
+                358
+              ],
+              "deadline": [
+                12,
+                1200
+              ],
+              "queue": [
+                12,
+                358
+              ]
+            },
+            "pcm_sha256": "209994e36eec4ee8c1ae470039f77781ab8815062d82f2dd231df10f6e9902fb",
+            "samples": 70272
+          },
+          "trace_sha256": "eb0c964fc84779f7e9d646e7fcab897ab960117998aa7881f0c18f1d32aedf89"
+        },
+        "retry": {
+          "counts": {
+            "play_all": {
+              "hold": 0,
+              "exact": 0,
+              "omission": 0,
+              "extra": 4096,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "content": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "immediate": {
+              "hold": 0,
+              "exact": 0,
+              "omission": 0,
+              "extra": 4096,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "deadline": {
+              "hold": 0,
+              "exact": 0,
+              "omission": 0,
+              "extra": 4096,
+              "mean_extra_wait_ms": 792.97,
+              "p95_extra_wait_ms": 1050
+            },
+            "queue": {
+              "hold": 0,
+              "exact": 0,
+              "omission": 0,
+              "extra": 4096,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            }
+          },
+          "example": {
+            "arrivals": [
+              [
+                181,
+                181,
+                4,
+                1
+              ],
+              [
+                358,
+                358,
+                5,
+                1
+              ]
+            ],
+            "decisions": {
+              "play_all": [
+                12,
+                358
+              ],
+              "content": [
+                1,
+                358
+              ],
+              "immediate": [
+                12,
+                358
+              ],
+              "deadline": [
+                12,
+                1200
+              ],
+              "queue": [
+                12,
+                358
+              ]
+            },
+            "pcm_sha256": "209994e36eec4ee8c1ae470039f77781ab8815062d82f2dd231df10f6e9902fb",
+            "samples": 70272
+          },
+          "trace_sha256": "eb0c964fc84779f7e9d646e7fcab897ab960117998aa7881f0c18f1d32aedf89"
+        }
+      },
+      "collision": {
+        "verse": {
+          "counts": {
+            "play_all": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "content": {
+              "hold": 0,
+              "exact": 0,
+              "omission": 4096,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "immediate": {
+              "hold": 0,
+              "exact": 0,
+              "omission": 4096,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "deadline": {
+              "hold": 0,
+              "exact": 0,
+              "omission": 4096,
+              "extra": 0,
+              "mean_extra_wait_ms": 792.97,
+              "p95_extra_wait_ms": 1050
+            },
+            "queue": {
+              "hold": 0,
+              "exact": 0,
+              "omission": 4096,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            }
+          },
+          "example": {
+            "arrivals": [
+              [
+                181,
+                181,
+                4,
+                1
+              ],
+              [
+                358,
+                358,
+                4,
+                1
+              ]
+            ],
+            "decisions": {
+              "play_all": [
+                12,
+                358
+              ],
+              "content": [
+                1,
+                358
+              ],
+              "immediate": [
+                1,
+                358
+              ],
+              "deadline": [
+                1,
+                1200
+              ],
+              "queue": [
+                1,
+                358
+              ]
+            },
+            "pcm_sha256": "c2800292ef2cab8f1d72d6f839e22c956a94075c2ed2ce6a3c440c00bdc3e3f1",
+            "samples": 32256
+          },
+          "trace_sha256": "401484597fea99054c9cb4af5a31724b6473c8d775f4298eb18d651ce48f1241"
+        },
+        "retry": {
+          "counts": {
+            "play_all": {
+              "hold": 0,
+              "exact": 0,
+              "omission": 0,
+              "extra": 4096,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "content": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "immediate": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            },
+            "deadline": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 792.97,
+              "p95_extra_wait_ms": 1050
+            },
+            "queue": {
+              "hold": 0,
+              "exact": 4096,
+              "omission": 0,
+              "extra": 0,
+              "mean_extra_wait_ms": 0,
+              "p95_extra_wait_ms": 0
+            }
+          },
+          "example": {
+            "arrivals": [
+              [
+                181,
+                181,
+                4,
+                1
+              ],
+              [
+                358,
+                358,
+                4,
+                1
+              ]
+            ],
+            "decisions": {
+              "play_all": [
+                12,
+                358
+              ],
+              "content": [
+                1,
+                358
+              ],
+              "immediate": [
+                1,
+                358
+              ],
+              "deadline": [
+                1,
+                1200
+              ],
+              "queue": [
+                1,
+                358
+              ]
+            },
+            "pcm_sha256": "c2800292ef2cab8f1d72d6f839e22c956a94075c2ed2ce6a3c440c00bdc3e3f1",
+            "samples": 32256
+          },
+          "trace_sha256": "401484597fea99054c9cb4af5a31724b6473c8d775f4298eb18d651ce48f1241"
+        }
+      }
+    }
+  }
+}

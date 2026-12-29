@@ -3,6 +3,7 @@ __pycache__/
 private/
 models/
 *.wav
+!ritual/vinashyati.wav
 !audio/hi_in_15??.wav
 !audio/ur_pk_15??.wav
 *.mp3

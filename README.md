@@ -4,9 +4,17 @@
 
 [![Watch the Hindi ritual lecture experiment with English narration](videos/ritual-preview.png)](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4)
 
-**[Watch the narrated MP4 · 3:23.5](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4)** · [English captions](videos/ritual-hindi.srt) · [Source recordings, timestamps and results](ritual/README.md) · [PyTorch port and transfer experiment](ritual/transfer.py)
+**[Watch the narrated MP4 · 4:43](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4)** · [English captions](videos/ritual-hindi.srt) · [Source recordings, timestamps and results](ritual/README.md) · [PyTorch port and transfer experiment](ritual/transfer.py)
 
-**[The lamp and its light](ritual/README.md#the-lamp-and-its-light)** · At 00:43, see the Gāyatrī named in the lecture. At 00:54, compare Kumārila’s Sanskrit lamp analogy. Why does **विनश्यति विनश्यति** need both words? These reading notes are separate from the Hindi experiment.
+### Repetition or retry?
+
+**[Hear विनश्यति विनश्यति at 01:29 and the retry at 01:39](ritual/README.md#repetition-or-retry).** Both histories received the same synthetic sound twice. In [Kumārila’s verse](ritual/README.md#the-lamp-and-its-light) those words belong to positions 4 and 5. In the retry, both deliveries belong to position 4. Only the sender can supply that distinction here.
+
+With reliable, on-time positions the queue played the intended count in all 4,096 schedules per history. With delayed or lost positions it played the right count in **2,939** and withheld **1,157** per history. It decided **230 ms sooner** on average than checking at the deadline, with the same counts. A falsely renumbered retry fooled it every time. These are matched network simulations, not independent speakers or a test of Sanskrit comprehension.
+
+[CUDA replay and CPU check](ritual/repeat.py) · [Results](ritual/repeat.json) · [Qwen's four text responses](ritual/probe.json)
+
+### Hindi translation and playback
 
 A teacher explains a lamp offering. The translator reads **दीपक** as a person's name and turns an instruction into a report. Can a queue solve that? We tested 16 Hindi excerpts from four recorded lectures by two teachers on an RTX 5070 Ti Laptop GPU. The film uses original English commentary. Listen to the Hindi at the linked archives; their recordings are not redistributed here.
 

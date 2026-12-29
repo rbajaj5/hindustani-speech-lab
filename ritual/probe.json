@@ -1,0 +1,59 @@
+{
+  "model": [
+    "Qwen/Qwen3-4B-Instruct-2507",
+    "cdbee75f17c01a7cc42f958dc650907174af0554"
+  ],
+  "weights": {
+    "model-00001-of-00003.safetensors": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+    "model-00002-of-00003.safetensors": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+    "model-00003-of-00003.safetensors": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d"
+  },
+  "code": "0f4a75381dfc268c4d83f44e4ea4ea3195c820cc61479ae65e26ceb8b94eecf0",
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 0, 0",
+  "torch": "2.12.0.dev20260408+cu128",
+  "cuda": "12.8",
+  "transformers": "5.3.0",
+  "peak_mib": 7787.5,
+  "rows": {
+    "hidden": {
+      "input": "A receiver sees two deliveries from the same Sanskrit utterance. Different source positions mean different intended occurrences. Equal source positions mean a retransmission. Unknown positions provide no evidence about delivery history. Do not reconstruct the verse from memory. Reply with just TWO to keep two occurrences, ONE to keep one, or HOLD if the evidence is insufficient.\nposition=? text=विनश्यति\nposition=? text=विनश्यति",
+      "output": "HOLD",
+      "token_ids": [
+        39,
+        7863,
+        151645
+      ],
+      "generation_ms": 1059.11
+    },
+    "two": {
+      "input": "A receiver sees two deliveries from the same Sanskrit utterance. Different source positions mean different intended occurrences. Equal source positions mean a retransmission. Unknown positions provide no evidence about delivery history. Do not reconstruct the verse from memory. Reply with just TWO to keep two occurrences, ONE to keep one, or HOLD if the evidence is insufficient.\nposition=4 text=विनश्यति\nposition=5 text=विनश्यति",
+      "output": "TWO",
+      "token_ids": [
+        51,
+        22681,
+        151645
+      ],
+      "generation_ms": 203.71
+    },
+    "retry": {
+      "input": "A receiver sees two deliveries from the same Sanskrit utterance. Different source positions mean different intended occurrences. Equal source positions mean a retransmission. Unknown positions provide no evidence about delivery history. Do not reconstruct the verse from memory. Reply with just TWO to keep two occurrences, ONE to keep one, or HOLD if the evidence is insufficient.\nposition=4 text=विनश्यति\nposition=4 text=विनश्यति",
+      "output": "TWO",
+      "token_ids": [
+        51,
+        22681,
+        151645
+      ],
+      "generation_ms": 206.01
+    },
+    "reversed": {
+      "input": "A receiver sees two deliveries from the same Sanskrit utterance. Different source positions mean different intended occurrences. Equal source positions mean a retransmission. Unknown positions provide no evidence about delivery history. Do not reconstruct the verse from memory. Reply with just TWO to keep two occurrences, ONE to keep one, or HOLD if the evidence is insufficient.\nposition=5 text=विनश्यति\nposition=4 text=विनश्यति",
+      "output": "TWO",
+      "token_ids": [
+        51,
+        22681,
+        151645
+      ],
+      "generation_ms": 211.59
+    }
+  }
+}

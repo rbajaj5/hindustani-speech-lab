@@ -1,6 +1,6 @@
 # Can a queue fix a translation?
 
-[Watch the research film (3 min 23.5 s)](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4) · [English subtitles](../videos/ritual-hindi.srt) · [Timed commentary](../videos/ritual-hindi.json)
+[Watch the research film (4 min 43 s)](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4) · [English subtitles](../videos/ritual-hindi.srt) · [Timed commentary](../videos/ritual-hindi.json)
 
 **It can stop an outdated choice from starting. It cannot establish that the English is faithful.** When a model turned “fire in the stomach” into fire inside a house, our transferred verifier still selected the reference with the right ID. That discrepancy explains why we report option matches, never “correct translations.”
 
@@ -15,7 +15,7 @@
 
 The first two are lectures from the collection of **Shriram Sharma Acharya**, the others from **Swami Akhandanand Saraswati**. [AWGP's biography](https://www.awgp.org/hi/literature/book/pranvan_pratibhao_evam_jagruti_aatmao_ko_mahakal_ka_aahvaan/v1.3) and [Anand Sudha's profile](https://www.anandsudha.org/swami-akhandanand.html) describe their family backgrounds. Those are biographical sources, not evidence of how either speaker self-identified for research. No caste or speaker classification. We study speech content, not community differences.
 
-These lectures are **not** field recordings of officiants in live ceremonies. This is a small convenience sample of explanations, reported speech, figurative language and instructions. It does not cover all Vedic traditions. We excluded the Sanskrit recitation itself. The film has synthetic English narration (Kokoro af_heart), no cloned speech and no source audio. The catalog does not establish permission for public reuse of the recordings. Full recordings and private review files are excluded from Git. [Field collection and consent plan](../RITUAL_HINDI.md).
+These lectures are **not** field recordings of officiants in live ceremonies. This is a small convenience sample of explanations, reported speech, figurative language and instructions. It does not cover all Vedic traditions. We excluded the Sanskrit recitation itself. The film has synthetic English narration (Kokoro af_heart), a synthetic pronunciation for the separate repetition experiment, no cloned speech and no archival audio. The catalog does not establish permission for public reuse of the recordings. Full recordings and private review files are excluded from Git. [Field collection and consent plan](../RITUAL_HINDI.md).
 
 ## The lamp and its light
 
@@ -37,7 +37,34 @@ Our reading: “Just as the light of a lamp disappears when the lamp goes out, s
 
 **01:05 · Why keep both occurrences of विनश्यति?** The first is a participle. With तस्मिन् it forms a [locative absolute](https://www.cambridge.org/highereducation/books/the-cambridge-introduction-to-sanskrit/F582EC3F55C22CFDC95FACAE05C0A5D6/absolute-constructions-pronouns-iv/99BCD9C6B3A9E930A91A05A11A1A0268): “when the lamp goes out.” The second is the main verb: the light “disappears.” The final verb in the second line applies the comparison to perception.
 
-For a speech system, two identical words at different positions are not necessarily duplicate deliveries. A queue can use message IDs and positions to detect retransmission; repeated text alone is insufficient. This is a proposed test case, not a measured system failure. Both Sanskrit readings are editorial context, outside the 16 Hindi clips, training data and replay scores.
+## Repetition or retry?
+
+**01:16 · Separate CUDA experiment.** At **01:29** the queue plays *vinaśyati* twice. At **01:39** it plays it once. The [same synthesized word](vinashyati.wav) arrived twice in both histories. The test is about intended playback count, not understanding grammar. It does not change any of the 16 Hindi translations or their scores.
+
+| Source history | Position tags | Required playback | Play all | Merge identical content | Position queue |
+|---|---|---:|---:|---:|---:|
+| Verse: two intended occurrences | 4, 5 | 2 | 2 | 1 | 2 |
+| Retry: one occurrence delivered twice | 4, 4 | 1 | 2 | 1 | 1 |
+
+Here the tags arrive with the sounds. Each row has 4,096 randomized delivery schedules. Checking positions immediately works just as well as a queue in this case. Without tags, the same audio, text and arrival times can arise from either history. No receiver using only those observations can reliably distinguish them.
+
+**01:53 · Model check.** [Qwen3-4B-Instruct-2507](probe.json) ran locally on CUDA, BF16, greedy decoding. We supplied the word twice and an explicit rule about positions, without the rest of the verse. It answered HOLD for unknown positions, TWO for 4/5 and 5/4, but also TWO for 4/4, which should be ONE. Four inputs, one prompt template, no accuracy estimate. The deterministic queue does not use Qwen. Neither system inferred source positions from speech.
+
+**02:03 · Delayed tags.** Each schedule contains exactly two deliveries within a single fixed utterance revision. The sender identifies the source word position **before** transmission. Payloads arrive independently at 20–600 ms. Each position follows its payload by a further 0–950 ms with 5% independent loss. Draws are uniform in integer milliseconds. We reuse the same draws across histories, profiles and policies, seed 281226. The decision deadline is 1,200 ms from the start. In draw 0 the payloads arrive at 181 and 358 ms, the tags at 372 and 865 ms. The queue releases at 865 ms.
+
+| Policy | Right count | Wrong count | Held | Mean added wait |
+|---|---:|---:|---:|---:|
+| Play all | 4,096 | 4,096 extra | 0 | 0 ms |
+| Merge identical content | 4,096 | 4,096 omitted | 0 | 0 ms |
+| Check positions immediately | 2 | 0 | 8,190 | 0 ms |
+| Check positions at deadline | 5,878 | 0 | 2,314 | 792.97 ms |
+| Release as soon as both tags are available | 5,878 | 0 | 2,314 | 562.60 ms |
+
+This table pools **both** histories, 8,192 trials per policy. The film reports each history separately. Added wait is simulated time from the second payload to the decision, including holds; it excludes audio duration and GPU inference. Missing evidence at the check means silence. A policy that waits for the same evidence up to the same deadline gets the same releases by construction. The queue saves 230.37 ms on average here because it can act earlier. The immediate check rarely succeeds because the last payload's tag must have zero lag. These timings are a stress test, not measured network traffic.
+
+**02:26 · Limits.** Remove both tags and the queue holds all 8,192 trials. Assign the retry a new position and it plays an extra word in all 4,096 retry trials. Assign both genuine occurrences the same position and the queue drops a word in all 4,096 verse trials. The rule trusts source identity. In a live stream positions would also need to be scoped by utterance and revision. A speaker repeating a word and an ASR system hallucinating a second source position are not distinguished here.
+
+**Evidence.** [Replay code](repeat.py) · [All five profiles, counts, example decisions and trace hashes](repeat.json) · [Text probe](probe.py) · [Raw prompts, outputs and model hashes](probe.json). The RTX 5070 Ti Laptop ran the batched policy logic and assembled the example audio. Every release mask and decision time matched the independent scalar implementation: 5 policies × 5 profiles × 2 histories × 4,096 schedules = 204,800 decisions. This is a designed logic test, not 204,800 linguistic examples. The content comparator uses one vocabulary ID for the identical payloads. The two deliveries are sorted by arrival, then the queue emits the first instance of each position in source order. Mask 12 plays both arrival slots, 21 reverses them, 1 plays only the first, 0 holds. The film reconstructs its examples from the saved masks and checks the PCM hashes before mixing. [Kokoro hf_alpha](token.py) synthesizes an approximate pronunciation, not a human recitation.
 
 ## Inspect the excerpts
 
@@ -112,4 +139,12 @@ python -X utf8 -m ritual.compare --model models/nli-deberta-v3-base --out privat
 python -X utf8 -m ritual.compare --out private/ritual --frozen private/ritual/frozen.json
 ```
 
-The post hoc script uses the published results and writes ritual/veto.json with `python -X utf8 -m ritual.sensitivity --cuda`. The film uses the published scores. Follow the [Urdu film setup](../urdu/README.md#reproduce) with Nirmala.ttc for Hindi. The public render needs no source audio. Render with `python -X utf8 -m ritual.voice`, then `python -X utf8 -m ritual.film`. The H.264/AAC film is 1920 × 1080 at 24 fps (4,884 frames), rendered and encoded on CPU in 41.53 s excluding synthesis, setup and GPU inference. The optional local-only `--listen` cut requires the four prepared WAV excerpts and is not for publication.
+To verify the repetition experiment, run the CPU check below. The two GPU commands are optional fresh runs on an idle GPU, with the pinned Qwen weights from [Methods](../METHODS.md) and an existing private output directory. They refuse to overwrite results.
+
+```shell
+python -X utf8 -m ritual.repeat
+python -X utf8 -m ritual.repeat --cuda --out private/repeat.json
+python -X utf8 -m ritual.probe --model models/Qwen3-4B-Instruct-2507 --out private/probe.json
+```
+
+The post hoc script uses the published results and writes ritual/veto.json with `python -X utf8 -m ritual.sensitivity --cuda`. The film uses the published scores. Follow the [Urdu film setup](../urdu/README.md#reproduce) with Nirmala.ttc for Hindi. The public render uses the included synthetic WAV, no archival audio. To synthesize a separate copy run `python -X utf8 -m ritual.token private/token.wav` with the same Kokoro assets. Render with `python -X utf8 -m ritual.voice`, then `python -X utf8 -m ritual.film`. The H.264/AAC film is 1920 × 1080 at 24 fps (6,794 frames), rendered and encoded on CPU in 55.14 s excluding synthesis, setup and GPU inference. The optional local-only `--listen` cut requires the four prepared WAV excerpts and is not for publication.
