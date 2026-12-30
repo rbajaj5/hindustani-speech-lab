@@ -1,0 +1,290 @@
+[
+  {
+    "family": "ordered_events",
+    "source": "मीरा ने पहले मारवा गाया, फिर यमन।",
+    "options": [
+      "Meera sang Marwa first, then Yaman.",
+      "Meera sang Yaman first, then Marwa."
+    ],
+    "target": 0
+  },
+  {
+    "family": "ordered_events",
+    "source": "Meera ne pehle Yaman gaaya, phir Marwa.",
+    "options": [
+      "Meera sang Marwa first, then Yaman.",
+      "Meera sang Yaman first, then Marwa."
+    ],
+    "target": 1
+  },
+  {
+    "family": "ordered_events",
+    "source": "पहले कबीर ने सितार बजाया, फिर उमा ने बाँसुरी बजाई।",
+    "options": [
+      "Kabir played the flute first, then Uma played the sitar.",
+      "Uma played the flute first, then Kabir played the sitar."
+    ],
+    "target": null
+  },
+  {
+    "family": "ordered_events",
+    "source": "Pehle Reena ne tabla bajaaya, phir Aman ne.",
+    "options": [
+      "Reena played the tabla first, then Aman.",
+      "Aman played the tabla first, then Reena."
+    ],
+    "target": 0
+  },
+  {
+    "family": "teacher_or_student",
+    "source": "Aman ne kise Marwa sikhaaya?",
+    "options": [
+      "Who taught Aman Marwa?",
+      "Who did Aman teach Marwa to?"
+    ],
+    "target": 1
+  },
+  {
+    "family": "teacher_or_student",
+    "source": "Radha ne kise Yaman sikhaaya?",
+    "options": [
+      "Who taught Radha Yaman?",
+      "Who did Radha teach Marwa to?"
+    ],
+    "target": null
+  },
+  {
+    "family": "teacher_or_student",
+    "source": "किसने अमन को मारवा सिखाया?",
+    "options": [
+      "Who taught Aman Marwa?",
+      "Who did Aman teach Marwa to?"
+    ],
+    "target": 0
+  },
+  {
+    "family": "teacher_or_student",
+    "source": "नीलम को सितार बजाना किसने सिखाया?",
+    "options": [
+      "Who did Neelam teach to play the sitar?",
+      "Who taught Neelam to play the sitar?"
+    ],
+    "target": 1
+  },
+  {
+    "family": "polite_request",
+    "source": "Kripya is dhun ko teen baar bajaaiye.",
+    "options": [
+      "Please play this tune twice.",
+      "Please sing this tune three times."
+    ],
+    "target": null
+  },
+  {
+    "family": "polite_request",
+    "source": "Kripya is dhun ko do baar bajaaiye.",
+    "options": [
+      "Please play this tune twice.",
+      "Please play this tune three times."
+    ],
+    "target": 0
+  },
+  {
+    "family": "polite_request",
+    "source": "कृपया अभी तबला मत बजाइए।",
+    "options": [
+      "Please do not play the tabla now.",
+      "Please play the tabla now."
+    ],
+    "target": 0
+  },
+  {
+    "family": "polite_request",
+    "source": "कृपया अभी तबला बजाइए।",
+    "options": [
+      "Please do not play the tabla now.",
+      "Please play the tabla now."
+    ],
+    "target": 1
+  },
+  {
+    "family": "conditional",
+    "source": "अगर राधा गाएगी तो अमन तबला बजाएगा।",
+    "options": [
+      "If Aman plays the tabla, Radha will sing.",
+      "If Radha sings, Aman will play the tabla."
+    ],
+    "target": 1
+  },
+  {
+    "family": "conditional",
+    "source": "अगर अमन तबला बजाएगा तो राधा गाएगी।",
+    "options": [
+      "If Radha sings, Aman will play the tabla.",
+      "If Aman plays the tabla, Radha will sing."
+    ],
+    "target": 1
+  },
+  {
+    "family": "conditional",
+    "source": "Agar baarish hui toh Meera ghar par gaayegi.",
+    "options": [
+      "If it rains, Meera will sing at home.",
+      "If it does not rain, Meera will sing at home."
+    ],
+    "target": 0
+  },
+  {
+    "family": "conditional",
+    "source": "Agar baarish nahin hui toh Meera baahar gaayegi.",
+    "options": [
+      "If it rains, Meera will sing outside.",
+      "If it does not rain, Meera will sing at home."
+    ],
+    "target": null
+  },
+  {
+    "family": "indirect_report",
+    "source": "कबीर ने कहा कि राधा यमन गाएगी।",
+    "options": [
+      "Kabir said that Radha would sing Yaman.",
+      "Radha said that Kabir would sing Yaman."
+    ],
+    "target": 0
+  },
+  {
+    "family": "indirect_report",
+    "source": "Radha ne kaha ki Kabir Yaman gaayega.",
+    "options": [
+      "Kabir said that Radha would sing Yaman.",
+      "Radha said that Kabir would sing Yaman."
+    ],
+    "target": 1
+  },
+  {
+    "family": "indirect_report",
+    "source": "शिक्षक ने कहा कि आज रियाज़ नहीं होगा।",
+    "options": [
+      "The teacher said there would be no practice today.",
+      "The teacher said there would be practice today."
+    ],
+    "target": 0
+  },
+  {
+    "family": "indirect_report",
+    "source": "Aman ne kaha ki Neelam sitar bajaayegi.",
+    "options": [
+      "Neelam said that Aman would play the sitar.",
+      "Aman said that Neelam would play the tabla."
+    ],
+    "target": null
+  },
+  {
+    "family": "practice_obligation",
+    "source": "मीरा को दिन में दो बार रियाज़ करना पड़ता है।",
+    "options": [
+      "Meera has to practice once a day.",
+      "Meera has to practice twice a day."
+    ],
+    "target": 1
+  },
+  {
+    "family": "practice_obligation",
+    "source": "Meera ko din mein ek baar riyaaz karna padta hai.",
+    "options": [
+      "Meera has to practice once a day.",
+      "Meera has to practice twice a day."
+    ],
+    "target": 0
+  },
+  {
+    "family": "practice_obligation",
+    "source": "अमन को हफ़्ते में तीन बार तबला सीखने जाना पड़ता है।",
+    "options": [
+      "Aman has to go to tabla lessons twice a week.",
+      "Aman has to go to sitar lessons three times a week."
+    ],
+    "target": null
+  },
+  {
+    "family": "practice_obligation",
+    "source": "Radha ko roz ek ghanta gaana padta hai.",
+    "options": [
+      "Radha has to sing for two hours every day.",
+      "Radha has to sing for one hour every day."
+    ],
+    "target": 1
+  },
+  {
+    "family": "ongoing_duration",
+    "source": "Naina teen saal se sitar seekh rahi hai.",
+    "options": [
+      "Naina has been learning the sitar for three years.",
+      "Naina has been learning the sitar for two years."
+    ],
+    "target": 0
+  },
+  {
+    "family": "ongoing_duration",
+    "source": "उमा दो महीने से बाँसुरी सीख रही है।",
+    "options": [
+      "Uma has been learning the flute for two years.",
+      "Uma has been learning the sitar for two months."
+    ],
+    "target": null
+  },
+  {
+    "family": "ongoing_duration",
+    "source": "नैना दो साल से सितार सीख रही है।",
+    "options": [
+      "Naina has been learning the sitar for three years.",
+      "Naina has been learning the sitar for two years."
+    ],
+    "target": 1
+  },
+  {
+    "family": "ongoing_duration",
+    "source": "Dev subah se tabla bajaa raha hai.",
+    "options": [
+      "Dev has been playing the tabla since morning.",
+      "Dev has been playing the tabla since noon."
+    ],
+    "target": 0
+  },
+  {
+    "family": "focus_with_recipient",
+    "source": "मीरा ने सिर्फ़ अमन को यमन सिखाया।",
+    "options": [
+      "Only Meera taught Aman Yaman.",
+      "Meera taught Aman only Yaman."
+    ],
+    "target": null
+  },
+  {
+    "family": "focus_with_recipient",
+    "source": "Sirf Meera ne Aman ko Marwa sikhaaya.",
+    "options": [
+      "Meera taught Marwa only to Aman.",
+      "Only Meera taught Aman Marwa."
+    ],
+    "target": 1
+  },
+  {
+    "family": "focus_with_recipient",
+    "source": "Aman ne Radha ko sirf Yaman sikhaaya.",
+    "options": [
+      "Aman taught Yaman only to Radha.",
+      "Aman taught Radha only Yaman."
+    ],
+    "target": 1
+  },
+  {
+    "family": "focus_with_recipient",
+    "source": "मीरा ने सिर्फ़ अमन को मारवा सिखाया।",
+    "options": [
+      "Meera taught Marwa only to Aman.",
+      "Only Meera taught Aman Marwa."
+    ],
+    "target": 0
+  }
+]

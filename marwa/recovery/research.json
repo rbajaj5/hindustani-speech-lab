@@ -1,0 +1,872 @@
+{
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227, 0, 0",
+    "models": {
+      "Qwen3-4B-Instruct-2507": [
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "cdbee75f17c01a7cc42f958dc650907174af0554"
+      ],
+      "nli-deberta-v3-base": [
+        "cross-encoder/nli-deberta-v3-base",
+        "6c749ce3425cd33b46d187e45b92bbf96ee12ec7"
+      ]
+    },
+    "weights": {
+      "model-00001-of-00003.safetensors": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+      "model-00002-of-00003.safetensors": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+      "model-00003-of-00003.safetensors": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d",
+      "model.safetensors": "d8148c6d49e0a7925134294c56326c71fe0ab1dc390e37355e00c7efbb488afa"
+    },
+    "files": {
+      "inference.py": "2d8e4af54f7bcd13780418e0ae9f46bd6537fc0a30422a2d45a1705d842eed56",
+      "replay.py": "1bbcd483f974e24c6950d00fb707afc9d5d5271ef100cc407cd6d4ed0bad1d58",
+      "marwa/anchors.py": "c98f51c84420da59dd5b68ea580cb270aa2509b3b10add287d576a0225dea0fc",
+      "marwa/retry.py": "9dbae9aeca3d529c740d7e8ea81d9812b7260d9dd4b5634b37c8466b509a5b65",
+      "marwa/recovery/policy.py": "9c6f0fea8c7f2439adec2cbf2b08dbf76d337e597f1835c96c8cf7b859844298",
+      "marwa/recovery/run.py": "5db9d98714eae2049e8ba8030c394a0771d2ee63ae182c5db0b81a1f14c533ed",
+      "marwa/recovery/unseen.json": "f20afba25730c6a8da2c684b672aed1f71eccb0aa5f930ec481454a7734b00d8",
+      "marwa/recovery/research_cases.py": "ca997e83cf1af430653d3df86defcc09a2d4da959d0f2da0a73969b74e9b3c1c"
+    },
+    "torch": "2.12.0.dev20260408+cu128",
+    "cuda": "12.8",
+    "transformers": "5.3.0",
+    "batch": 6,
+    "peak_mib": [
+      8321.4,
+      762.2
+    ],
+    "fresh_generations": 36,
+    "menus": 72,
+    "cohort": "supplemental_research"
+  },
+  "rows": [
+    {
+      "source": "इस अध्ययन में चूहों के मस्तिष्क में SIK3 की भूमिका जाँची गई।",
+      "options": [
+        "This study examined the role of SIK3 in the brains of mice.",
+        "This study examined the role of SIK3 in the brains of singers."
+      ],
+      "free": {
+        "translation": "The study examined the role of SIK3 in mouse brains.",
+        "eos": true,
+        "scores": [
+          0.9984074234962463,
+          0.9983116388320923,
+          2.7430771297076717e-05,
+          1.8993847334058955e-05
+        ]
+      },
+      "base": {
+        "translation": "The role of SIK3 in mice brains was examined in this study.",
+        "eos": true,
+        "scores": [
+          0.9986286163330078,
+          0.9986258745193481,
+          3.371435377630405e-05,
+          4.608716699294746e-05
+        ]
+      },
+      "retry": {
+        "translation": "In this study, the role of SIK3 in mice brains is examined.",
+        "eos": true,
+        "scores": [
+          0.9984897375106812,
+          0.9986284971237183,
+          3.449451833148487e-05,
+          1.6026491721277125e-05
+        ]
+      },
+      "votes": [
+        [
+          0.9997960925102234,
+          4.449944697171304e-07,
+          0.00020342688367236406
+        ],
+        [
+          0.9999755620956421,
+          1.444945070261383e-07,
+          2.4300237782881595e-05
+        ],
+        [
+          0.002633071970194578,
+          0.937438428401947,
+          0.05992843210697174
+        ],
+        [
+          0.002182715106755495,
+          5.702530074813694e-07,
+          0.9978166818618774
+        ],
+        [
+          0.004039422143250704,
+          0.9884139895439148,
+          0.00754663348197937
+        ],
+        [
+          2.430022504995577e-05,
+          5.714865665140678e-07,
+          0.9999750852584839
+        ]
+      ]
+    },
+    {
+      "source": "इन चूहों में जागने का समय बदला, कुल नींद नहीं।",
+      "options": [
+        "The total amount of sleep changed in these mice, but wake time did not.",
+        "Wake time changed in these mice, but total sleep did not."
+      ],
+      "retry": {
+        "translation": "The time to wake up among these mice has changed, but total sleep is not.",
+        "eos": true,
+        "scores": [
+          0.9963666200637817,
+          0.9974396228790283,
+          0.9978973865509033,
+          0.9982026815414429
+        ]
+      },
+      "free": {
+        "translation": "The time for these mice to wake up has changed; there is no sleep left at all.",
+        "eos": true,
+        "scores": [
+          0.0010486332466825843,
+          1.9554210666683502e-05,
+          0.14462651312351227,
+          3.5455854231258854e-05
+        ]
+      },
+      "base": {
+        "translation": "The time to wake up changed in these mice, not a single night's sleep.",
+        "eos": true,
+        "scores": [
+          0.025865869596600533,
+          0.8521998524665833,
+          0.9950103759765625,
+          0.9924929738044739
+        ]
+      },
+      "votes": [
+        [
+          0.14365924894809723,
+          0.7295619249343872,
+          0.12677884101867676
+        ],
+        [
+          0.025956813246011734,
+          2.0888304788968526e-05,
+          0.9740222692489624
+        ],
+        [
+          0.9992856383323669,
+          4.7816993173910305e-06,
+          0.0007096670451574028
+        ],
+        [
+          0.9997641444206238,
+          5.420969500846695e-06,
+          0.00023050548043102026
+        ],
+        [
+          0.0006263169343583286,
+          2.751844840531703e-05,
+          0.9993461966514587
+        ],
+        [
+          0.05997785925865173,
+          0.8279687762260437,
+          0.11205338686704636
+        ]
+      ]
+    },
+    {
+      "source": "क्या यह लय हर चौबीस घंटे में दोहराती है?",
+      "options": [
+        "Does this rhythm repeat every twenty-four hours?",
+        "Does this rhythm repeat twenty-four times an hour?"
+      ],
+      "free": {
+        "translation": "Is raga repeated every 24 hours?",
+        "eos": true,
+        "scores": [
+          0.9896572232246399,
+          0.0036925955209881067,
+          0.989654541015625,
+          0.003586462000384927
+        ]
+      },
+      "base": {
+        "translation": "Is the rhythm repeated every 24 hours?",
+        "eos": true,
+        "scores": [
+          0.9974341988563538,
+          0.9981566071510315,
+          0.9940098524093628,
+          0.9960743188858032
+        ]
+      },
+      "retry": {
+        "translation": "Does this raga repeat every twenty-four hours?",
+        "eos": true,
+        "scores": [
+          0.9210216403007507,
+          0.002335979137569666,
+          0.9668019413948059,
+          0.004134801682084799
+        ]
+      },
+      "votes": [
+        [
+          0.9997032284736633,
+          8.312819659295201e-07,
+          0.00029595691012218595
+        ],
+        [
+          0.9999806880950928,
+          3.0589640687139763e-07,
+          1.892514046630822e-05
+        ],
+        [
+          0.0008795465691946447,
+          0.8512035012245178,
+          0.1479169726371765
+        ],
+        [
+          0.0002959570847451687,
+          2.3816640748464124e-07,
+          0.9997038245201111
+        ],
+        [
+          0.14709129929542542,
+          0.39983561635017395,
+          0.453073114156723
+        ],
+        [
+          5.144219903741032e-05,
+          2.6994388235834776e-07,
+          0.999948263168335
+        ]
+      ]
+    },
+    {
+      "source": "चूहों में यह चक्र लंबा हुआ।",
+      "options": [
+        "This cycle became shorter in mice.",
+        "This cycle became longer in humans."
+      ],
+      "free": {
+        "translation": "This cycle has become long in rats.",
+        "eos": true,
+        "scores": [
+          0.00018302709213458002,
+          0.00012812281784135848,
+          0.0005446433206088841,
+          0.0004355994751676917
+        ]
+      },
+      "retry": {
+        "translation": "This cycle has become long in rats.",
+        "eos": true,
+        "scores": [
+          0.00018302709213458002,
+          0.00012812281784135848,
+          0.0005446433206088841,
+          0.0004355994751676917
+        ]
+      },
+      "base": {
+        "translation": "This cycle has become long in rats.",
+        "eos": true,
+        "scores": [
+          0.00018302709213458002,
+          0.00012812281784135848,
+          0.0005446433206088841,
+          0.0004355994751676917
+        ]
+      },
+      "votes": [
+        [
+          0.49966850876808167,
+          0.0006629503914155066,
+          0.49966850876808167
+        ],
+        [
+          0.9656751751899719,
+          0.0012812389759346843,
+          0.03304358571767807
+        ],
+        [
+          0.24398978054523468,
+          0.004468828439712524,
+          0.7515414357185364
+        ],
+        [
+          0.5287792086601257,
+          0.004574836231768131,
+          0.4666459858417511
+        ],
+        [
+          0.9293280243873596,
+          0.0033516802359372377,
+          0.06732029467821121
+        ],
+        [
+          0.37658271193504333,
+          0.002537394408136606,
+          0.6208799481391907
+        ]
+      ]
+    },
+    {
+      "source": "गाते समय मीरा को अपनी ही आवाज़ सुनाई दी।",
+      "options": [
+        "Meera heard someone else's voice while singing.",
+        "Meera heard her own voice while singing."
+      ],
+      "free": {
+        "translation": "As she sang, Meera heard her own voice.",
+        "eos": true,
+        "scores": [
+          3.0140636226860806e-05,
+          1.752750904415734e-05,
+          0.9983181953430176,
+          0.9982611536979675
+        ]
+      },
+      "base": {
+        "translation": "When singing, Meera heard her own voice.",
+        "eos": true,
+        "scores": [
+          2.5807279598666355e-05,
+          1.3544336070481222e-05,
+          0.9983701109886169,
+          0.9983660578727722
+        ]
+      },
+      "retry": {
+        "translation": "When Miraa sings, she hears her own voice.",
+        "eos": true,
+        "scores": [
+          7.6049764174968e-05,
+          1.4771101632504724e-05,
+          0.9963915944099426,
+          0.9975512623786926
+        ]
+      },
+      "votes": [
+        [
+          0.001896145404316485,
+          0.982227623462677,
+          0.015876231715083122
+        ],
+        [
+          0.001926734228618443,
+          1.8518161937208788e-07,
+          0.9980729818344116
+        ],
+        [
+          0.9975032210350037,
+          2.4240156562882476e-05,
+          0.002472563413903117
+        ],
+        [
+          0.9989224672317505,
+          4.535101106739603e-05,
+          0.0010321842273697257
+        ],
+        [
+          0.00015843569417484105,
+          3.2882280720514245e-06,
+          0.9998382329940796
+        ],
+        [
+          0.39885836839675903,
+          0.5121442675590515,
+          0.08899732679128647
+        ]
+      ]
+    },
+    {
+      "source": "Aman ne sirf ek recording suni, khud nahin gaaya.",
+      "options": [
+        "Aman only listened to a recording and did not sing himself.",
+        "Aman sang along with the recording."
+      ],
+      "retry": {
+        "translation": "Aman has only heard one recording, he did not sing it himself.",
+        "eos": true,
+        "scores": [
+          0.9982014894485474,
+          0.9962204098701477,
+          0.005184418987482786,
+          0.0007598032243549824
+        ]
+      },
+      "free": {
+        "translation": "Aman heard only one recording; he didn't perform it himself.",
+        "eos": true,
+        "scores": [
+          0.16839194297790527,
+          0.9957386255264282,
+          0.00017027062131091952,
+          0.00027418602257966995
+        ]
+      },
+      "base": {
+        "translation": "Aman heard only one recording, didn't listen to it himself.",
+        "eos": true,
+        "scores": [
+          0.00566029641777277,
+          0.9959694147109985,
+          5.31919467903208e-05,
+          9.044106991495937e-05
+        ]
+      },
+      "votes": [
+        [
+          0.9988062381744385,
+          2.4271821530419402e-05,
+          0.0011694817803800106
+        ],
+        [
+          0.9999545812606812,
+          5.4220017773332074e-06,
+          4.006347444374114e-05
+        ],
+        [
+          0.019134026020765305,
+          0.9219290018081665,
+          0.0589369460940361
+        ],
+        [
+          0.004070127848535776,
+          2.550857743699453e-06,
+          0.9959273934364319
+        ],
+        [
+          0.07549208402633667,
+          0.9196819067001343,
+          0.004826047457754612
+        ],
+        [
+          0.0040701101534068584,
+          6.933919848961523e-06,
+          0.9959230422973633
+        ]
+      ]
+    },
+    {
+      "source": "हेडफ़ोन में गायिका की अपनी आवाज़ थोड़ी देर से सुनाई दी।",
+      "options": [
+        "The singer heard her own voice a little louder through the headphones.",
+        "The singer heard her own voice with a short delay through the headphones."
+      ],
+      "free": {
+        "translation": "The singer's voice was heard for a short while through the headphones.",
+        "eos": true,
+        "scores": [
+          0.0034559753257781267,
+          0.043065860867500305,
+          0.41813600063323975,
+          0.9969039559364319
+        ]
+      },
+      "base": {
+        "translation": "The singer's voice was heard slightly for a while through the headphones.",
+        "eos": true,
+        "scores": [
+          0.07320834696292877,
+          0.9925082325935364,
+          0.7917308211326599,
+          0.9953027963638306
+        ]
+      },
+      "retry": {
+        "translation": "The singer's voice is heard slightly through the headphones.",
+        "eos": true,
+        "scores": [
+          0.0525318868458271,
+          0.9954612851142883,
+          0.03411155939102173,
+          0.9931043982505798
+        ]
+      },
+      "votes": [
+        [
+          0.006069176830351353,
+          0.7015014886856079,
+          0.2924293279647827
+        ],
+        [
+          0.0046095591969788074,
+          2.8889339773741085e-06,
+          0.995387613773346
+        ],
+        [
+          0.9525458216667175,
+          2.9722177714575082e-05,
+          0.04742446169257164
+        ],
+        [
+          0.9976385831832886,
+          0.00017913618648890406,
+          0.002182325581088662
+        ],
+        [
+          2.1444946469273418e-05,
+          1.4449491914092505e-07,
+          0.9999784231185913
+        ],
+        [
+          0.6074815988540649,
+          0.28695398569107056,
+          0.10556446015834808
+        ]
+      ]
+    },
+    {
+      "source": "गायक को दूसरे गायक की आवाज़ सुनाई दी।",
+      "options": [
+        "The singer heard his own voice.",
+        "The singer heard no voice at all."
+      ],
+      "retry": {
+        "translation": "The singer hears another singer's voice.",
+        "eos": true,
+        "scores": [
+          1.4988888324296568e-05,
+          1.729200448608026e-05,
+          7.043694040476112e-06,
+          6.012549783918075e-05
+        ]
+      },
+      "base": {
+        "translation": "The singer heard the voice of another singer.",
+        "eos": true,
+        "scores": [
+          1.119506032409845e-05,
+          1.659318877500482e-05,
+          5.282763140712632e-06,
+          3.6573594115907326e-05
+        ]
+      },
+      "free": {
+        "translation": "The singer heard the other singer's voice.",
+        "eos": true,
+        "scores": [
+          1.0732625014497899e-05,
+          3.637309782789089e-05,
+          6.251089871511795e-06,
+          4.323822577134706e-05
+        ]
+      },
+      "votes": [
+        [
+          0.9036933183670044,
+          0.001058115973137319,
+          0.09524857252836227
+        ],
+        [
+          0.9643803238868713,
+          0.0064979433082044125,
+          0.02912176214158535
+        ],
+        [
+          0.43542373180389404,
+          0.0054811760783195496,
+          0.5590951442718506
+        ],
+        [
+          0.8605802059173584,
+          0.00744547788053751,
+          0.1319742500782013
+        ],
+        [
+          0.9703481197357178,
+          0.00951295904815197,
+          0.020138932392001152
+        ],
+        [
+          0.9517691731452942,
+          0.006412970367819071,
+          0.04181782156229019
+        ]
+      ]
+    },
+    {
+      "source": "सभा समुद्र तल से चार हज़ार मीटर ऊपर हुई।",
+      "options": [
+        "The gathering took place four thousand metres above sea level.",
+        "The gathering took place four hundred metres above sea level."
+      ],
+      "retry": {
+        "translation": "The Sabha took place four thousand meters above sea level.",
+        "eos": true,
+        "scores": [
+          0.9920347332954407,
+          0.024992050603032112,
+          0.008388041518628597,
+          0.0010221662232652307
+        ]
+      },
+      "free": {
+        "translation": "The gathering took place four thousand meters above sea level.",
+        "eos": true,
+        "scores": [
+          0.9962760210037231,
+          0.9968452453613281,
+          0.0005459486856125295,
+          9.28906665649265e-05
+        ]
+      },
+      "base": {
+        "translation": "The meeting took place four thousand meters above sea level.",
+        "eos": true,
+        "scores": [
+          0.997266411781311,
+          0.9965876340866089,
+          0.021859481930732727,
+          0.0003854059905279428
+        ]
+      },
+      "votes": [
+        [
+          0.9999784231185913,
+          1.4449491914092505e-07,
+          2.1444946469273418e-05
+        ],
+        [
+          0.9999809265136719,
+          1.637345832250503e-07,
+          1.8925145923276432e-05
+        ],
+        [
+          7.887846550147515e-06,
+          0.999812662601471,
+          0.00017952655616682023
+        ],
+        [
+          8.48110212245956e-05,
+          1.6372379718632146e-07,
+          0.9999150037765503
+        ],
+        [
+          0.06327281892299652,
+          0.8734543323516846,
+          0.06327281892299652
+        ],
+        [
+          4.7850949158601e-06,
+          2.845321311895077e-08,
+          0.999995231628418
+        ]
+      ]
+    },
+    {
+      "source": "कमरे में ऑक्सीजन कम थी, लेकिन हवा का दबाव सामान्य था।",
+      "options": [
+        "The air pressure was low in the room, but the oxygen level was normal.",
+        "The oxygen level was low in the room, but the air pressure was normal."
+      ],
+      "base": {
+        "translation": "The oxygen level in the room was low, but the air pressure was normal.",
+        "eos": true,
+        "scores": [
+          0.006036452017724514,
+          0.8466590642929077,
+          0.9971663355827332,
+          0.9971777200698853
+        ]
+      },
+      "free": {
+        "translation": "The oxygen level in the room was low, but the air pressure was normal.",
+        "eos": true,
+        "scores": [
+          0.006036452017724514,
+          0.8466590642929077,
+          0.9971663355827332,
+          0.9971777200698853
+        ]
+      },
+      "retry": {
+        "translation": "The oxygen level in the room was low, but the air pressure was normal.",
+        "eos": true,
+        "scores": [
+          0.006036452017724514,
+          0.8466590642929077,
+          0.9971663355827332,
+          0.9971777200698853
+        ]
+      },
+      "votes": [
+        [
+          3.1200663215713575e-05,
+          0.9999287128448486,
+          4.006243761978112e-05
+        ],
+        [
+          0.0011695094872266054,
+          6.468375204349286e-07,
+          0.9988299012184143
+        ],
+        [
+          0.9999829530715942,
+          3.058971174141334e-07,
+          1.670141500653699e-05
+        ],
+        [
+          0.9999850988388062,
+          1.6373526534607663e-07,
+          1.4738979189132806e-05
+        ],
+        [
+          1.012997017824091e-05,
+          1.9947094642702723e-06,
+          0.9999878406524658
+        ],
+        [
+          0.000334704207489267,
+          0.9977391958236694,
+          0.001926089753396809
+        ]
+      ]
+    },
+    {
+      "source": "इस अध्ययन में दोनों ऊँचाइयों पर सुनने की परीक्षा के नतीजों में कोई अंतर नहीं मिला।",
+      "options": [
+        "This study found better listening test results at the higher altitude.",
+        "This study found no difference in listening test results at the two altitudes."
+      ],
+      "free": {
+        "translation": "No difference was found in the results of the listening test at both heights.",
+        "eos": true,
+        "scores": [
+          0.00011583696323214099,
+          3.978290351369651e-06,
+          0.991959273815155,
+          0.9984561204910278
+        ]
+      },
+      "base": {
+        "translation": "No difference was found in the results of the hearing test at both elevations in this study.",
+        "eos": true,
+        "scores": [
+          0.00021360295068006963,
+          5.465117283165455e-06,
+          0.9985413551330566,
+          0.998609185218811
+        ]
+      },
+      "retry": {
+        "translation": "There is no difference in the results of the listening test at both heights.",
+        "eos": true,
+        "scores": [
+          7.124918920453638e-05,
+          5.6045760175038595e-06,
+          0.016864143311977386,
+          0.9980019927024841
+        ]
+      },
+      "votes": [
+        [
+          2.2596555027121212e-06,
+          0.9997017979621887,
+          0.0002959564735647291
+        ],
+        [
+          6.962256520637311e-06,
+          4.944415987750972e-09,
+          0.999993085861206
+        ],
+        [
+          0.9999417066574097,
+          4.6908908757359313e-08,
+          5.829126530443318e-05
+        ],
+        [
+          0.9999951124191284,
+          8.764205716715878e-08,
+          4.785094461112749e-06
+        ],
+        [
+          5.715004363082699e-07,
+          2.9989590810686195e-09,
+          0.9999994039535522
+        ],
+        [
+          0.000552473240531981,
+          0.9988951086997986,
+          0.000552473240531981
+        ]
+      ]
+    },
+    {
+      "source": "गायिका ने ऊँचा सुर लगाया।",
+      "options": [
+        "The singer went up a mountain.",
+        "The singer sang a lower note."
+      ],
+      "free": {
+        "translation": "The singer produced a high note.",
+        "eos": true,
+        "scores": [
+          6.447001214837655e-05,
+          0.09538909792900085,
+          0.0002376392512815073,
+          0.0001651441998546943
+        ]
+      },
+      "retry": {
+        "translation": "The singer sings a high note.",
+        "eos": true,
+        "scores": [
+          0.00014724132779520005,
+          0.034520432353019714,
+          0.000579236657358706,
+          5.028478699387051e-05
+        ]
+      },
+      "base": {
+        "translation": "The singer produced a high note.",
+        "eos": true,
+        "scores": [
+          6.447001214837655e-05,
+          0.09538909792900085,
+          0.0002376392512815073,
+          0.0001651441998546943
+        ]
+      },
+      "votes": [
+        [
+          0.5917972326278687,
+          0.0014669187366962433,
+          0.406735897064209
+        ],
+        [
+          0.982810378074646,
+          0.0013039736077189445,
+          0.015885649248957634
+        ],
+        [
+          0.9322763681411743,
+          0.00018968875519931316,
+          0.06753388047218323
+        ],
+        [
+          0.9980043768882751,
+          0.0002954539377242327,
+          0.001700220163911581
+        ],
+        [
+          0.9915254712104797,
+          0.0009041542070917785,
+          0.007570390123873949
+        ],
+        [
+          0.9977483153343201,
+          0.0005518390098586679,
+          0.0016997839557006955
+        ]
+      ]
+    }
+  ]
+}

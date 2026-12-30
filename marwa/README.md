@@ -1,5 +1,9 @@
 # Raag Marwa · Does Meera sing only Marwa?
 
+**[Changing scripts recovered all four remaining answers](recovery/README.md)**
+
+On 32 new sentences, the system selected five correct answers and withheld 27. [Inspect the decisions](recovery/decisions.csv) or read the [separate note on sunset, daily routines, vocal feedback and altitude](recovery/TIME.md).
+
 **[GPU follow-up · 14 abstentions fell to 4](RETRY.md)**
 
 The revised check kept both original choices and recovered ten more. All 12 agreed with the prepared readings. [Inspect each decision](decisions.csv), including the new tests where neither option fits. The original run is documented below.
