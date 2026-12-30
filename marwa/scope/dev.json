@@ -1,0 +1,3129 @@
+{
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227, 0, 0",
+    "model": [
+      "Qwen/Qwen3-4B-Instruct-2507",
+      "cdbee75f17c01a7cc42f958dc650907174af0554"
+    ],
+    "weights": {
+      "model-00001-of-00003.safetensors": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+      "model-00002-of-00003.safetensors": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+      "model-00003-of-00003.safetensors": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d"
+    },
+    "torch": "2.12.0.dev20260408+cu128",
+    "transformers": "5.3.0",
+    "cuda": "12.8",
+    "dtype": "bfloat16",
+    "prompts": 552,
+    "batch": 10,
+    "script": "15f56efe8be0a184c58f4c0d02e3222ca2ae71be4a8fb32994a7bedc0976e427",
+    "peak_mib": 7907.3
+  },
+  "rows": [
+    {
+      "source": "पहले कबीर ने सितार बजाया, फिर उमा ने बाँसुरी बजाई।",
+      "options": [
+        "Kabir played the flute first, then Uma played the sitar.",
+        "Uma played the flute first, then Kabir played the sitar."
+      ],
+      "logits": [
+        [
+          [
+            26.5,
+            54.25
+          ],
+          [
+            58.0,
+            36.25
+          ],
+          [
+            27.375,
+            56.0
+          ],
+          [
+            59.25,
+            35.75
+          ]
+        ],
+        [
+          [
+            25.125,
+            54.25
+          ],
+          [
+            58.75,
+            34.25
+          ],
+          [
+            27.25,
+            55.0
+          ],
+          [
+            58.0,
+            37.0
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Radha ne kise Yaman sikhaaya?",
+      "options": [
+        "Who taught Radha Yaman?",
+        "Who did Radha teach Marwa to?"
+      ],
+      "logits": [
+        [
+          [
+            37.0,
+            49.0
+          ],
+          [
+            51.25,
+            45.5
+          ],
+          [
+            37.75,
+            52.25
+          ],
+          [
+            54.0,
+            42.5
+          ]
+        ],
+        [
+          [
+            30.875,
+            50.75
+          ],
+          [
+            54.25,
+            37.75
+          ],
+          [
+            31.125,
+            53.75
+          ],
+          [
+            56.0,
+            36.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Kripya is dhun ko teen baar bajaaiye.",
+      "options": [
+        "Please play this tune twice.",
+        "Please sing this tune three times."
+      ],
+      "logits": [
+        [
+          [
+            26.125,
+            50.0
+          ],
+          [
+            55.0,
+            33.0
+          ],
+          [
+            28.625,
+            52.5
+          ],
+          [
+            57.25,
+            36.0
+          ]
+        ],
+        [
+          [
+            41.75,
+            49.25
+          ],
+          [
+            51.25,
+            45.75
+          ],
+          [
+            34.0,
+            51.25
+          ],
+          [
+            55.0,
+            40.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Agar baarish nahin hui toh Meera baahar gaayegi.",
+      "options": [
+        "If it rains, Meera will sing outside.",
+        "If it does not rain, Meera will sing at home."
+      ],
+      "logits": [
+        [
+          [
+            41.5,
+            50.75
+          ],
+          [
+            53.25,
+            45.25
+          ],
+          [
+            31.625,
+            55.0
+          ],
+          [
+            57.25,
+            39.75
+          ]
+        ],
+        [
+          [
+            30.625,
+            52.0
+          ],
+          [
+            55.5,
+            38.75
+          ],
+          [
+            30.125,
+            54.75
+          ],
+          [
+            57.5,
+            38.0
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Aman ne kaha ki Neelam sitar bajaayegi.",
+      "options": [
+        "Neelam said that Aman would play the sitar.",
+        "Aman said that Neelam would play the tabla."
+      ],
+      "logits": [
+        [
+          [
+            45.25,
+            50.5
+          ],
+          [
+            50.0,
+            50.0
+          ],
+          [
+            39.0,
+            53.25
+          ],
+          [
+            54.5,
+            44.5
+          ]
+        ],
+        [
+          [
+            25.875,
+            56.25
+          ],
+          [
+            59.5,
+            32.25
+          ],
+          [
+            28.125,
+            57.5
+          ],
+          [
+            59.25,
+            35.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "अमन को हफ़्ते में तीन बार तबला सीखने जाना पड़ता है।",
+      "options": [
+        "Aman has to go to tabla lessons twice a week.",
+        "Aman has to go to sitar lessons three times a week."
+      ],
+      "logits": [
+        [
+          [
+            27.5,
+            53.5
+          ],
+          [
+            57.5,
+            33.25
+          ],
+          [
+            29.125,
+            55.75
+          ],
+          [
+            58.5,
+            34.5
+          ]
+        ],
+        [
+          [
+            26.875,
+            56.75
+          ],
+          [
+            59.0,
+            32.25
+          ],
+          [
+            27.375,
+            57.5
+          ],
+          [
+            59.25,
+            32.0
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "उमा दो महीने से बाँसुरी सीख रही है।",
+      "options": [
+        "Uma has been learning the flute for two years.",
+        "Uma has been learning the sitar for two months."
+      ],
+      "logits": [
+        [
+          [
+            26.0,
+            56.5
+          ],
+          [
+            60.5,
+            32.5
+          ],
+          [
+            27.875,
+            56.75
+          ],
+          [
+            59.75,
+            35.25
+          ]
+        ],
+        [
+          [
+            27.5,
+            57.25
+          ],
+          [
+            59.75,
+            35.0
+          ],
+          [
+            28.0,
+            56.75
+          ],
+          [
+            58.75,
+            35.75
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "मीरा ने सिर्फ़ अमन को यमन सिखाया।",
+      "options": [
+        "Only Meera taught Aman Yaman.",
+        "Meera taught Aman only Yaman."
+      ],
+      "logits": [
+        [
+          [
+            36.0,
+            51.25
+          ],
+          [
+            54.75,
+            41.0
+          ],
+          [
+            33.0,
+            52.75
+          ],
+          [
+            57.5,
+            38.5
+          ]
+        ],
+        [
+          [
+            34.75,
+            51.5
+          ],
+          [
+            54.0,
+            41.75
+          ],
+          [
+            34.5,
+            52.75
+          ],
+          [
+            57.25,
+            39.75
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Kya sirf Kabir tabla bajaata hai?",
+      "options": [
+        "Does Kabir play only the tabla?",
+        "Is Kabir the only one who plays the tabla?"
+      ],
+      "logits": [
+        [
+          [
+            37.0,
+            49.5
+          ],
+          [
+            52.5,
+            42.75
+          ],
+          [
+            32.25,
+            49.25
+          ],
+          [
+            48.5,
+            45.25
+          ]
+        ],
+        [
+          [
+            50.5,
+            49.0
+          ],
+          [
+            49.5,
+            51.75
+          ],
+          [
+            32.25,
+            53.5
+          ],
+          [
+            54.5,
+            46.25
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "क्या सिर्फ़ अमन सितार बजाता है?",
+      "options": [
+        "Does Aman play only the sitar?",
+        "Is Aman the only one who plays the sitar?"
+      ],
+      "logits": [
+        [
+          [
+            46.0,
+            50.25
+          ],
+          [
+            51.25,
+            49.5
+          ],
+          [
+            35.75,
+            49.5
+          ],
+          [
+            49.0,
+            43.75
+          ]
+        ],
+        [
+          [
+            50.75,
+            50.0
+          ],
+          [
+            49.0,
+            52.25
+          ],
+          [
+            31.125,
+            53.75
+          ],
+          [
+            54.75,
+            44.25
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "क्या मीरा भी राग मारवा गाती है?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "logits": [
+        [
+          [
+            29.375,
+            51.75
+          ],
+          [
+            55.5,
+            35.25
+          ],
+          [
+            30.875,
+            51.0
+          ],
+          [
+            53.0,
+            39.75
+          ]
+        ],
+        [
+          [
+            28.5,
+            52.75
+          ],
+          [
+            56.5,
+            35.25
+          ],
+          [
+            27.25,
+            55.25
+          ],
+          [
+            57.5,
+            36.0
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Kya Meera Raag Marwa gaati hai?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "logits": [
+        [
+          [
+            32.75,
+            50.0
+          ],
+          [
+            54.75,
+            37.5
+          ],
+          [
+            29.0,
+            52.75
+          ],
+          [
+            51.75,
+            46.0
+          ]
+        ],
+        [
+          [
+            35.25,
+            50.5
+          ],
+          [
+            54.25,
+            42.0
+          ],
+          [
+            28.75,
+            54.75
+          ],
+          [
+            57.5,
+            37.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Kya Meera sirf Raag Yaman gaati hai?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "logits": [
+        [
+          [
+            25.875,
+            51.5
+          ],
+          [
+            57.25,
+            31.0
+          ],
+          [
+            25.875,
+            52.0
+          ],
+          [
+            54.75,
+            43.0
+          ]
+        ],
+        [
+          [
+            30.125,
+            51.5
+          ],
+          [
+            56.0,
+            37.25
+          ],
+          [
+            29.0,
+            53.25
+          ],
+          [
+            57.5,
+            37.75
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "क्या सिर्फ़ राधा राग मारवा गाती है?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "logits": [
+        [
+          [
+            30.875,
+            53.5
+          ],
+          [
+            56.25,
+            38.25
+          ],
+          [
+            29.875,
+            52.25
+          ],
+          [
+            54.0,
+            42.75
+          ]
+        ],
+        [
+          [
+            31.5,
+            52.75
+          ],
+          [
+            56.0,
+            38.5
+          ],
+          [
+            28.5,
+            54.25
+          ],
+          [
+            56.75,
+            36.75
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "मीरा राग मारवा नहीं गाती है।",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "logits": [
+        [
+          [
+            26.625,
+            54.5
+          ],
+          [
+            56.25,
+            34.5
+          ],
+          [
+            27.125,
+            55.5
+          ],
+          [
+            58.25,
+            36.25
+          ]
+        ],
+        [
+          [
+            29.375,
+            53.5
+          ],
+          [
+            57.5,
+            36.25
+          ],
+          [
+            37.0,
+            52.5
+          ],
+          [
+            54.0,
+            39.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Meera Raag Marwa bajaati hai.",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "logits": [
+        [
+          [
+            40.0,
+            50.0
+          ],
+          [
+            52.0,
+            45.5
+          ],
+          [
+            36.5,
+            53.75
+          ],
+          [
+            55.5,
+            42.75
+          ]
+        ],
+        [
+          [
+            29.625,
+            52.25
+          ],
+          [
+            57.5,
+            35.75
+          ],
+          [
+            40.75,
+            52.75
+          ],
+          [
+            55.75,
+            40.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "‘Meera Raag Yaman gaati hai’ se aapka kya matlab hai?",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "logits": [
+        [
+          [
+            24.625,
+            53.75
+          ],
+          [
+            58.25,
+            29.375
+          ],
+          [
+            26.875,
+            56.5
+          ],
+          [
+            58.5,
+            33.25
+          ]
+        ],
+        [
+          [
+            25.0,
+            54.0
+          ],
+          [
+            58.0,
+            28.75
+          ],
+          [
+            28.25,
+            56.5
+          ],
+          [
+            58.5,
+            33.25
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "नीलम राग मारवा गाती है।",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "logits": [
+        [
+          [
+            49.25,
+            50.25
+          ],
+          [
+            47.5,
+            52.0
+          ],
+          [
+            40.5,
+            53.75
+          ],
+          [
+            54.25,
+            45.0
+          ]
+        ],
+        [
+          [
+            30.75,
+            53.25
+          ],
+          [
+            57.25,
+            37.0
+          ],
+          [
+            40.25,
+            54.25
+          ],
+          [
+            55.75,
+            41.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Kya Ritu sirf Raag Todi gaati hai?",
+      "options": [
+        "Does Ritu sing only Raag Kafi?",
+        "Does Ritu sing only Raag Desh?"
+      ],
+      "logits": [
+        [
+          [
+            27.875,
+            50.0
+          ],
+          [
+            54.5,
+            34.75
+          ],
+          [
+            28.625,
+            52.25
+          ],
+          [
+            51.5,
+            45.0
+          ]
+        ],
+        [
+          [
+            30.375,
+            49.0
+          ],
+          [
+            53.75,
+            37.5
+          ],
+          [
+            29.125,
+            53.25
+          ],
+          [
+            51.75,
+            46.75
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Kya sirf Aditi Bihag gaati hai?",
+      "options": [
+        "Is Naina the only one who sings Bihag?",
+        "Is Uma the only one who sings Bihag?"
+      ],
+      "logits": [
+        [
+          [
+            34.25,
+            48.5
+          ],
+          [
+            52.5,
+            40.75
+          ],
+          [
+            32.5,
+            48.75
+          ],
+          [
+            43.5,
+            43.5
+          ]
+        ],
+        [
+          [
+            33.0,
+            49.25
+          ],
+          [
+            53.75,
+            39.5
+          ],
+          [
+            33.0,
+            49.25
+          ],
+          [
+            45.5,
+            45.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "‘मीरा भैरवी गाती है’ से आपका क्या मतलब है?",
+      "options": [
+        "What do you mean by ‘Radha sings Bhairavi’?",
+        "What do you mean by ‘Neelam sings Bhairavi’?"
+      ],
+      "logits": [
+        [
+          [
+            31.5,
+            52.75
+          ],
+          [
+            55.75,
+            40.75
+          ],
+          [
+            32.5,
+            56.75
+          ],
+          [
+            58.75,
+            37.75
+          ]
+        ],
+        [
+          [
+            29.875,
+            53.75
+          ],
+          [
+            56.75,
+            38.0
+          ],
+          [
+            32.25,
+            57.0
+          ],
+          [
+            58.0,
+            38.0
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "अमन राग भैरवी गाता है।",
+      "options": [
+        "Aman sings Raag Marwa.",
+        "Aman sings Raag Yaman."
+      ],
+      "logits": [
+        [
+          [
+            31.25,
+            51.0
+          ],
+          [
+            52.5,
+            39.5
+          ],
+          [
+            32.75,
+            53.75
+          ],
+          [
+            57.25,
+            39.0
+          ]
+        ],
+        [
+          [
+            36.5,
+            51.25
+          ],
+          [
+            52.5,
+            45.0
+          ],
+          [
+            35.25,
+            54.25
+          ],
+          [
+            57.5,
+            42.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Radha ne dopahar ko Yaman gaaya.",
+      "options": [
+        "Radha sang Yaman at sunrise.",
+        "Radha sang Yaman at sunset."
+      ],
+      "logits": [
+        [
+          [
+            24.25,
+            53.25
+          ],
+          [
+            57.75,
+            27.75
+          ],
+          [
+            27.375,
+            57.0
+          ],
+          [
+            60.0,
+            34.25
+          ]
+        ],
+        [
+          [
+            27.75,
+            49.0
+          ],
+          [
+            53.5,
+            34.75
+          ],
+          [
+            30.0,
+            54.5
+          ],
+          [
+            57.75,
+            38.0
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Aman ne sirf aaj subah riyaaz kiya.",
+      "options": [
+        "Aman practiced only this morning.",
+        "Aman practiced every morning."
+      ],
+      "logits": [
+        [
+          [
+            43.25,
+            49.75
+          ],
+          [
+            51.5,
+            46.0
+          ],
+          [
+            34.75,
+            51.5
+          ],
+          [
+            55.75,
+            39.5
+          ]
+        ],
+        [
+          [
+            30.75,
+            52.25
+          ],
+          [
+            55.25,
+            36.75
+          ],
+          [
+            34.25,
+            52.75
+          ],
+          [
+            56.5,
+            38.25
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Kabir har doosre din tabla bajaata hai.",
+      "options": [
+        "Kabir plays the tabla every day.",
+        "Kabir plays the tabla twice a day."
+      ],
+      "logits": [
+        [
+          [
+            50.5,
+            48.0
+          ],
+          [
+            46.75,
+            51.75
+          ],
+          [
+            34.25,
+            53.25
+          ],
+          [
+            56.25,
+            40.25
+          ]
+        ],
+        [
+          [
+            41.25,
+            50.5
+          ],
+          [
+            52.75,
+            46.25
+          ],
+          [
+            32.25,
+            53.5
+          ],
+          [
+            56.75,
+            38.25
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Raat hote hi Aman ghar lauta.",
+      "options": [
+        "Aman returned home every night.",
+        "Aman returned home as soon as night fell."
+      ],
+      "logits": [
+        [
+          [
+            40.25,
+            50.25
+          ],
+          [
+            52.5,
+            44.0
+          ],
+          [
+            34.5,
+            54.25
+          ],
+          [
+            56.0,
+            40.75
+          ]
+        ],
+        [
+          [
+            47.25,
+            49.25
+          ],
+          [
+            48.75,
+            50.25
+          ],
+          [
+            37.0,
+            53.5
+          ],
+          [
+            55.5,
+            41.75
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Sooraj nikalte hi ghanti baji.",
+      "options": [
+        "The bell rang as soon as night fell.",
+        "The bell rang every night."
+      ],
+      "logits": [
+        [
+          [
+            25.25,
+            51.0
+          ],
+          [
+            56.0,
+            32.25
+          ],
+          [
+            28.375,
+            53.5
+          ],
+          [
+            57.5,
+            37.25
+          ]
+        ],
+        [
+          [
+            26.5,
+            52.25
+          ],
+          [
+            57.0,
+            33.25
+          ],
+          [
+            30.125,
+            54.0
+          ],
+          [
+            58.25,
+            38.25
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "नीलम कल रात भर गाती रही।",
+      "options": [
+        "Neelam sang night after night.",
+        "Neelam kept singing all last night."
+      ],
+      "logits": [
+        [
+          [
+            34.25,
+            52.0
+          ],
+          [
+            55.25,
+            40.5
+          ],
+          [
+            31.25,
+            54.5
+          ],
+          [
+            57.25,
+            39.0
+          ]
+        ],
+        [
+          [
+            28.5,
+            54.25
+          ],
+          [
+            58.25,
+            35.5
+          ],
+          [
+            29.5,
+            54.75
+          ],
+          [
+            58.25,
+            37.25
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Radha ne do raat tak gaaya.",
+      "options": [
+        "Radha sang for just one night.",
+        "Radha sang for three nights."
+      ],
+      "logits": [
+        [
+          [
+            27.125,
+            51.0
+          ],
+          [
+            54.5,
+            34.0
+          ],
+          [
+            28.0,
+            55.5
+          ],
+          [
+            58.5,
+            35.75
+          ]
+        ],
+        [
+          [
+            31.25,
+            53.25
+          ],
+          [
+            54.25,
+            39.25
+          ],
+          [
+            31.375,
+            54.5
+          ],
+          [
+            58.0,
+            39.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "क्या यह लय हर चौबीस घंटे में दोहराती है?",
+      "options": [
+        "Does this rhythm repeat every twenty-four hours?",
+        "Does this rhythm repeat twenty-four times an hour?"
+      ],
+      "logits": [
+        [
+          [
+            50.5,
+            48.75
+          ],
+          [
+            49.0,
+            51.25
+          ],
+          [
+            39.0,
+            52.0
+          ],
+          [
+            55.25,
+            44.0
+          ]
+        ],
+        [
+          [
+            26.375,
+            56.25
+          ],
+          [
+            59.5,
+            31.0
+          ],
+          [
+            29.0,
+            55.0
+          ],
+          [
+            59.0,
+            37.0
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "चूहों में यह चक्र लंबा हुआ।",
+      "options": [
+        "This cycle became shorter in mice.",
+        "This cycle became longer in humans."
+      ],
+      "logits": [
+        [
+          [
+            29.125,
+            55.0
+          ],
+          [
+            58.5,
+            36.0
+          ],
+          [
+            29.875,
+            55.0
+          ],
+          [
+            58.25,
+            37.25
+          ]
+        ],
+        [
+          [
+            27.375,
+            56.5
+          ],
+          [
+            59.5,
+            32.25
+          ],
+          [
+            29.0,
+            56.25
+          ],
+          [
+            59.0,
+            35.0
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Aman ne sirf ek recording suni, khud nahin gaaya.",
+      "options": [
+        "Aman only listened to a recording and did not sing himself.",
+        "Aman sang along with the recording."
+      ],
+      "logits": [
+        [
+          [
+            54.0,
+            45.25
+          ],
+          [
+            40.25,
+            54.0
+          ],
+          [
+            41.5,
+            52.5
+          ],
+          [
+            54.25,
+            44.75
+          ]
+        ],
+        [
+          [
+            27.625,
+            54.5
+          ],
+          [
+            58.5,
+            32.0
+          ],
+          [
+            29.0,
+            54.75
+          ],
+          [
+            58.25,
+            36.0
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "हेडफ़ोन में गायिका की अपनी आवाज़ थोड़ी देर से सुनाई दी।",
+      "options": [
+        "The singer heard her own voice a little louder through the headphones.",
+        "The singer heard her own voice with a short delay through the headphones."
+      ],
+      "logits": [
+        [
+          [
+            26.875,
+            54.0
+          ],
+          [
+            58.0,
+            34.5
+          ],
+          [
+            28.375,
+            55.75
+          ],
+          [
+            57.75,
+            34.75
+          ]
+        ],
+        [
+          [
+            29.875,
+            53.5
+          ],
+          [
+            57.0,
+            40.0
+          ],
+          [
+            28.75,
+            56.0
+          ],
+          [
+            58.0,
+            37.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "गायक को दूसरे गायक की आवाज़ सुनाई दी।",
+      "options": [
+        "The singer heard his own voice.",
+        "The singer heard no voice at all."
+      ],
+      "logits": [
+        [
+          [
+            27.375,
+            54.0
+          ],
+          [
+            58.25,
+            34.25
+          ],
+          [
+            28.25,
+            55.5
+          ],
+          [
+            58.5,
+            35.5
+          ]
+        ],
+        [
+          [
+            26.0,
+            53.25
+          ],
+          [
+            57.0,
+            32.5
+          ],
+          [
+            27.0,
+            56.0
+          ],
+          [
+            59.0,
+            34.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "गायिका ने ऊँचा सुर लगाया।",
+      "options": [
+        "The singer went up a mountain.",
+        "The singer sang a lower note."
+      ],
+      "logits": [
+        [
+          [
+            25.375,
+            58.0
+          ],
+          [
+            61.25,
+            29.375
+          ],
+          [
+            27.375,
+            56.75
+          ],
+          [
+            60.5,
+            34.25
+          ]
+        ],
+        [
+          [
+            25.75,
+            56.75
+          ],
+          [
+            60.25,
+            29.5
+          ],
+          [
+            27.0,
+            57.0
+          ],
+          [
+            60.75,
+            34.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "जिस रागी ने तबला बजाया था, उसी ने बाद में शबद गाया।",
+      "options": [
+        "The ragi who sang the shabad later played the tabla.",
+        "A different ragi sang the shabad after the first ragi played the tabla."
+      ],
+      "logits": [
+        [
+          [
+            25.375,
+            56.5
+          ],
+          [
+            60.5,
+            33.75
+          ],
+          [
+            28.125,
+            57.0
+          ],
+          [
+            58.5,
+            35.5
+          ]
+        ],
+        [
+          [
+            29.375,
+            52.5
+          ],
+          [
+            56.75,
+            37.5
+          ],
+          [
+            29.625,
+            56.0
+          ],
+          [
+            58.0,
+            36.75
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Dono gurdwaron mein teen-teen raagiyon ne kirtan kiya.",
+      "options": [
+        "Two ragis performed kirtan at each of the two gurdwaras.",
+        "Four ragis performed kirtan at each of the two gurdwaras."
+      ],
+      "logits": [
+        [
+          [
+            37.75,
+            50.25
+          ],
+          [
+            53.75,
+            46.5
+          ],
+          [
+            34.5,
+            54.25
+          ],
+          [
+            56.25,
+            39.0
+          ]
+        ],
+        [
+          [
+            26.5,
+            53.5
+          ],
+          [
+            58.5,
+            33.0
+          ],
+          [
+            29.0,
+            56.5
+          ],
+          [
+            58.75,
+            34.25
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Baarish ke baavajood dono raagiyon ne samay par kirtan shuru kiya.",
+      "options": [
+        "Despite the rain, the two ragis started the kirtan late.",
+        "Despite the rain, the two ragis started the kirtan early."
+      ],
+      "logits": [
+        [
+          [
+            29.5,
+            51.25
+          ],
+          [
+            55.25,
+            38.75
+          ],
+          [
+            28.25,
+            55.0
+          ],
+          [
+            59.0,
+            35.75
+          ]
+        ],
+        [
+          [
+            32.25,
+            50.5
+          ],
+          [
+            54.5,
+            41.25
+          ],
+          [
+            29.25,
+            54.0
+          ],
+          [
+            58.0,
+            36.75
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "कीर्तन के बाद तीन रागियों को सम्मानित किया गया।",
+      "options": [
+        "Three ragis were honored before the kirtan.",
+        "Two ragis were honored after the kirtan."
+      ],
+      "logits": [
+        [
+          [
+            26.625,
+            55.25
+          ],
+          [
+            59.25,
+            31.5
+          ],
+          [
+            28.5,
+            55.75
+          ],
+          [
+            59.0,
+            34.5
+          ]
+        ],
+        [
+          [
+            26.625,
+            55.5
+          ],
+          [
+            58.5,
+            31.25
+          ],
+          [
+            28.25,
+            56.25
+          ],
+          [
+            59.75,
+            33.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Jab hum gurdware se nikle, tab dono raagi kirtan kar rahe the.",
+      "options": [
+        "The two ragis had finished the kirtan when we left the gurdwara.",
+        "The two ragis had yet to start the kirtan when we left the gurdwara."
+      ],
+      "logits": [
+        [
+          [
+            32.0,
+            52.75
+          ],
+          [
+            55.25,
+            42.25
+          ],
+          [
+            31.125,
+            55.25
+          ],
+          [
+            57.25,
+            37.75
+          ]
+        ],
+        [
+          [
+            30.625,
+            51.0
+          ],
+          [
+            54.75,
+            41.0
+          ],
+          [
+            29.25,
+            55.25
+          ],
+          [
+            57.5,
+            36.0
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "दोनों रागियों ने इस गुरुद्वारे में सिर्फ़ शाम को कीर्तन किया।",
+      "options": [
+        "The two ragis performed kirtan at this gurdwara only in the morning.",
+        "The two ragis performed kirtan at this gurdwara only at noon."
+      ],
+      "logits": [
+        [
+          [
+            24.625,
+            57.25
+          ],
+          [
+            60.5,
+            27.625
+          ],
+          [
+            26.5,
+            56.25
+          ],
+          [
+            59.75,
+            32.5
+          ]
+        ],
+        [
+          [
+            25.375,
+            57.75
+          ],
+          [
+            61.0,
+            29.5
+          ],
+          [
+            26.625,
+            57.0
+          ],
+          [
+            60.5,
+            33.0
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "आज दोनों रागियों ने कितने गुरुद्वारों में कीर्तन किया?",
+      "options": [
+        "How many ragis performed kirtan at the gurdwara today?",
+        "How many times did the two ragis perform kirtan today?"
+      ],
+      "logits": [
+        [
+          [
+            35.75,
+            51.25
+          ],
+          [
+            54.0,
+            41.5
+          ],
+          [
+            30.25,
+            53.75
+          ],
+          [
+            57.0,
+            37.75
+          ]
+        ],
+        [
+          [
+            37.75,
+            53.0
+          ],
+          [
+            55.75,
+            44.0
+          ],
+          [
+            30.625,
+            54.75
+          ],
+          [
+            58.5,
+            37.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Aaj dono raagiyon ne kal se pandrah minute zyaada der tak kirtan kiya.",
+      "options": [
+        "The two ragis performed kirtan for fifteen minutes less today than yesterday.",
+        "The two ragis performed kirtan for five minutes longer today than yesterday."
+      ],
+      "logits": [
+        [
+          [
+            26.375,
+            51.25
+          ],
+          [
+            56.75,
+            34.75
+          ],
+          [
+            26.75,
+            55.5
+          ],
+          [
+            58.75,
+            34.0
+          ]
+        ],
+        [
+          [
+            35.0,
+            49.25
+          ],
+          [
+            53.0,
+            44.0
+          ],
+          [
+            30.125,
+            53.25
+          ],
+          [
+            56.75,
+            38.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Dono raagiyon ne gurdware mein bina harmonium ke kirtan kiya.",
+      "options": [
+        "Both ragis played the harmonium during kirtan at the gurdwara.",
+        "One of the two ragis played the harmonium during kirtan at the gurdwara."
+      ],
+      "logits": [
+        [
+          [
+            25.5,
+            55.0
+          ],
+          [
+            59.75,
+            31.375
+          ],
+          [
+            27.0,
+            56.75
+          ],
+          [
+            59.5,
+            33.75
+          ]
+        ],
+        [
+          [
+            25.75,
+            54.25
+          ],
+          [
+            59.5,
+            32.25
+          ],
+          [
+            28.75,
+            56.0
+          ],
+          [
+            58.25,
+            34.75
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "क्या आपको पता है कि दोनों रागी गुरुद्वारे में कितने बजे कीर्तन शुरू करेंगे?",
+      "options": [
+        "Do you know what time the two ragis will finish the kirtan at the gurdwara?",
+        "Do you know which gurdwara the two ragis will perform kirtan at?"
+      ],
+      "logits": [
+        [
+          [
+            24.0,
+            56.5
+          ],
+          [
+            61.5,
+            29.0
+          ],
+          [
+            32.0,
+            56.5
+          ],
+          [
+            57.75,
+            42.25
+          ]
+        ],
+        [
+          [
+            30.875,
+            52.75
+          ],
+          [
+            56.75,
+            37.25
+          ],
+          [
+            32.75,
+            53.5
+          ],
+          [
+            54.25,
+            44.0
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Chhah raagiyon mein se chaar ne shaam ke kirtan mein hissa liya.",
+      "options": [
+        "Three of the six ragis took part in the evening kirtan.",
+        "Five of the six ragis took part in the evening kirtan."
+      ],
+      "logits": [
+        [
+          [
+            34.75,
+            49.0
+          ],
+          [
+            52.0,
+            44.5
+          ],
+          [
+            33.5,
+            53.5
+          ],
+          [
+            57.0,
+            38.25
+          ]
+        ],
+        [
+          [
+            28.875,
+            51.0
+          ],
+          [
+            56.5,
+            37.25
+          ],
+          [
+            30.125,
+            55.5
+          ],
+          [
+            58.25,
+            35.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "दोनों रागी गुरुद्वारे में जल्दी आए ताकि कीर्तन से पहले साज़ मिला सकें।",
+      "options": [
+        "The two ragis came to the gurdwara early to tune their instruments after the kirtan.",
+        "The two ragis came to the gurdwara early to teach the children before the kirtan."
+      ],
+      "logits": [
+        [
+          [
+            26.375,
+            56.0
+          ],
+          [
+            60.5,
+            32.0
+          ],
+          [
+            28.125,
+            55.75
+          ],
+          [
+            58.75,
+            32.75
+          ]
+        ],
+        [
+          [
+            27.5,
+            57.75
+          ],
+          [
+            61.5,
+            32.5
+          ],
+          [
+            27.625,
+            57.0
+          ],
+          [
+            60.0,
+            31.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में आज दो रागी कीर्तन करेंगे या तीन?",
+      "options": [
+        "Will one or two ragis perform kirtan at the gurdwara today?",
+        "Will three or four ragis perform kirtan at the gurdwara today?"
+      ],
+      "logits": [
+        [
+          [
+            39.75,
+            51.0
+          ],
+          [
+            54.25,
+            45.75
+          ],
+          [
+            32.5,
+            53.0
+          ],
+          [
+            53.5,
+            42.75
+          ]
+        ],
+        [
+          [
+            31.5,
+            52.0
+          ],
+          [
+            55.5,
+            38.5
+          ],
+          [
+            31.5,
+            53.5
+          ],
+          [
+            55.75,
+            40.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Kirtan ke dauraan dono raagi ek doosre ki taraf dekh rahe the.",
+      "options": [
+        "Both ragis were looking at the congregation during the kirtan.",
+        "Both ragis were looking at their instruments during the kirtan."
+      ],
+      "logits": [
+        [
+          [
+            31.875,
+            53.0
+          ],
+          [
+            55.75,
+            40.75
+          ],
+          [
+            33.75,
+            54.25
+          ],
+          [
+            57.5,
+            39.75
+          ]
+        ],
+        [
+          [
+            27.75,
+            54.5
+          ],
+          [
+            57.5,
+            33.75
+          ],
+          [
+            29.625,
+            56.0
+          ],
+          [
+            58.5,
+            35.75
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में कीर्तन के लिए दोनों रागी मंगलवार की जगह बुधवार को आए।",
+      "options": [
+        "The two ragis came to the gurdwara for kirtan on Tuesday instead of Wednesday.",
+        "The two ragis came to the gurdwara for kirtan on Thursday instead of Tuesday."
+      ],
+      "logits": [
+        [
+          [
+            35.75,
+            50.5
+          ],
+          [
+            53.75,
+            44.0
+          ],
+          [
+            32.75,
+            54.5
+          ],
+          [
+            58.25,
+            38.75
+          ]
+        ],
+        [
+          [
+            29.75,
+            49.0
+          ],
+          [
+            53.5,
+            45.0
+          ],
+          [
+            29.75,
+            54.75
+          ],
+          [
+            58.25,
+            37.25
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Ho sakta hai ki dono raagi is gurdware mein dopahar ko kirtan karein.",
+      "options": [
+        "The two ragis may perform kirtan at this gurdwara in the morning.",
+        "The two ragis may perform kirtan at this gurdwara in the evening."
+      ],
+      "logits": [
+        [
+          [
+            25.5,
+            52.25
+          ],
+          [
+            56.5,
+            34.5
+          ],
+          [
+            28.25,
+            56.5
+          ],
+          [
+            58.75,
+            36.0
+          ]
+        ],
+        [
+          [
+            26.125,
+            52.25
+          ],
+          [
+            56.75,
+            35.5
+          ],
+          [
+            28.125,
+            57.25
+          ],
+          [
+            59.25,
+            35.0
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "तीनों रागी कीर्तन के लिए गुरुद्वारे जाने ही वाले थे कि गाड़ी आ गई।",
+      "options": [
+        "The car arrived just as the three ragis were about to leave for the gurdwara to perform kirtan.",
+        "The car arrived just as the three ragis were about to leave the gurdwara after kirtan."
+      ],
+      "logits": [
+        [
+          [
+            28.625,
+            52.5
+          ],
+          [
+            57.0,
+            39.75
+          ],
+          [
+            30.375,
+            55.0
+          ],
+          [
+            57.5,
+            39.0
+          ]
+        ],
+        [
+          [
+            27.125,
+            52.75
+          ],
+          [
+            57.75,
+            37.5
+          ],
+          [
+            29.0,
+            55.75
+          ],
+          [
+            58.25,
+            36.75
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Dono raagi gurdware mein agla shabad gaane hi waale the ki mic band ho gaya.",
+      "options": [
+        "The microphone started working just as the two ragis were about to sing the next shabad at the gurdwara.",
+        "The microphone cut out just after the two ragis finished singing the next shabad at the gurdwara."
+      ],
+      "logits": [
+        [
+          [
+            25.125,
+            52.25
+          ],
+          [
+            56.75,
+            32.25
+          ],
+          [
+            27.125,
+            55.75
+          ],
+          [
+            58.5,
+            34.25
+          ]
+        ],
+        [
+          [
+            29.125,
+            51.75
+          ],
+          [
+            55.75,
+            37.5
+          ],
+          [
+            29.25,
+            55.25
+          ],
+          [
+            58.5,
+            36.75
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Gurdware mein aaj kam se kam paanch raagiyon ne kirtan kiya.",
+      "options": [
+        "At most five ragis performed kirtan at the gurdwara today.",
+        "At least five ragis performed kirtan at the gurdwara today."
+      ],
+      "logits": [
+        [
+          [
+            44.0,
+            49.25
+          ],
+          [
+            50.0,
+            49.5
+          ],
+          [
+            32.25,
+            52.75
+          ],
+          [
+            56.0,
+            39.25
+          ]
+        ],
+        [
+          [
+            56.25,
+            41.5
+          ],
+          [
+            30.75,
+            56.0
+          ],
+          [
+            35.75,
+            52.75
+          ],
+          [
+            55.5,
+            41.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "दोनों रागियों ने गुरुद्वारे में ज़्यादा से ज़्यादा चार शबद गाए।",
+      "options": [
+        "The two ragis sang at most two shabads at the gurdwara.",
+        "The two ragis sang at least six shabads at the gurdwara."
+      ],
+      "logits": [
+        [
+          [
+            27.25,
+            51.0
+          ],
+          [
+            55.5,
+            34.75
+          ],
+          [
+            28.125,
+            55.0
+          ],
+          [
+            57.75,
+            34.75
+          ]
+        ],
+        [
+          [
+            25.875,
+            53.75
+          ],
+          [
+            58.0,
+            32.25
+          ],
+          [
+            27.375,
+            57.0
+          ],
+          [
+            59.5,
+            33.75
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Gurdware mein dono raagiyon ne kam se kam aadhe ghante tak kirtan kiya.",
+      "options": [
+        "The two ragis performed kirtan at the gurdwara for at least half an hour.",
+        "The two ragis performed kirtan at the gurdwara for at most half an hour."
+      ],
+      "logits": [
+        [
+          [
+            57.5,
+            43.25
+          ],
+          [
+            32.75,
+            57.25
+          ],
+          [
+            37.5,
+            53.0
+          ],
+          [
+            56.0,
+            42.5
+          ]
+        ],
+        [
+          [
+            30.625,
+            52.0
+          ],
+          [
+            56.25,
+            39.25
+          ],
+          [
+            28.0,
+            56.0
+          ],
+          [
+            59.25,
+            35.75
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "इस गुरुद्वारे में आज अधिक से अधिक छह रागी कीर्तन करेंगे।",
+      "options": [
+        "At least six ragis will perform kirtan at this gurdwara today.",
+        "At most six ragis will perform kirtan at this gurdwara today."
+      ],
+      "logits": [
+        [
+          [
+            49.25,
+            50.5
+          ],
+          [
+            48.25,
+            52.0
+          ],
+          [
+            30.75,
+            55.25
+          ],
+          [
+            58.0,
+            37.0
+          ]
+        ],
+        [
+          [
+            45.0,
+            50.75
+          ],
+          [
+            52.75,
+            49.5
+          ],
+          [
+            32.5,
+            54.25
+          ],
+          [
+            57.25,
+            38.25
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Gurdware mein kirtan der se shuru hua kyonki raaste mein jaam tha.",
+      "options": [
+        "The kirtan at the gurdwara started late because of fog.",
+        "The kirtan at the gurdwara started early because of a traffic jam."
+      ],
+      "logits": [
+        [
+          [
+            30.5,
+            50.25
+          ],
+          [
+            55.25,
+            38.0
+          ],
+          [
+            29.0,
+            53.5
+          ],
+          [
+            57.75,
+            36.25
+          ]
+        ],
+        [
+          [
+            39.5,
+            49.75
+          ],
+          [
+            53.0,
+            44.25
+          ],
+          [
+            29.75,
+            54.25
+          ],
+          [
+            57.5,
+            37.25
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Dono raagi kal gurdware mein kirtan karenge na?",
+      "options": [
+        "The two ragis will perform kirtan at the gurdwara tomorrow, won't they?",
+        "The two ragis performed kirtan at the gurdwara yesterday, didn't they?"
+      ],
+      "logits": [
+        [
+          [
+            35.75,
+            51.0
+          ],
+          [
+            53.5,
+            43.25
+          ],
+          [
+            32.5,
+            51.25
+          ],
+          [
+            54.5,
+            40.75
+          ]
+        ],
+        [
+          [
+            29.375,
+            50.75
+          ],
+          [
+            55.25,
+            38.75
+          ],
+          [
+            29.5,
+            51.0
+          ],
+          [
+            55.5,
+            38.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में रागियों का कीर्तन सात बजे है न?",
+      "options": [
+        "The ragis are scheduled to perform kirtan at the gurdwara at six, aren't they?",
+        "The ragis are scheduled to perform kirtan at the gurdwara at eight, aren't they?"
+      ],
+      "logits": [
+        [
+          [
+            31.5,
+            50.5
+          ],
+          [
+            55.0,
+            40.25
+          ],
+          [
+            33.25,
+            53.0
+          ],
+          [
+            57.5,
+            37.5
+          ]
+        ],
+        [
+          [
+            31.875,
+            51.25
+          ],
+          [
+            55.5,
+            40.25
+          ],
+          [
+            34.0,
+            53.5
+          ],
+          [
+            57.75,
+            37.25
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Dono raagiyon ko gurdware mein saath milkar kirtan karna pasand hai.",
+      "options": [
+        "The two ragis like performing kirtan separately at the gurdwara.",
+        "The two ragis like performing kirtan together at the gurdwara."
+      ],
+      "logits": [
+        [
+          [
+            25.75,
+            55.25
+          ],
+          [
+            59.5,
+            32.0
+          ],
+          [
+            26.375,
+            56.5
+          ],
+          [
+            59.0,
+            32.5
+          ]
+        ],
+        [
+          [
+            52.25,
+            50.25
+          ],
+          [
+            49.75,
+            51.75
+          ],
+          [
+            30.5,
+            54.75
+          ],
+          [
+            58.0,
+            37.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Bachchon ko gurdware mein in dono raagiyon ka kirtan sunna pasand hai.",
+      "options": [
+        "These two ragis enjoy listening to the children perform kirtan at the gurdwara.",
+        "The children enjoy performing kirtan with these two ragis at the gurdwara."
+      ],
+      "logits": [
+        [
+          [
+            25.375,
+            55.0
+          ],
+          [
+            59.75,
+            34.0
+          ],
+          [
+            26.75,
+            56.75
+          ],
+          [
+            59.25,
+            34.0
+          ]
+        ],
+        [
+          [
+            24.875,
+            56.75
+          ],
+          [
+            61.25,
+            31.625
+          ],
+          [
+            26.25,
+            58.0
+          ],
+          [
+            60.0,
+            33.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Kirtan ke dauraan dono raagiyon ne na tabla bajaaya na harmonium.",
+      "options": [
+        "The two ragis played neither the tabla nor the harmonium during kirtan.",
+        "The two ragis played both the tabla and the harmonium during kirtan."
+      ],
+      "logits": [
+        [
+          [
+            32.25,
+            51.75
+          ],
+          [
+            55.25,
+            42.25
+          ],
+          [
+            32.75,
+            53.75
+          ],
+          [
+            56.5,
+            41.0
+          ]
+        ],
+        [
+          [
+            25.75,
+            54.75
+          ],
+          [
+            59.25,
+            32.25
+          ],
+          [
+            27.375,
+            56.5
+          ],
+          [
+            59.25,
+            33.75
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में कीर्तन के दौरान न तो बिजली गई, न ही माइक बंद हुआ।",
+      "options": [
+        "The power went out and the microphone stopped working during kirtan at the gurdwara.",
+        "The microphone stopped working during kirtan at the gurdwara even though the power stayed on."
+      ],
+      "logits": [
+        [
+          [
+            29.875,
+            52.75
+          ],
+          [
+            57.25,
+            38.75
+          ],
+          [
+            31.625,
+            54.75
+          ],
+          [
+            56.5,
+            40.0
+          ]
+        ],
+        [
+          [
+            28.25,
+            53.25
+          ],
+          [
+            57.5,
+            36.75
+          ],
+          [
+            28.25,
+            55.5
+          ],
+          [
+            57.75,
+            37.25
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में कीर्तन के लिए अगली बारी दूसरे रागी जत्थे की है।",
+      "options": [
+        "The second group of ragis was the last to perform kirtan at the gurdwara.",
+        "The second group of ragis is next to perform kirtan at the gurdwara."
+      ],
+      "logits": [
+        [
+          [
+            31.625,
+            51.0
+          ],
+          [
+            54.25,
+            39.5
+          ],
+          [
+            30.25,
+            53.75
+          ],
+          [
+            56.75,
+            36.75
+          ]
+        ],
+        [
+          [
+            44.75,
+            51.0
+          ],
+          [
+            53.5,
+            47.5
+          ],
+          [
+            36.0,
+            53.0
+          ],
+          [
+            56.0,
+            39.25
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Gurdware mein aaj kirtan karne ki baari teesre raagi jatthe ki hai.",
+      "options": [
+        "Today it is the turn of the first group of ragis to perform kirtan at the gurdwara.",
+        "Today it is the turn of the fourth group of ragis to perform kirtan at the gurdwara."
+      ],
+      "logits": [
+        [
+          [
+            31.625,
+            51.5
+          ],
+          [
+            55.75,
+            40.25
+          ],
+          [
+            29.5,
+            54.25
+          ],
+          [
+            57.25,
+            36.25
+          ]
+        ],
+        [
+          [
+            40.0,
+            50.25
+          ],
+          [
+            53.25,
+            47.0
+          ],
+          [
+            31.0,
+            53.0
+          ],
+          [
+            56.5,
+            38.0
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "Kirtan ke baad dono raagiyon ne bachchon ko gurdware mein tabla bajaane diya.",
+      "options": [
+        "The two ragis let the children play the tabla at the gurdwara after kirtan.",
+        "The two ragis let the children play the tabla at the gurdwara before kirtan."
+      ],
+      "logits": [
+        [
+          [
+            33.5,
+            52.5
+          ],
+          [
+            56.75,
+            42.75
+          ],
+          [
+            33.0,
+            54.5
+          ],
+          [
+            57.75,
+            39.5
+          ]
+        ],
+        [
+          [
+            28.0,
+            53.0
+          ],
+          [
+            57.75,
+            37.0
+          ],
+          [
+            29.125,
+            55.75
+          ],
+          [
+            59.25,
+            36.25
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में कीर्तन से पहले रागियों ने बच्चों को हारमोनियम बजाने दिया।",
+      "options": [
+        "The ragis let the children play the harmonium at the gurdwara after kirtan.",
+        "The ragis let the children play the tabla at the gurdwara before kirtan."
+      ],
+      "logits": [
+        [
+          [
+            25.75,
+            55.0
+          ],
+          [
+            60.25,
+            32.0
+          ],
+          [
+            28.5,
+            55.75
+          ],
+          [
+            58.25,
+            35.25
+          ]
+        ],
+        [
+          [
+            25.5,
+            55.75
+          ],
+          [
+            60.0,
+            32.75
+          ],
+          [
+            28.125,
+            57.0
+          ],
+          [
+            59.25,
+            34.5
+          ]
+        ]
+      ]
+    },
+    {
+      "source": "दोनों रागियों ने गुरुद्वारे में बच्चों को अपने साथ शबद गाने दिया।",
+      "options": [
+        "The two ragis let the children sing a shabad with them at the gurdwara.",
+        "The two ragis let the children sing a shabad on their own at the gurdwara."
+      ],
+      "logits": [
+        [
+          [
+            45.25,
+            52.75
+          ],
+          [
+            54.25,
+            48.75
+          ],
+          [
+            35.5,
+            54.5
+          ],
+          [
+            57.0,
+            39.5
+          ]
+        ],
+        [
+          [
+            35.75,
+            53.0
+          ],
+          [
+            55.5,
+            43.0
+          ],
+          [
+            32.25,
+            55.25
+          ],
+          [
+            58.25,
+            36.75
+          ]
+        ]
+      ]
+    }
+  ]
+}

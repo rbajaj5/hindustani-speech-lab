@@ -1,0 +1,2250 @@
+{
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227, 0, 0",
+    "models": {
+      "Qwen3-4B-Instruct-2507": [
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "cdbee75f17c01a7cc42f958dc650907174af0554"
+      ],
+      "nli-deberta-v3-base": [
+        "cross-encoder/nli-deberta-v3-base",
+        "6c749ce3425cd33b46d187e45b92bbf96ee12ec7"
+      ]
+    },
+    "weights": {
+      "model-00001-of-00003.safetensors": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+      "model-00002-of-00003.safetensors": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+      "model-00003-of-00003.safetensors": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d",
+      "model.safetensors": "d8148c6d49e0a7925134294c56326c71fe0ab1dc390e37355e00c7efbb488afa"
+    },
+    "files": {
+      "inference.py": "2d8e4af54f7bcd13780418e0ae9f46bd6537fc0a30422a2d45a1705d842eed56",
+      "replay.py": "1bbcd483f974e24c6950d00fb707afc9d5d5271ef100cc407cd6d4ed0bad1d58",
+      "marwa/anchors.py": "c98f51c84420da59dd5b68ea580cb270aa2509b3b10add287d576a0225dea0fc",
+      "marwa/retry.py": "9dbae9aeca3d529c740d7e8ea81d9812b7260d9dd4b5634b37c8466b509a5b65",
+      "marwa/recovery/policy.py": "9c6f0fea8c7f2439adec2cbf2b08dbf76d337e597f1835c96c8cf7b859844298",
+      "marwa/recovery/run.py": "5db9d98714eae2049e8ba8030c394a0771d2ee63ae182c5db0b81a1f14c533ed",
+      "marwa/recovery/unseen.json": "f20afba25730c6a8da2c684b672aed1f71eccb0aa5f930ec481454a7734b00d8"
+    },
+    "torch": "2.12.0.dev20260408+cu128",
+    "cuda": "12.8",
+    "transformers": "5.3.0",
+    "batch": 6,
+    "peak_mib": [
+      8321.8,
+      780.1
+    ],
+    "fresh_generations": 96,
+    "menus": 192
+  },
+  "rows": [
+    {
+      "source": "Jab tak hum gurdware pahunche, dono raagi kirtan shuru kar chuke the.",
+      "options": [
+        "By the time we reached the gurdwara, the two ragis had already started the kirtan.",
+        "When we reached the gurdwara, the two ragis had yet to start the kirtan."
+      ],
+      "retry": {
+        "translation": "As long as we reach Gurdwara, both raags start singing.",
+        "eos": true,
+        "scores": [
+          0.9381760358810425,
+          0.9831098318099976,
+          0.00013367384963203222,
+          0.0008377697668038309
+        ]
+      },
+      "free": {
+        "translation": "As long as we reached Gurdwara, both the raga kirtans had already started.",
+        "eos": true,
+        "scores": [
+          0.9986037611961365,
+          0.9984856247901917,
+          0.0001015995949273929,
+          0.00029978490783832967
+        ]
+      },
+      "base": {
+        "translation": "As long as we reached the gurdwara, both the raags' kirtan had already started.",
+        "eos": true,
+        "scores": [
+          0.9984796643257141,
+          0.9983727931976318,
+          4.936525147059001e-05,
+          0.00024692947044968605
+        ]
+      },
+      "votes": [
+        [
+          0.9980654120445251,
+          7.874062248447444e-06,
+          0.0019267195602878928
+        ],
+        [
+          0.9993647933006287,
+          8.93409742275253e-06,
+          0.0006263285758905113
+        ],
+        [
+          0.007445478346198797,
+          0.860580325126648,
+          0.1319742649793625
+        ],
+        [
+          0.001926728175021708,
+          3.2824123081809375e-06,
+          0.9980699419975281
+        ],
+        [
+          0.012149474583566189,
+          0.9651523232460022,
+          0.022698208689689636
+        ],
+        [
+          0.0003799815312959254,
+          7.88626402936643e-06,
+          0.9996121525764465
+        ]
+      ]
+    },
+    {
+      "source": "जब तक हम गुरुद्वारे पहुँचे, दोनों रागी कीर्तन समाप्त कर चुके थे।",
+      "options": [
+        "The two ragis were still performing kirtan when we reached the gurdwara.",
+        "By the time we reached the gurdwara, the two ragis had already finished the kirtan."
+      ],
+      "free": {
+        "translation": "As long as we reached the gurdwara, both the ragis had already finished their kirtan.",
+        "eos": true,
+        "scores": [
+          7.30361498426646e-05,
+          6.207954720593989e-05,
+          0.998559296131134,
+          0.9985200762748718
+        ]
+      },
+      "retry": {
+        "translation": "As long as we reach the gurdwara, both the ragis have already finished kirtan.",
+        "eos": true,
+        "scores": [
+          0.00010017669410444796,
+          4.524505857261829e-05,
+          0.998518168926239,
+          0.9981978535652161
+        ]
+      },
+      "base": {
+        "translation": "As long as we reached the gurdwara, both the ragis had already finished the kirtan.",
+        "eos": true,
+        "scores": [
+          8.995809912448749e-05,
+          7.18483206583187e-05,
+          0.998553454875946,
+          0.9984910488128662
+        ]
+      },
+      "votes": [
+        [
+          3.279537850175984e-06,
+          0.997195839881897,
+          0.002800918184220791
+        ],
+        [
+          5.422219146566931e-06,
+          3.224169375926067e-08,
+          0.9999946355819702
+        ],
+        [
+          0.9994451403617859,
+          1.993626938201487e-06,
+          0.0005527774919755757
+        ],
+        [
+          0.999941349029541,
+          3.9276329744097893e-07,
+          5.829124347656034e-05
+        ],
+        [
+          7.338210252783028e-07,
+          1.725781650918634e-08,
+          0.9999992847442627
+        ],
+        [
+          0.0007049240521155298,
+          0.9926069974899292,
+          0.006688133347779512
+        ]
+      ]
+    },
+    {
+      "source": "संगत के आने तक दोनों रागी गुरुद्वारे में साज़ मिला चुके थे।",
+      "options": [
+        "By the time the congregation arrived, the two ragis had already tuned their instruments at the gurdwara.",
+        "When the congregation arrived, the two ragis had yet to tune their instruments at the gurdwara."
+      ],
+      "free": {
+        "translation": "Both the raginis had already met at the gurdwara before the sangeet began.",
+        "eos": true,
+        "scores": [
+          0.002648591762408614,
+          0.003874878864735365,
+          9.101013711187989e-05,
+          0.00024715863401070237
+        ]
+      },
+      "base": {
+        "translation": "Both the ragis had already met at the gurdwara before Sangat's arrival.",
+        "eos": true,
+        "scores": [
+          0.0019097414333373308,
+          0.010487912222743034,
+          0.000980609329417348,
+          0.0007150473538786173
+        ]
+      },
+      "retry": {
+        "translation": "Both the ragis have already met at the gurdwara before Sangat arrives.",
+        "eos": true,
+        "scores": [
+          0.0022867468651384115,
+          0.009783599525690079,
+          0.00015419577539432794,
+          0.0005953659419901669
+        ]
+      },
+      "votes": [
+        [
+          0.730350136756897,
+          0.0009690142469480634,
+          0.2686808109283447
+        ],
+        [
+          0.9136441946029663,
+          0.001373608480207622,
+          0.08498214930295944
+        ],
+        [
+          0.01321288663893938,
+          0.7213991284370422,
+          0.2653879225254059
+        ],
+        [
+          0.00020342681091278791,
+          8.313588750752388e-07,
+          0.9997957348823547
+        ],
+        [
+          0.3956586718559265,
+          0.028661416843533516,
+          0.5756799578666687
+        ],
+        [
+          4.006366361863911e-05,
+          5.71477528410469e-07,
+          0.9999593496322632
+        ]
+      ]
+    },
+    {
+      "source": "Hamaare gurdware pahunchne tak dono raagi do shabad gaa chuke the.",
+      "options": [
+        "By the time we reached the gurdwara, the two ragis had already sung one shabad.",
+        "By the time we reached the gurdwara, the two ragis had already sung three shabads."
+      ],
+      "base": {
+        "translation": "Until they reached the gurdwara, both ragis had been singing two shabads.",
+        "eos": true,
+        "scores": [
+          0.0003298484662082046,
+          0.0020343821961432695,
+          0.00033396328217349946,
+          0.010088245384395123
+        ]
+      },
+      "retry": {
+        "translation": "Before reaching our gurdwara, both raags have sung two shabads.",
+        "eos": true,
+        "scores": [
+          0.00016370827506761998,
+          0.0007348386570811272,
+          5.865266575710848e-05,
+          0.0008133389637805521
+        ]
+      },
+      "free": {
+        "translation": "Before reaching the gurdwara, both ragas had already been sung.",
+        "eos": true,
+        "scores": [
+          0.0009892905363813043,
+          0.6389906406402588,
+          0.0005375724285840988,
+          0.9984074234962463
+        ]
+      },
+      "votes": [
+        [
+          0.6775190830230713,
+          0.0024435154628008604,
+          0.3200373649597168
+        ],
+        [
+          0.8346670269966125,
+          0.0009772945195436478,
+          0.16435566544532776
+        ],
+        [
+          0.43336135149002075,
+          0.01019168272614479,
+          0.5564469695091248
+        ],
+        [
+          0.7756065130233765,
+          0.0021785192657262087,
+          0.22221499681472778
+        ],
+        [
+          0.3143737018108368,
+          0.020097237080335617,
+          0.6655290722846985
+        ],
+        [
+          0.13279114663600922,
+          0.0013018384343013167,
+          0.8659069538116455
+        ]
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में कीर्तन से पहले रागियों को साज़ मिलाने में दस मिनट लगे।",
+      "options": [
+        "It took the ragis twenty minutes to tune their instruments before kirtan at the gurdwara.",
+        "It took the ragis ten minutes to tune their instruments before kirtan at the gurdwara."
+      ],
+      "base": {
+        "translation": "Before kirtan at the gurdwara, ten minutes are taken to arrange the ragis.",
+        "eos": true,
+        "scores": [
+          4.030096170026809e-05,
+          0.0025509134866297245,
+          0.0060556745156645775,
+          0.9886089563369751
+        ]
+      },
+      "retry": {
+        "translation": "At Guru Dwar, the ragis are given saaz for ten minutes before kirtan.",
+        "eos": true,
+        "scores": [
+          0.00025457472656853497,
+          0.008474635891616344,
+          0.013678512535989285,
+          0.4058639109134674
+        ]
+      },
+      "free": {
+        "translation": "Before kirtan at the gurdwara, it took ten minutes to tune the instruments for the ragas.",
+        "eos": true,
+        "scores": [
+          0.00012577125744428486,
+          0.0007516929181292653,
+          0.9460352659225464,
+          0.996743381023407
+        ]
+      },
+      "votes": [
+        [
+          1.994538024518988e-06,
+          0.9999018907546997,
+          9.610222332412377e-05
+        ],
+        [
+          7.889261723903473e-06,
+          6.023525855880507e-08,
+          0.9999920129776001
+        ],
+        [
+          0.9988242983818054,
+          6.136988758953521e-06,
+          0.001169502967968583
+        ],
+        [
+          0.9999130964279175,
+          1.994560534512857e-06,
+          8.48108611535281e-05
+        ],
+        [
+          8.764247638737288e-08,
+          4.363462036138799e-09,
+          0.9999998807907104
+        ],
+        [
+          0.007445478346198797,
+          0.860580325126648,
+          0.1319742649793625
+        ]
+      ]
+    },
+    {
+      "source": "Dono raagiyon ko kirtan ke liye gurdware pahunchne mein aadha ghanta laga.",
+      "options": [
+        "It took the two ragis half an hour to reach the gurdwara for kirtan.",
+        "It took the two ragis an hour to reach the gurdwara for kirtan."
+      ],
+      "retry": {
+        "translation": "It takes half an hour for both ragas to reach the gurdwara for kirtan.",
+        "eos": true,
+        "scores": [
+          0.9965489506721497,
+          0.9952802658081055,
+          0.07081114500761032,
+          0.00040585853275842965
+        ]
+      },
+      "free": {
+        "translation": "It took half an hour for the gurdwara to reach for kirtan in both ragas.",
+        "eos": true,
+        "scores": [
+          0.9706723690032959,
+          0.9932785630226135,
+          0.02306540682911873,
+          0.0017243658658117056
+        ]
+      },
+      "base": {
+        "translation": "It took half an hour to reach the gurdwara for kirtan of both ragas.",
+        "eos": true,
+        "scores": [
+          0.9369089007377625,
+          0.9954504370689392,
+          0.09796556830406189,
+          0.0018415683880448341
+        ]
+      },
+      "votes": [
+        [
+          0.9982878565788269,
+          1.1459246707090642e-05,
+          0.001700703171081841
+        ],
+        [
+          0.998948872089386,
+          1.8905611796071753e-05,
+          0.0010322114685550332
+        ],
+        [
+          0.0016918596811592579,
+          0.9930968880653381,
+          0.005211294163018465
+        ],
+        [
+          0.001501181279309094,
+          5.706424985874037e-07,
+          0.9984982013702393
+        ],
+        [
+          0.3344199061393738,
+          0.1790020912885666,
+          0.4865780770778656
+        ],
+        [
+          2.7535676053958014e-05,
+          5.714846906812454e-07,
+          0.999971866607666
+        ]
+      ]
+    },
+    {
+      "source": "कीर्तन से पहले गुरुद्वारे में रागियों को माइक जाँचने में पंद्रह मिनट लगे।",
+      "options": [
+        "It took the ragis five minutes to check the microphone before kirtan at the gurdwara.",
+        "It took the ragis twenty minutes to check the microphone before kirtan at the gurdwara."
+      ],
+      "free": {
+        "translation": "It took fifteen minutes for the Guru Granth Sahib's ragas to be checked by the singers before the kirtan began.",
+        "eos": true,
+        "scores": [
+          0.0009120645117945969,
+          0.00010387873044237494,
+          0.0027433366049081087,
+          0.01986703835427761
+        ]
+      },
+      "retry": {
+        "translation": "Before kirtan, fifteen minutes are taken to check the microphones for the ragis.",
+        "eos": true,
+        "scores": [
+          0.00012226852413732558,
+          8.532307401765138e-05,
+          0.00032175733940675855,
+          0.012043667957186699
+        ]
+      },
+      "base": {
+        "translation": "Before kirtan, fifteen minutes were taken to check the microphones for the singers at the gurdwara.",
+        "eos": true,
+        "scores": [
+          0.00037163603701628745,
+          6.265580304898322e-05,
+          0.0023232351522892714,
+          0.003836968680843711
+        ]
+      },
+      "votes": [
+        [
+          0.007176475133746862,
+          0.8294877409934998,
+          0.16333581507205963
+        ],
+        [
+          0.002472524531185627,
+          3.996463055955246e-05,
+          0.9974875450134277
+        ],
+        [
+          0.2908964455127716,
+          0.011279279366135597,
+          0.6978242993354797
+        ],
+        [
+          0.406735897064209,
+          0.0014669187366962433,
+          0.5917972326278687
+        ],
+        [
+          0.000335349643137306,
+          1.3704974435313488e-06,
+          0.999663233757019
+        ],
+        [
+          0.014056862331926823,
+          0.00048099944251589477,
+          0.9854621887207031
+        ]
+      ]
+    },
+    {
+      "source": "Gurdware mein dono raagiyon ko pehla shabad gaane mein saat minute lage.",
+      "options": [
+        "It took the two ragis seven minutes to sing the second shabad at the gurdwara.",
+        "It took the two ragis seven minutes to sing the first shabad at the gurdwara."
+      ],
+      "free": {
+        "translation": "In Gurdwara, both ragas took first shabad in the song for seven minutes.",
+        "eos": true,
+        "scores": [
+          0.008001103065907955,
+          0.989767849445343,
+          0.9970453381538391,
+          0.9971352815628052
+        ]
+      },
+      "base": {
+        "translation": "In Gurdwara, both ragas take first shabad in singing for seven minutes.",
+        "eos": true,
+        "scores": [
+          0.007776298094540834,
+          0.9520652890205383,
+          0.9951344132423401,
+          0.995027482509613
+        ]
+      },
+      "retry": {
+        "translation": "In Gurdware, both ragas take first shabad singing for seven minutes.",
+        "eos": true,
+        "scores": [
+          0.009613360278308392,
+          0.9223173260688782,
+          0.9868335127830505,
+          0.9930739402770996
+        ]
+      },
+      "votes": [
+        [
+          0.030077330768108368,
+          0.6845569014549255,
+          0.2853657603263855
+        ],
+        [
+          0.0006263297982513905,
+          6.957896403037012e-06,
+          0.999366819858551
+        ],
+        [
+          0.7305067181587219,
+          0.0007548308349214494,
+          0.26873841881752014
+        ],
+        [
+          0.966328501701355,
+          0.0006056238198652864,
+          0.03306594118475914
+        ],
+        [
+          0.002800880465656519,
+          1.6654643332003616e-05,
+          0.9971824884414673
+        ],
+        [
+          0.5841360688209534,
+          0.061567485332489014,
+          0.3542964458465576
+        ]
+      ]
+    },
+    {
+      "source": "Kirtan se pehle dono raagiyon ne gurdware mein harmonium theek karvaaya.",
+      "options": [
+        "The two ragis repaired the harmonium themselves before kirtan at the gurdwara.",
+        "The two ragis had the harmonium repaired before kirtan at the gurdwara."
+      ],
+      "retry": {
+        "translation": "Before kirtan, both ragas had the harmonium in the gurdwara.",
+        "eos": true,
+        "scores": [
+          0.00019909520051442087,
+          0.9821500182151794,
+          0.0011488826712593436,
+          0.9958558678627014
+        ]
+      },
+      "free": {
+        "translation": "Before kirtan, both the ragas had their harmoniums repaired in the gurdwara.",
+        "eos": true,
+        "scores": [
+          0.027104796841740608,
+          0.9972942471504211,
+          0.9981374740600586,
+          0.9979788661003113
+        ]
+      },
+      "base": {
+        "translation": "Before Kirtan, both the musicians had repaired the harmonium in the gurdwara.",
+        "eos": true,
+        "scores": [
+          0.6620147824287415,
+          0.9976630210876465,
+          0.998113751411438,
+          0.9980619549751282
+        ]
+      },
+      "votes": [
+        [
+          0.7053843140602112,
+          0.06561096012592316,
+          0.22900475561618805
+        ],
+        [
+          0.3775116801261902,
+          7.681168062845245e-05,
+          0.6224115490913391
+        ],
+        [
+          0.932029128074646,
+          0.00045491900527849793,
+          0.06751596927642822
+        ],
+        [
+          0.9668242335319519,
+          9.292307368014008e-05,
+          0.033082906156778336
+        ],
+        [
+          3.535527503117919e-05,
+          2.7534717446542345e-05,
+          0.9999370574951172
+        ],
+        [
+          0.03826964646577835,
+          0.5986379981040955,
+          0.363092303276062
+        ]
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में कीर्तन से पहले रागियों ने तीन माइक लगवाए।",
+      "options": [
+        "The ragis had two microphones set up before kirtan at the gurdwara.",
+        "The ragis had four microphones set up before kirtan at the gurdwara."
+      ],
+      "base": {
+        "translation": "Before the kirtan at the gurdwara, the singers had three microphones installed.",
+        "eos": true,
+        "scores": [
+          0.000607524358201772,
+          5.096600580145605e-05,
+          0.00029264058684930205,
+          0.00013224435679148883
+        ]
+      },
+      "retry": {
+        "translation": "At Guru Dwaras, before kirtan, the singers have three microphones.",
+        "eos": true,
+        "scores": [
+          0.0005056057125329971,
+          0.00045265976223163307,
+          0.00026370686828158796,
+          0.0012015170650556684
+        ]
+      },
+      "free": {
+        "translation": "Before the kirtan at the gurdwara, the singers had three microphones set up.",
+        "eos": true,
+        "scores": [
+          0.00044058612547814846,
+          4.937611083732918e-05,
+          0.00023944723943714052,
+          8.185923070413992e-05
+        ]
+      },
+      "votes": [
+        [
+          0.7053310871124268,
+          0.0006431787041947246,
+          0.2940257489681244
+        ],
+        [
+          0.9569650292396545,
+          0.0009888296481221914,
+          0.042046111077070236
+        ],
+        [
+          0.10785679519176483,
+          0.09518329054117203,
+          0.7969599366188049
+        ],
+        [
+          0.34825870394706726,
+          0.0011084311408922076,
+          0.650632917881012
+        ],
+        [
+          0.7756065130233765,
+          0.0021785192657262087,
+          0.22221499681472778
+        ],
+        [
+          0.4071821868419647,
+          0.0003713020705617964,
+          0.5924465656280518
+        ]
+      ]
+    },
+    {
+      "source": "रागियों ने गुरुद्वारे में कीर्तन के लिए दो हारमोनियम मँगवाए।",
+      "options": [
+        "The ragis had two harmoniums brought in for kirtan at the gurdwara.",
+        "The ragis had one harmonium brought in for kirtan at the gurdwara."
+      ],
+      "base": {
+        "translation": "The devotees asked for two harmoniums for kirtan at the gurdwara.",
+        "eos": true,
+        "scores": [
+          0.009082681499421597,
+          0.011620879173278809,
+          0.00018546546925790608,
+          0.00010749808279797435
+        ]
+      },
+      "free": {
+        "translation": "The singers requested two harmoniums for kirtan at the gurdwara.",
+        "eos": true,
+        "scores": [
+          0.014947404153645039,
+          0.02223527804017067,
+          0.00017465438577346504,
+          4.285177419660613e-05
+        ]
+      },
+      "retry": {
+        "translation": "The gurus have ordered two harmoniums for kirtan at the gurdwara.",
+        "eos": true,
+        "scores": [
+          0.9940639138221741,
+          0.9979149699211121,
+          5.980682180961594e-05,
+          7.660645496798679e-05
+        ]
+      },
+      "votes": [
+        [
+          0.9982923865318298,
+          6.950415809114929e-06,
+          0.0017007108544930816
+        ],
+        [
+          0.9990615248680115,
+          2.7510608560987748e-05,
+          0.0009110262035392225
+        ],
+        [
+          6.143201062513981e-06,
+          0.9998353719711304,
+          0.00015843524306546897
+        ],
+        [
+          1.3007128472963814e-05,
+          3.6534345326799667e-08,
+          0.999987006187439
+        ],
+        [
+          0.12677884101867676,
+          0.7295619249343872,
+          0.14365924894809723
+        ],
+        [
+          8.315280410897685e-07,
+          1.3440398127784192e-08,
+          0.9999991655349731
+        ]
+      ]
+    },
+    {
+      "source": "Gurdware mein kirtan ke baad dono raagiyon ne saaz gaadi mein rakhvaaye.",
+      "options": [
+        "After kirtan at the gurdwara, the two ragis had someone put the instruments in the car.",
+        "After kirtan at the gurdwara, the two ragis put the instruments in the car themselves."
+      ],
+      "retry": {
+        "translation": "In Gurdware after kirtan both ragas kept their saaz in gaadi.",
+        "eos": true,
+        "scores": [
+          1.3611720532935578e-05,
+          0.00015773151244502515,
+          3.1117881007958204e-05,
+          9.401528222952038e-05
+        ]
+      },
+      "base": {
+        "translation": "After kirtan in Gurdwara, both the musicians placed the saaz on the gaadi.",
+        "eos": true,
+        "scores": [
+          2.1760746676591225e-05,
+          1.8349874153500423e-05,
+          5.015508213546127e-05,
+          5.3752541134599596e-05
+        ]
+      },
+      "free": {
+        "translation": "After the kirtan in Gurdwara, both the musicians placed their instruments in the saaz gaadi.",
+        "eos": true,
+        "scores": [
+          3.316237416584045e-05,
+          2.86865615635179e-05,
+          7.52261039451696e-05,
+          0.00014518931857310236
+        ]
+      },
+      "votes": [
+        [
+          0.011678462848067284,
+          0.2658006250858307,
+          0.7225208878517151
+        ],
+        [
+          0.0024726171977818012,
+          2.554949332989054e-06,
+          0.9975249171257019
+        ],
+        [
+          0.11912840604782104,
+          0.0006251285085454583,
+          0.8802464604377747
+        ],
+        [
+          0.7977346181869507,
+          0.0005665306816808879,
+          0.201698899269104
+        ],
+        [
+          2.1444800950121135e-05,
+          6.96210736350622e-06,
+          0.9999716281890869
+        ],
+        [
+          0.04136203974485397,
+          0.01724226213991642,
+          0.94139564037323
+        ]
+      ]
+    },
+    {
+      "source": "कीर्तन के लिए गुरुद्वारे आए दोनों रागियों के पास एक ही हारमोनियम था।",
+      "options": [
+        "The two ragis who came to the gurdwara for kirtan had just one harmonium between them.",
+        "The two ragis who came to the gurdwara for kirtan each had a harmonium."
+      ],
+      "base": {
+        "translation": "Both of the singers who came to the gurdwara for kirtan had one harmonium.",
+        "eos": true,
+        "scores": [
+          0.9952012300491333,
+          0.997841477394104,
+          0.9973999261856079,
+          0.9901663064956665
+        ]
+      },
+      "free": {
+        "translation": "For kirtan, both the raginis had the same harmonium at the gurdwara.",
+        "eos": true,
+        "scores": [
+          0.9927782416343689,
+          0.996791422367096,
+          0.996683657169342,
+          0.01831153593957424
+        ]
+      },
+      "retry": {
+        "translation": "Both ragis had the same harmonium at the gurudwara for kirtan.",
+        "eos": true,
+        "scores": [
+          0.989701509475708,
+          0.9953048229217529,
+          0.9964836835861206,
+          0.007921199314296246
+        ]
+      },
+      "votes": [
+        [
+          0.9859179854393005,
+          1.8658996850717813e-05,
+          0.014063363894820213
+        ],
+        [
+          0.9978043437004089,
+          1.297873768635327e-05,
+          0.0021826880984008312
+        ],
+        [
+          0.021779952570796013,
+          0.8172867298126221,
+          0.16093328595161438
+        ],
+        [
+          0.012431623414158821,
+          2.2322249151329743e-06,
+          0.9875661134719849
+        ],
+        [
+          0.0049434080719947815,
+          0.8313534259796143,
+          0.16370318830013275
+        ],
+        [
+          5.421903097158065e-06,
+          5.829095243825577e-05,
+          0.9999363422393799
+        ]
+      ]
+    },
+    {
+      "source": "Gurdware mein kirtan ke waqt raagiyon ke paas do mic the.",
+      "options": [
+        "The ragis had one microphone during kirtan at the gurdwara.",
+        "The ragis had two microphones during kirtan at the gurdwara."
+      ],
+      "free": {
+        "translation": "At Gurdwara, during kirtan, two microphones were placed in front of the ragas.",
+        "eos": true,
+        "scores": [
+          0.0001276563125429675,
+          0.00016848105587996542,
+          0.9975165128707886,
+          0.9932275414466858
+        ]
+      },
+      "base": {
+        "translation": "At Gurdwara, during kirtan, there were two microphones available for the ragas.",
+        "eos": true,
+        "scores": [
+          0.00017432885942980647,
+          0.00038244042661972344,
+          0.9975097179412842,
+          0.9982921481132507
+        ]
+      },
+      "retry": {
+        "translation": "In Gurdware, during kirtan, the ragas have two mics.",
+        "eos": true,
+        "scores": [
+          9.086327918339521e-05,
+          0.0002644647902343422,
+          0.9972521662712097,
+          0.9980483055114746
+        ]
+      },
+      "votes": [
+        [
+          2.9010625439696014e-06,
+          0.9995664954185486,
+          0.0004305558104533702
+        ],
+        [
+          8.939696272136644e-06,
+          2.845309410304253e-08,
+          0.9999910593032837
+        ],
+        [
+          0.9999037981033325,
+          1.637219639860632e-07,
+          9.610240522306412e-05
+        ],
+        [
+          0.9999803304672241,
+          7.338070986406819e-07,
+          1.8925133190350607e-05
+        ],
+        [
+          3.4663264614209766e-07,
+          5.602794228565244e-09,
+          0.9999996423721313
+        ],
+        [
+          0.0007094851462170482,
+          0.9990295171737671,
+          0.00026100498507730663
+        ]
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में कीर्तन के लिए रागियों के पास अपना तबला था।",
+      "options": [
+        "The ragis had no tabla of their own for kirtan at the gurdwara.",
+        "The ragis had their own tabla for kirtan at the gurdwara."
+      ],
+      "base": {
+        "translation": "The musicians had their tabla at the gurdwara for kirtan.",
+        "eos": true,
+        "scores": [
+          0.00010662456770660356,
+          0.0001965363771887496,
+          0.9662766456604004,
+          0.9977922439575195
+        ]
+      },
+      "retry": {
+        "translation": "Guru dwara mein ragiyon ke paas apna tabla tha.",
+        "eos": true,
+        "scores": [
+          0.0028157869819551706,
+          0.03277522325515747,
+          0.006726543419063091,
+          0.7724883556365967
+        ]
+      },
+      "free": {
+        "translation": "The singers had their own tabla at the gurdwara for kirtan.",
+        "eos": true,
+        "scores": [
+          6.896880950080231e-05,
+          0.00010092429874930531,
+          0.9396150708198547,
+          0.997302770614624
+        ]
+      },
+      "votes": [
+        [
+          0.020576342940330505,
+          0.8749282956123352,
+          0.10449528694152832
+        ],
+        [
+          0.0019267330644652247,
+          8.299258524857578e-07,
+          0.9980723857879639
+        ],
+        [
+          0.9999724626541138,
+          4.6910351159112906e-08,
+          2.7535692424862646e-05
+        ],
+        [
+          0.9999929666519165,
+          1.1253438714220465e-07,
+          6.962255611142609e-06
+        ],
+        [
+          0.0002611899981275201,
+          1.0674239092622884e-06,
+          0.9997376799583435
+        ],
+        [
+          0.00043045790516771376,
+          0.9993391633033752,
+          0.00023040750238578767
+        ]
+      ]
+    },
+    {
+      "source": "Gurdware mein kirtan ke liye raagiyon ke paas teen saaz the.",
+      "options": [
+        "The ragis had two instruments for kirtan at the gurdwara.",
+        "The ragis had four instruments for kirtan at the gurdwara."
+      ],
+      "retry": {
+        "translation": "In Gurdware there are three saaz for ragas used in kirtan.",
+        "eos": true,
+        "scores": [
+          0.00025294258375652134,
+          0.00043451457167975605,
+          0.00014894494961481541,
+          0.0038753082044422626
+        ]
+      },
+      "free": {
+        "translation": "Three saaz were available to the ragas for kirtan in Gurdwara.",
+        "eos": true,
+        "scores": [
+          0.00021179487521294504,
+          0.0004490419232752174,
+          8.313977014040574e-05,
+          0.0033034381922334433
+        ]
+      },
+      "base": {
+        "translation": "There were three saaz available to the ragis for kirtan in Gurdwara.",
+        "eos": true,
+        "scores": [
+          0.0011090802727267146,
+          0.0007385556236840785,
+          0.0002581995213404298,
+          0.0040220883674919605
+        ]
+      },
+      "votes": [
+        [
+          0.16450737416744232,
+          5.5186075769597664e-05,
+          0.8354374170303345
+        ],
+        [
+          0.8286958336830139,
+          0.008124249055981636,
+          0.16317987442016602
+        ],
+        [
+          0.06007189303636551,
+          0.0002455000940244645,
+          0.9396825432777405
+        ],
+        [
+          0.4062185287475586,
+          0.0027370790485292673,
+          0.5910444259643555
+        ],
+        [
+          0.9667462706565857,
+          0.00017358915647491813,
+          0.03308023512363434
+        ],
+        [
+          0.9323317408561707,
+          0.00013037878670729697,
+          0.06753788888454437
+        ]
+      ]
+    },
+    {
+      "source": "रागियों का कीर्तन सुनने इतने लोग आए कि गुरुद्वारे का बड़ा हॉल भर गया।",
+      "options": [
+        "So many people came to hear the ragis perform kirtan that the small hall at the gurdwara filled up.",
+        "So few people came to hear the ragis perform kirtan that the large hall at the gurdwara was half empty."
+      ],
+      "retry": {
+        "translation": "The hymns of the devotees are heard by so many people that the large hall of the gurdwara is filled.",
+        "eos": true,
+        "scores": [
+          0.0003165939706377685,
+          3.428584022913128e-05,
+          6.596249932044884e-06,
+          6.626930371567141e-06
+        ]
+      },
+      "free": {
+        "translation": "The devotional singing of the raga drew so many listeners that the main hall of the gurdwara was filled to capacity.",
+        "eos": true,
+        "scores": [
+          0.0017009653383865952,
+          0.00036513444501906633,
+          1.4523028767143842e-05,
+          1.0436426236992702e-05
+        ]
+      },
+      "base": {
+        "translation": "So many people came to listen to the devotional singing of the devotees that the large hall of the gurdwara was filled.",
+        "eos": true,
+        "scores": [
+          0.0003850097709801048,
+          1.9494700609357096e-05,
+          9.517499165667687e-06,
+          6.2500412241206504e-06
+        ]
+      },
+      "votes": [
+        [
+          0.7548447251319885,
+          9.315523493569344e-05,
+          0.2450621873140335
+        ],
+        [
+          0.9957518577575684,
+          0.00017879740335047245,
+          0.004069410264492035
+        ],
+        [
+          0.007441968657076359,
+          0.017852356657385826,
+          0.9747056365013123
+        ],
+        [
+          0.06751187145709991,
+          0.0005154594546183944,
+          0.9319726228713989
+        ],
+        [
+          0.4044707715511322,
+          0.1910584717988968,
+          0.4044707715511322
+        ],
+        [
+          0.00460947398096323,
+          2.134609894710593e-05,
+          0.9953691363334656
+        ]
+      ]
+    },
+    {
+      "source": "Gurdware mein raagiyon ki aawaaz itni saaf thi ki peechhe baithe log bhi har shabd samajh sake.",
+      "options": [
+        "Only the people at the front of the gurdwara could understand every word the ragis sang.",
+        "The ragis' voices were so clear that even the people at the back of the gurdwara could understand every word."
+      ],
+      "retry": {
+        "translation": "In Gurdware the sound of ragas was so pure that even people sitting behind could understand every note.",
+        "eos": true,
+        "scores": [
+          7.467728210031055e-06,
+          3.170144191244617e-05,
+          0.9800154566764832,
+          0.9916824102401733
+        ]
+      },
+      "base": {
+        "translation": "In Gurdwara, the voices of the ragis were so pure that even the people sitting behind could understand each word.",
+        "eos": true,
+        "scores": [
+          1.0476555871719029e-05,
+          3.984514478361234e-05,
+          0.9926996827125549,
+          0.9702409505844116
+        ]
+      },
+      "free": {
+        "translation": "The sound of ragas in Gurdwara was so pure that even people sitting behind could understand every word.",
+        "eos": true,
+        "scores": [
+          1.0389410817879252e-05,
+          5.5044849432306364e-05,
+          0.9922673106193542,
+          0.9911578297615051
+        ]
+      },
+      "votes": [
+        [
+          9.351049925498955e-07,
+          0.9924218058586121,
+          0.007577233482152224
+        ],
+        [
+          4.2228334677929524e-06,
+          2.2159397872201225e-08,
+          0.9999958276748657
+        ],
+        [
+          0.9964056015014648,
+          8.285398394036747e-07,
+          0.00359359965659678
+        ],
+        [
+          0.9999217987060547,
+          3.28850273945136e-06,
+          7.484598609153181e-05
+        ],
+        [
+          6.023573462243803e-08,
+          2.998960413336249e-09,
+          0.9999998807907104
+        ],
+        [
+          0.0003798571415245533,
+          0.9992849230766296,
+          0.00033522272133268416
+        ]
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में दोनों रागियों ने इतना मधुर कीर्तन किया कि बच्चे भी मंत्रमुग्ध हो गए।",
+      "options": [
+        "The two ragis performed kirtan so beautifully at the gurdwara that even the children were captivated.",
+        "The two ragis performed kirtan so beautifully at the gurdwara that even the children joined in singing."
+      ],
+      "base": {
+        "translation": "At the gurdwara, both the devotional singers sang such a sweet kirtan that even the children became mantra-enthralled.",
+        "eos": true,
+        "scores": [
+          0.9976984858512878,
+          0.4502052664756775,
+          0.9865992069244385,
+          0.012106746435165405
+        ]
+      },
+      "free": {
+        "translation": "At the gurdwara, both the singers performed such a sweet kirtan that even the children became mantra-enthralled.",
+        "eos": true,
+        "scores": [
+          0.9977676868438721,
+          0.7326657176017761,
+          0.9290927052497864,
+          0.018780741840600967
+        ]
+      },
+      "retry": {
+        "translation": "At the gurdwara, both the ragis sang such a sweet kirtan that even the children became mantra-mugdh.",
+        "eos": true,
+        "scores": [
+          0.9967437982559204,
+          0.006940133403986692,
+          0.9942565560340881,
+          0.010500574484467506
+        ]
+      },
+      "votes": [
+        [
+          0.995925784111023,
+          4.2056462916661985e-06,
+          0.0040701208636164665
+        ],
+        [
+          0.9999685287475586,
+          2.382294610470126e-07,
+          3.1201903766486794e-05
+        ],
+        [
+          0.00019638754019979388,
+          0.8517854809761047,
+          0.14801810681819916
+        ],
+        [
+          0.00012339456588961184,
+          7.73346684468379e-08,
+          0.9998764991760254
+        ],
+        [
+          0.00037823361344635487,
+          0.9950138926506042,
+          0.004607828799635172
+        ],
+        [
+          6.475947884609923e-07,
+          8.764241954395402e-08,
+          0.9999992847442627
+        ]
+      ]
+    },
+    {
+      "source": "Raagiyon ki aawaaz itni door tak pahunchi ki gurdware ke baahar bhi kirtan sunaai diya.",
+      "options": [
+        "The ragis' voices carried so far that the kirtan could be heard even outside the gurdwara.",
+        "The ragis' voices were so faint that the kirtan could barely be heard inside the gurdwara."
+      ],
+      "retry": {
+        "translation": "Raagiyon ki aawaaz itni door tak pahunchi ki gurdware ke baahar bhi kirtan sunaai diya. => Raagiyon's voice reaches so far that kirtan is heard even outside the gurdwara.",
+        "eos": true,
+        "scores": [
+          0.9554736018180847,
+          0.9978840947151184,
+          5.097987377666868e-05,
+          9.147149103228003e-05
+        ]
+      },
+      "free": {
+        "translation": "The notes of the ragas reached so far that kirtan was heard even outside the Gurudwara.",
+        "eos": true,
+        "scores": [
+          0.9954826831817627,
+          0.9982424974441528,
+          1.5908632121863775e-05,
+          0.00011602151789702475
+        ]
+      },
+      "base": {
+        "translation": "The sounds of the ragas reached so far that kirtan was heard even outside the gurdwara.",
+        "eos": true,
+        "scores": [
+          0.9965709447860718,
+          0.9983616471290588,
+          2.6615345632308163e-05,
+          4.3364951125113294e-05
+        ]
+      },
+      "votes": [
+        [
+          0.9988293051719666,
+          1.2084507261533872e-06,
+          0.0011695087887346745
+        ],
+        [
+          0.9999527931213379,
+          1.7602632169655408e-06,
+          4.5397788198897615e-05
+        ],
+        [
+          0.0002643896150402725,
+          0.8930732011795044,
+          0.10666238516569138
+        ],
+        [
+          2.4300237782881595e-05,
+          1.444945070261383e-07,
+          0.9999755620956421
+        ],
+        [
+          0.0006237864145077765,
+          0.9953085780143738,
+          0.004067598842084408
+        ],
+        [
+          5.422219146566931e-06,
+          4.6911392104220795e-08,
+          0.9999946355819702
+        ]
+      ]
+    },
+    {
+      "source": "Gurdware mein kirtan ke dauraan kabhi ek raagi tabla bajaate hain, kabhi doosre.",
+      "options": [
+        "The same ragi always plays the tabla during kirtan at the gurdwara.",
+        "During kirtan at the gurdwara, sometimes one ragi plays the tabla and sometimes the other does."
+      ],
+      "retry": {
+        "translation": "In Gurdware, during kirtan, they play the tabla either one raag or another.",
+        "eos": true,
+        "scores": [
+          0.00025629729498177767,
+          0.02090386115014553,
+          0.382042795419693,
+          0.9640265107154846
+        ]
+      },
+      "base": {
+        "translation": "At Gurdwara, during kirtan, they play tabla on one rag, sometimes on another.",
+        "eos": true,
+        "scores": [
+          0.0001014180961647071,
+          0.009633044712245464,
+          0.9970999956130981,
+          0.9960011839866638
+        ]
+      },
+      "free": {
+        "translation": "During kirtan in Gurdwara, they sometimes play the tabla in one raga, sometimes in another.",
+        "eos": true,
+        "scores": [
+          4.091267328476533e-05,
+          0.0003670112637337297,
+          0.9976255297660828,
+          0.996828019618988
+        ]
+      },
+      "votes": [
+        [
+          6.208353443071246e-05,
+          0.9398549795150757,
+          0.06008291617035866
+        ],
+        [
+          4.5397864596452564e-05,
+          1.4449145169237454e-07,
+          0.9999544620513916
+        ],
+        [
+          0.9980704188346863,
+          2.8967201615159865e-06,
+          0.0019267291063442826
+        ],
+        [
+          0.999853253364563,
+          6.961283361306414e-06,
+          0.00013982111704535782
+        ],
+        [
+          2.1444935555336997e-05,
+          5.714881581297959e-07,
+          0.9999779462814331
+        ],
+        [
+          0.000624786363914609,
+          0.9969040751457214,
+          0.002471078187227249
+        ]
+      ]
+    },
+    {
+      "source": "दोनों रागी कभी इस गुरुद्वारे में कीर्तन करते हैं, कभी उस गुरुद्वारे में।",
+      "options": [
+        "The two ragis sometimes perform kirtan at this gurdwara and sometimes at that one.",
+        "The two ragis perform kirtan only at this gurdwara."
+      ],
+      "retry": {
+        "translation": "Both the ragis sing at this gurdwara, or at that gurdwara.",
+        "eos": true,
+        "scores": [
+          0.0022494415752589703,
+          0.6202802658081055,
+          0.0005187203059904277,
+          0.0007467233808711171
+        ]
+      },
+      "free": {
+        "translation": "Both the raga singers sing kirtan at this gurdwara, or at that gurdwara.",
+        "eos": true,
+        "scores": [
+          0.9608291387557983,
+          0.9910882711410522,
+          0.002902928739786148,
+          0.01713625155389309
+        ]
+      },
+      "base": {
+        "translation": "Both the ragis sing at this gurdwara sometimes, sometimes at that gurdwara.",
+        "eos": true,
+        "scores": [
+          0.09618525207042694,
+          0.9739351868629456,
+          0.0002287081442773342,
+          0.0010609643068164587
+        ]
+      },
+      "votes": [
+        [
+          0.9959291815757751,
+          7.308343015210994e-07,
+          0.004070134833455086
+        ],
+        [
+          0.9998326301574707,
+          8.938280188885983e-06,
+          0.00015843480650801212
+        ],
+        [
+          0.0002680478501133621,
+          0.3774394690990448,
+          0.6222925186157227
+        ],
+        [
+          0.00026119023095816374,
+          2.3817466399123077e-07,
+          0.9997385144233704
+        ],
+        [
+          8.47579212859273e-05,
+          0.9992889165878296,
+          0.000626281020231545
+        ],
+        [
+          4.539785732049495e-05,
+          1.855306805964574e-07,
+          0.999954342842102
+        ]
+      ]
+    },
+    {
+      "source": "Dono raagi gurdware mein kabhi subah kirtan karte hain, kabhi shaam ko.",
+      "options": [
+        "The two ragis perform kirtan at the gurdwara only in the morning.",
+        "The two ragis perform kirtan at the gurdwara only in the evening."
+      ],
+      "retry": {
+        "translation": "Both raags Gurdwara sing in the morning and in the evening.",
+        "eos": true,
+        "scores": [
+          3.822994767688215e-05,
+          0.0008610534714534879,
+          4.702978549175896e-05,
+          0.0005504767177626491
+        ]
+      },
+      "base": {
+        "translation": "They never sing kirtan in the gurdwara in the morning, nor in the evening.",
+        "eos": true,
+        "scores": [
+          0.0006592368590645492,
+          5.874025009688921e-05,
+          0.0024499495048075914,
+          0.0002691663394216448
+        ]
+      },
+      "free": {
+        "translation": "They sing kirtan in both ragas either in the morning or in the evening.",
+        "eos": true,
+        "scores": [
+          5.7901779655367136e-05,
+          0.00019187474390491843,
+          6.0240876337047666e-05,
+          0.00023940394748933613
+        ]
+      },
+      "votes": [
+        [
+          0.14788003265857697,
+          0.0011290780967101455,
+          0.850990891456604
+        ],
+        [
+          0.6308955550193787,
+          0.03141043707728386,
+          0.33769407868385315
+        ],
+        [
+          0.268783301115036,
+          0.0005879609961993992,
+          0.7306286692619324
+        ],
+        [
+          0.6671044230461121,
+          0.017777729779481888,
+          0.31511783599853516
+        ],
+        [
+          0.5883927345275879,
+          0.054729048162698746,
+          0.35687822103500366
+        ],
+        [
+          0.5342407822608948,
+          0.04969213157892227,
+          0.41606712341308594
+        ]
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में कीर्तन के दौरान दोनों रागी कभी सारंगी बजाते हैं तो कभी हारमोनियम।",
+      "options": [
+        "During kirtan at the gurdwara, the two ragis sometimes play the flute and sometimes the harmonium.",
+        "During kirtan at the gurdwara, the two ragis sometimes play the sarangi and sometimes the harmonium."
+      ],
+      "free": {
+        "translation": "During kirtan at gurdwaras, both ragis play either sarangi or harmonium.",
+        "eos": true,
+        "scores": [
+          0.00108060531783849,
+          0.8890647888183594,
+          0.030377808958292007,
+          0.9946494698524475
+        ]
+      },
+      "base": {
+        "translation": "During kirtan at the gurdwara, both ragis sometimes play sarangi and sometimes harmonium.",
+        "eos": true,
+        "scores": [
+          0.004693103022873402,
+          0.10498572140932083,
+          0.9969862103462219,
+          0.9974073767662048
+        ]
+      },
+      "retry": {
+        "translation": "At Gurudwaras during kirtan, both ragis either play sarangi or harmonium.",
+        "eos": true,
+        "scores": [
+          0.0017725875368341804,
+          0.9863986372947693,
+          0.9076095223426819,
+          0.9967365860939026
+        ]
+      },
+      "votes": [
+        [
+          7.88366287451936e-06,
+          0.9992824196815491,
+          0.0007096647750586271
+        ],
+        [
+          1.6701422282494605e-05,
+          3.224133138246543e-08,
+          0.9999833106994629
+        ],
+        [
+          0.9999958276748657,
+          3.398253678454921e-09,
+          4.2228334677929524e-06
+        ],
+        [
+          0.9999997615814209,
+          5.602795116743664e-09,
+          2.3823690753488336e-07
+        ],
+        [
+          2.3823690753488336e-07,
+          3.2241860736803574e-08,
+          0.9999997615814209
+        ],
+        [
+          8.314902402162261e-07,
+          0.9999537467956543,
+          4.53978318546433e-05
+        ]
+      ]
+    },
+    {
+      "source": "क्यों न हम आज गुरुद्वारे में रागियों का कीर्तन सुनने चलें?",
+      "options": [
+        "Why don't we go to the gurdwara to hear the ragis perform kirtan tomorrow?",
+        "Why don't we go to the gurdwara to hear the ragis perform kirtan today?"
+      ],
+      "retry": {
+        "translation": "Why don't we go today and listen to the kirtans of the devotees at the gurdwara?",
+        "eos": true,
+        "scores": [
+          0.00032238446874544024,
+          0.0009477694402448833,
+          0.02130790799856186,
+          0.9566136002540588
+        ]
+      },
+      "base": {
+        "translation": "Why not let us go to the gurdwara today to listen to the devotional singing by the devotees?",
+        "eos": true,
+        "scores": [
+          0.00024062862212304026,
+          0.0029871449805796146,
+          0.006887539755553007,
+          0.992882490158081
+        ]
+      },
+      "free": {
+        "translation": "Why not today go and listen to the kirtans of the singers at the gurdwara?",
+        "eos": true,
+        "scores": [
+          0.0006308438605628908,
+          0.20811517536640167,
+          0.019240960478782654,
+          0.9934155941009521
+        ]
+      },
+      "votes": [
+        [
+          5.071878695162013e-05,
+          0.9858863353729248,
+          0.014062912203371525
+        ],
+        [
+          0.0001795279240468517,
+          2.1020559870521538e-07,
+          0.9998202919960022
+        ],
+        [
+          0.999087929725647,
+          1.066730192178511e-06,
+          0.0009110502433031797
+        ],
+        [
+          0.9997959733009338,
+          6.474630822594918e-07,
+          0.0002034268545685336
+        ],
+        [
+          7.889262633398175e-06,
+          5.315743578648835e-08,
+          0.9999921321868896
+        ],
+        [
+          0.00037581121432594955,
+          0.9886413216590881,
+          0.010982814244925976
+        ]
+      ]
+    },
+    {
+      "source": "Kyon na hum gurdware mein dono raagiyon ke saath kirtan karein?",
+      "options": [
+        "Why don't we join the two ragis in performing kirtan at the gurdwara?",
+        "Why don't we listen to the two ragis perform kirtan at the gurdwara?"
+      ],
+      "retry": {
+        "translation": "Why not we sing kirtan with both ragas in Gurdwara?",
+        "eos": true,
+        "scores": [
+          0.9942821264266968,
+          0.994814395904541,
+          0.05177801102399826,
+          0.9806031584739685
+        ]
+      },
+      "base": {
+        "translation": "Why not we sing kirtan with both ragas in gurdwara?",
+        "eos": true,
+        "scores": [
+          0.9916103482246399,
+          0.994616687297821,
+          0.041699834167957306,
+          0.970167338848114
+        ]
+      },
+      "free": {
+        "translation": "Why not sing kirtan with both ragas in Gurdwara?",
+        "eos": true,
+        "scores": [
+          0.9933810234069824,
+          0.9949142932891846,
+          0.6974520087242126,
+          0.9936946034431458
+        ]
+      },
+      "votes": [
+        [
+          0.8175016045570374,
+          8.903309935703874e-05,
+          0.18240927159786224
+        ],
+        [
+          0.9875292778015137,
+          3.9565649785799906e-05,
+          0.012431159615516663
+        ],
+        [
+          0.0003437656559981406,
+          0.9043394923210144,
+          0.09531667828559875
+        ],
+        [
+          0.00020342692732810974,
+          1.8550136360317993e-07,
+          0.9997963309288025
+        ],
+        [
+          0.01322976965457201,
+          0.05929171293973923,
+          0.9274784922599792
+        ],
+        [
+          1.3709569657294196e-06,
+          1.6373745381770277e-07,
+          0.9999984502792358
+        ]
+      ]
+    },
+    {
+      "source": "Kyon na hum kirtan ke baad gurdware mein dono raagiyon se milen?",
+      "options": [
+        "Why don't we meet the two ragis at the gurdwara before kirtan?",
+        "Why don't we meet the two ragis at the gurdwara after kirtan?"
+      ],
+      "free": {
+        "translation": "Why not we join both ragas in the gurdwara after kirtan?",
+        "eos": true,
+        "scores": [
+          0.0003554763097781688,
+          0.00015714358596596867,
+          0.9973352551460266,
+          0.9956797361373901
+        ]
+      },
+      "retry": {
+        "translation": "Why don't we mix both ragas in gurdwara after kirtan?",
+        "eos": true,
+        "scores": [
+          0.0003432131197769195,
+          0.00014581521099898964,
+          0.922107994556427,
+          0.1309949904680252
+        ]
+      },
+      "base": {
+        "translation": "Why not we meet both the ragas in the gurdwara after kirtan?",
+        "eos": true,
+        "scores": [
+          0.0003353305801283568,
+          0.00010147117427550256,
+          0.997916042804718,
+          0.9971734285354614
+        ]
+      },
+      "votes": [
+        [
+          0.004565024748444557,
+          0.009664157405495644,
+          0.9857708215713501
+        ],
+        [
+          0.0013250153278931975,
+          5.415034593170276e-06,
+          0.9986696243286133
+        ],
+        [
+          0.5618885159492493,
+          0.0005123759619891644,
+          0.43759918212890625
+        ],
+        [
+          0.46859031915664673,
+          0.00042729906272143126,
+          0.5309823751449585
+        ],
+        [
+          0.00012339446402620524,
+          9.421283380106615e-07,
+          0.9998756647109985
+        ],
+        [
+          0.008570646867156029,
+          0.0007971943123266101,
+          0.9906320571899414
+        ]
+      ]
+    },
+    {
+      "source": "क्यों न हम इन दोनों रागियों को अगले रविवार कीर्तन के लिए गुरुद्वारे बुलाएँ?",
+      "options": [
+        "Why don't we invite these two ragis to perform kirtan at the gurdwara next Saturday?",
+        "Why don't we invite these two ragis to perform kirtan at the gurdwara next Friday?"
+      ],
+      "base": {
+        "translation": "Why not we call these two devotees to the gurdwara for the next Sunday kirtan?",
+        "eos": true,
+        "scores": [
+          0.004087242763489485,
+          0.0028348781634122133,
+          0.000659946643281728,
+          0.0005093559739179909
+        ]
+      },
+      "free": {
+        "translation": "Why not invite these two ragas for the kirtan on the next Sunday?",
+        "eos": true,
+        "scores": [
+          0.0007023005746304989,
+          0.003129279240965843,
+          0.0003395271778572351,
+          0.00041877737385220826
+        ]
+      },
+      "retry": {
+        "translation": "Why don't we call these two ragis to the gurdwara for the next Sunday kirtan?",
+        "eos": true,
+        "scores": [
+          0.006459531374275684,
+          0.001053479965776205,
+          0.0005877907969988883,
+          0.00021891604410484433
+        ]
+      },
+      "votes": [
+        [
+          0.06912512332201004,
+          0.08875841647386551,
+          0.8421164155006409
+        ],
+        [
+          0.5311147570610046,
+          0.00017816915351431817,
+          0.4687071144580841
+        ],
+        [
+          0.0003511696995701641,
+          0.9238172769546509,
+          0.07583153992891312
+        ],
+        [
+          0.0009110498358495533,
+          1.5520826082138228e-06,
+          0.9990874528884888
+        ],
+        [
+          5.144096212461591e-05,
+          2.429898813716136e-05,
+          0.9999241828918457
+        ],
+        [
+          4.222832558298251e-06,
+          2.69956643705882e-07,
+          0.9999955892562866
+        ]
+      ]
+    },
+    {
+      "source": "Gurdware mein aaj raagiyon ne kirtan ke alaava bachchon ko tabla bajaana bhi sikhaaya.",
+      "options": [
+        "In addition to performing kirtan at the gurdwara today, the ragis taught the children to play the tabla.",
+        "In addition to performing kirtan at the gurdwara today, the ragis taught the children to play the harmonium."
+      ],
+      "free": {
+        "translation": "Today, in Gurdwara, the raga experts have also taught children to play the tabla besides kirtan.",
+        "eos": true,
+        "scores": [
+          0.9853687882423401,
+          0.9982886910438538,
+          0.05994276702404022,
+          0.0010940394131466746
+        ]
+      },
+      "retry": {
+        "translation": "Today in Gurdware, ragis teach children to play tabla besides kirtan.",
+        "eos": true,
+        "scores": [
+          0.7977918386459351,
+          0.9978718757629395,
+          0.008091084659099579,
+          0.000708208535797894
+        ]
+      },
+      "base": {
+        "translation": "Today, in Gurdwara, the ragis have also taught the children to play tabla besides kirtan.",
+        "eos": true,
+        "scores": [
+          0.9850800633430481,
+          0.9982348680496216,
+          0.03423463925719261,
+          0.0013652695342898369
+        ]
+      },
+      "votes": [
+        [
+          0.9525623321533203,
+          1.2390261872496922e-05,
+          0.0474252849817276
+        ],
+        [
+          0.9996598958969116,
+          4.783490112458821e-06,
+          0.0003353485371917486
+        ],
+        [
+          7.961234950926155e-05,
+          0.26892000436782837,
+          0.7310003042221069
+        ],
+        [
+          0.00029595685191452503,
+          9.419657658327196e-07,
+          0.9997031092643738
+        ],
+        [
+          0.05330589786171913,
+          0.7358652353286743,
+          0.21082891523838043
+        ],
+        [
+          6.962256520637311e-06,
+          1.7257709927775977e-08,
+          0.999993085861206
+        ]
+      ]
+    },
+    {
+      "source": "आज गुरुद्वारे में रागियों के अलावा बच्चों ने भी कीर्तन किया।",
+      "options": [
+        "The children listened to the ragis perform kirtan at the gurdwara today.",
+        "The children as well as the ragis performed kirtan at the gurdwara today."
+      ],
+      "free": {
+        "translation": "Today, besides the singers, children also sang kirtan at the gurdwara.",
+        "eos": true,
+        "scores": [
+          0.0019973344169557095,
+          0.00018010464555118233,
+          0.992475688457489,
+          0.9945214986801147
+        ]
+      },
+      "base": {
+        "translation": "Today, besides the devotees, the children also sang kirtan at the gurdwara.",
+        "eos": true,
+        "scores": [
+          0.0006979118334129453,
+          9.072026296053082e-05,
+          0.9750322699546814,
+          0.9766160249710083
+        ]
+      },
+      "retry": {
+        "translation": "Today children also sing kirtan at the gurdwara besides the ragis.",
+        "eos": true,
+        "scores": [
+          0.0002700953045859933,
+          6.703870167257264e-05,
+          0.9859100580215454,
+          0.9577952027320862
+        ]
+      },
+      "votes": [
+        [
+          0.04411071166396141,
+          0.418510764837265,
+          0.5373784899711609
+        ],
+        [
+          0.006692775059491396,
+          1.1401943993405439e-05,
+          0.9932958483695984
+        ],
+        [
+          0.9989635944366455,
+          4.218474714434706e-06,
+          0.0010322267189621925
+        ],
+        [
+          0.9995088577270508,
+          3.2871446364879375e-06,
+          0.00048785554827190936
+        ],
+        [
+          0.0006263329996727407,
+          1.7592407175470726e-06,
+          0.9993719458580017
+        ],
+        [
+          0.010704804211854935,
+          0.9636157155036926,
+          0.025679487735033035
+        ]
+      ]
+    },
+    {
+      "source": "Dono raagiyon ne is gurdware ke alaava do aur gurdwaron mein bhi kirtan kiya.",
+      "options": [
+        "The two ragis performed kirtan at this gurdwara and one other gurdwara.",
+        "The two ragis performed kirtan at this gurdwara and three other gurdwaras."
+      ],
+      "base": {
+        "translation": "Both the singers sang kirtan besides this gurdwara in two other gurdwaras as well.",
+        "eos": true,
+        "scores": [
+          0.8378723859786987,
+          0.024851705878973007,
+          0.38416817784309387,
+          0.2522934079170227
+        ]
+      },
+      "retry": {
+        "translation": "Both ragas sing only at this gurdwara and also in other gurdwaras.",
+        "eos": true,
+        "scores": [
+          0.9760682582855225,
+          0.8705512881278992,
+          0.5790873765945435,
+          0.13538284599781036
+        ]
+      },
+      "free": {
+        "translation": "Both ragas performed kirtan not only at this gurdwara but also at two other gurdwaras.",
+        "eos": true,
+        "scores": [
+          0.32979273796081543,
+          0.5201099514961243,
+          0.07137061655521393,
+          0.03020872361958027
+        ]
+      },
+      "votes": [
+        [
+          0.3204505145549774,
+          0.0011557250982150435,
+          0.6783937215805054
+        ],
+        [
+          0.9446406364440918,
+          0.002066392917186022,
+          0.053292978554964066
+        ],
+        [
+          0.14433394372463226,
+          0.025081481784582138,
+          0.8305845856666565
+        ],
+        [
+          0.4975610077381134,
+          0.004877917002886534,
+          0.4975610077381134
+        ],
+        [
+          0.11796215921640396,
+          0.5990613102912903,
+          0.28297653794288635
+        ],
+        [
+          0.09379533678293228,
+          0.016299186274409294,
+          0.8899053931236267
+        ]
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में कीर्तन के दौरान रागियों ने हारमोनियम के अलावा सारंगी भी बजाई।",
+      "options": [
+        "The ragis played the sarangi as well as the harmonium during kirtan at the gurdwara.",
+        "The ragis played the sarangi instead of the harmonium during kirtan at the gurdwara."
+      ],
+      "base": {
+        "translation": "During kirtan at the gurdwara, the singers played the sarangi in addition to the harmonium.",
+        "eos": true,
+        "scores": [
+          0.9968346953392029,
+          0.9982351064682007,
+          7.96709064161405e-05,
+          0.0012794258072972298
+        ]
+      },
+      "retry": {
+        "translation": "During kirtan at gurdwaras, the ragis also played sarangi besides harmonium.",
+        "eos": true,
+        "scores": [
+          0.9975296854972839,
+          0.9961472749710083,
+          0.7106807231903076,
+          0.9405031204223633
+        ]
+      },
+      "free": {
+        "translation": "During kirtan at the gurdwara, the ragas played the sarangi in addition to the harmonium.",
+        "eos": true,
+        "scores": [
+          0.9983929991722107,
+          0.9985425472259521,
+          2.6424366296851076e-05,
+          0.00046185730025172234
+        ]
+      },
+      "votes": [
+        [
+          0.9999946355819702,
+          2.2159371226848634e-08,
+          5.422219146566931e-06
+        ],
+        [
+          0.9999963045120239,
+          2.2159408530342262e-08,
+          3.7266393064783188e-06
+        ],
+        [
+          0.10375791788101196,
+          0.6765865683555603,
+          0.21965549886226654
+        ],
+        [
+          0.014063446782529354,
+          1.2824203622585628e-05,
+          0.9859237670898438
+        ],
+        [
+          4.2218598537147045e-06,
+          0.9997652173042297,
+          0.00023050572781357914
+        ],
+        [
+          2.7533631509868428e-05,
+          7.484417437808588e-05,
+          0.9998975992202759
+        ]
+      ]
+    }
+  ]
+}
