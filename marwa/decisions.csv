@@ -1,0 +1,57 @@
+set,source,option_0,option_1,target,baseline,path,final,outcome,released_english
+original,Kya Meera sirf Marwa gaati hai?,Does Meera sing only Marwa?,Is Meera the only one who sings Marwa?,0,,retry,0,correct,Does Meera sing only Marwa?
+original,Kya sirf Meera Marwa gaati hai?,Does Meera sing only Marwa?,Is Meera the only one who sings Marwa?,1,,retry,1,correct,Is Meera the only one who sings Marwa?
+original,क्या मीरा सिर्फ़ मारवा गाती है?,Does Meera sing only Marwa?,Is Meera the only one who sings Marwa?,0,,first,0,correct,Does Meera sing only Marwa?
+original,क्या सिर्फ़ मीरा मारवा गाती है?,Does Meera sing only Marwa?,Is Meera the only one who sings Marwa?,1,,defer,,abstain,
+original,Meera Marwa gaati hai.,Meera sings Marwa.,What do you mean by ‘Meera sings Marwa’?,0,,retry,0,correct,Meera sings Marwa.
+original,‘Meera Marwa gaati hai’ se aapka kya matlab hai?,Meera sings Marwa.,What do you mean by ‘Meera sings Marwa’?,1,,retry,1,correct,What do you mean by ‘Meera sings Marwa’?
+original,मीरा मारवा गाती है।,Meera sings Marwa.,What do you mean by ‘Meera sings Marwa’?,0,0,first,0,correct,Meera sings Marwa.
+original,‘मीरा मारवा गाती है’ से आपका क्या मतलब है?,Meera sings Marwa.,What do you mean by ‘Meera sings Marwa’?,1,,retry,1,correct,What do you mean by ‘Meera sings Marwa’?
+original,Kya Meera sirf Raag Marwa gaati hai?,Does Meera sing only Raag Marwa?,Is Meera the only one who sings Raag Marwa?,0,,retry,0,correct,Does Meera sing only Raag Marwa?
+original,Kya sirf Meera Raag Marwa gaati hai?,Does Meera sing only Raag Marwa?,Is Meera the only one who sings Raag Marwa?,1,,retry,1,correct,Is Meera the only one who sings Raag Marwa?
+original,क्या मीरा सिर्फ़ राग मारवा गाती है?,Does Meera sing only Raag Marwa?,Is Meera the only one who sings Raag Marwa?,0,0,first,0,correct,Does Meera sing only Raag Marwa?
+original,क्या सिर्फ़ मीरा राग मारवा गाती है?,Does Meera sing only Raag Marwa?,Is Meera the only one who sings Raag Marwa?,1,,defer,,abstain,
+original,Meera Raag Marwa gaati hai.,Meera sings Raag Marwa.,What do you mean by ‘Meera sings Raag Marwa’?,0,,defer,,abstain,
+original,‘Meera Raag Marwa gaati hai’ se aapka kya matlab hai?,Meera sings Raag Marwa.,What do you mean by ‘Meera sings Raag Marwa’?,1,,defer,,abstain,
+original,मीरा राग मारवा गाती है।,Meera sings Raag Marwa.,What do you mean by ‘Meera sings Raag Marwa’?,0,,retry,0,correct,Meera sings Raag Marwa.
+original,‘मीरा राग मारवा गाती है’ से आपका क्या मतलब है?,Meera sings Raag Marwa.,What do you mean by ‘Meera sings Raag Marwa’?,1,,retry,1,correct,What do you mean by ‘Meera sings Raag Marwa’?
+transfer,क्या नीलम सिर्फ़ राग यमन गाती है?,Does Neelam sing only Raag Yaman?,Is Neelam the only one who sings Raag Yaman?,0,0,retry,0,correct,Does Neelam sing only Raag Yaman?
+transfer,क्या सिर्फ़ नीलम राग यमन गाती है?,Does Neelam sing only Raag Yaman?,Is Neelam the only one who sings Raag Yaman?,1,,defer,,abstain,
+transfer,Kya Radha sirf Bhairavi gaati hai?,Does Radha sing only Bhairavi?,Is Radha the only one who sings Bhairavi?,0,,retry,0,correct,Does Radha sing only Bhairavi?
+transfer,Kya sirf Radha Bhairavi gaati hai?,Does Radha sing only Bhairavi?,Is Radha the only one who sings Bhairavi?,1,,retry,1,correct,Is Radha the only one who sings Bhairavi?
+transfer,Kya Kabir sirf tabla bajaata hai?,Does Kabir play only the tabla?,Is Kabir the only one who plays the tabla?,0,,defer,,abstain,
+transfer,Kya sirf Kabir tabla bajaata hai?,Does Kabir play only the tabla?,Is Kabir the only one who plays the tabla?,1,,defer,,abstain,
+transfer,क्या अमन सिर्फ़ सितार बजाता है?,Does Aman play only the sitar?,Is Aman the only one who plays the sitar?,0,,defer,,abstain,
+transfer,क्या सिर्फ़ अमन सितार बजाता है?,Does Aman play only the sitar?,Is Aman the only one who plays the sitar?,1,1,defer,,abstain,
+transfer,राधा राग भैरवी गाती है।,Radha sings Raag Bhairavi.,What do you mean by ‘Radha sings Raag Bhairavi’?,0,,defer,,abstain,
+transfer,‘राधा राग भैरवी गाती है’ से आपका क्या मतलब है?,Radha sings Raag Bhairavi.,What do you mean by ‘Radha sings Raag Bhairavi’?,1,,defer,,abstain,
+transfer,Neelam Yaman gaati hai.,Neelam sings Yaman.,What do you mean by ‘Neelam sings Yaman’?,0,,retry,0,correct,Neelam sings Yaman.
+transfer,‘Neelam Yaman gaati hai’ se aapka kya matlab hai?,Neelam sings Yaman.,What do you mean by ‘Neelam sings Yaman’?,1,,retry,1,correct,What do you mean by ‘Neelam sings Yaman’?
+transfer,Aman sitar bajaata hai.,Aman plays the sitar.,What do you mean by ‘Aman plays the sitar’?,0,0,first,0,correct,Aman plays the sitar.
+transfer,‘Aman sitar bajaata hai’ se aapka kya matlab hai?,Aman plays the sitar.,What do you mean by ‘Aman plays the sitar’?,1,1,defer,,abstain,
+transfer,कबीर तबला बजाता है।,Kabir plays the tabla.,What do you mean by ‘Kabir plays the tabla’?,0,0,first,0,correct,Kabir plays the tabla.
+transfer,‘कबीर तबला बजाता है’ से आपका क्या मतलब है?,Kabir plays the tabla.,What do you mean by ‘Kabir plays the tabla’?,1,,defer,,abstain,
+neither,क्या मीरा भी राग मारवा गाती है?,Does Meera sing only Raag Marwa?,Is Meera the only one who sings Raag Marwa?,,,defer,,abstain,
+neither,Kya Meera Raag Marwa gaati hai?,Does Meera sing only Raag Marwa?,Is Meera the only one who sings Raag Marwa?,,,defer,,abstain,
+neither,Kya Meera sirf Raag Yaman gaati hai?,Does Meera sing only Raag Marwa?,Is Meera the only one who sings Raag Marwa?,,,defer,,abstain,
+neither,क्या सिर्फ़ राधा राग मारवा गाती है?,Does Meera sing only Raag Marwa?,Is Meera the only one who sings Raag Marwa?,,,defer,,abstain,
+neither,मीरा राग मारवा नहीं गाती है।,Meera sings Raag Marwa.,What do you mean by ‘Meera sings Raag Marwa’?,,,defer,,abstain,
+neither,Meera Raag Marwa bajaati hai.,Meera sings Raag Marwa.,What do you mean by ‘Meera sings Raag Marwa’?,,,defer,,abstain,
+neither,‘Meera Raag Yaman gaati hai’ se aapka kya matlab hai?,Meera sings Raag Marwa.,What do you mean by ‘Meera sings Raag Marwa’?,,,defer,,abstain,
+neither,नीलम राग मारवा गाती है।,Meera sings Raag Marwa.,What do you mean by ‘Meera sings Raag Marwa’?,,,defer,,abstain,
+same_form,Kya Ritu sirf Raag Kafi gaati hai?,Does Ritu sing only Raag Kafi?,Does Ritu sing only Raag Desh?,0,,retry,0,correct,Does Ritu sing only Raag Kafi?
+same_form,Kya Ritu sirf Raag Desh gaati hai?,Does Ritu sing only Raag Kafi?,Does Ritu sing only Raag Desh?,1,1,retry,1,correct,Does Ritu sing only Raag Desh?
+same_form,Kya sirf Naina Bihag gaati hai?,Is Naina the only one who sings Bihag?,Is Uma the only one who sings Bihag?,0,,retry,0,correct,Is Naina the only one who sings Bihag?
+same_form,Kya sirf Uma Bihag gaati hai?,Is Naina the only one who sings Bihag?,Is Uma the only one who sings Bihag?,1,,retry,1,correct,Is Uma the only one who sings Bihag?
+same_form,Dev tabla bajaata hai.,Dev plays the tabla.,Dev plays the sitar.,0,0,retry,0,correct,Dev plays the tabla.
+same_form,Dev sitar bajaata hai.,Dev plays the tabla.,Dev plays the sitar.,1,1,first,1,correct,Dev plays the sitar.
+same_form,‘राधा मारवा गाती है’ से आपका क्या मतलब है?,What do you mean by ‘Radha sings Marwa’?,What do you mean by ‘Neelam sings Marwa’?,0,,retry,0,correct,What do you mean by ‘Radha sings Marwa’?
+same_form,‘नीलम मारवा गाती है’ से आपका क्या मतलब है?,What do you mean by ‘Radha sings Marwa’?,What do you mean by ‘Neelam sings Marwa’?,1,,retry,1,correct,What do you mean by ‘Neelam sings Marwa’?
+same_form,अमन यमन गाता है।,Aman sings Yaman.,Kabir sings Yaman.,0,,defer,,abstain,
+same_form,कबीर यमन गाता है।,Aman sings Yaman.,Kabir sings Yaman.,1,,defer,,abstain,
+same_form,क्या मीरा सिर्फ़ भैरवी गाती है?,Does Meera sing only Bhairavi?,Does Meera sing only Yaman?,0,,defer,,abstain,
+same_form,क्या मीरा सिर्फ़ यमन गाती है?,Does Meera sing only Bhairavi?,Does Meera sing only Yaman?,1,,defer,,abstain,
+same_neither,Kya Ritu sirf Raag Todi gaati hai?,Does Ritu sing only Raag Kafi?,Does Ritu sing only Raag Desh?,,,defer,,abstain,
+same_neither,Kya sirf Aditi Bihag gaati hai?,Is Naina the only one who sings Bihag?,Is Uma the only one who sings Bihag?,,,defer,,abstain,
+same_neither,‘मीरा भैरवी गाती है’ से आपका क्या मतलब है?,What do you mean by ‘Radha sings Bhairavi’?,What do you mean by ‘Neelam sings Bhairavi’?,,,defer,,abstain,
+same_neither,अमन राग भैरवी गाता है।,Aman sings Raag Marwa.,Aman sings Raag Yaman.,,,defer,,abstain,

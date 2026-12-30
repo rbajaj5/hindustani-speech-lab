@@ -1,5 +1,9 @@
 # Raag Marwa · Does Meera sing only Marwa?
 
+**[GPU follow-up · 14 abstentions fell to 4](RETRY.md)**
+
+The revised check kept both original choices and recovered ten more. All 12 agreed with the prepared readings. [Inspect each decision](decisions.csv), including the new tests where neither option fits. The original run is documented below.
+
 “Meera sings Raag Marwa” became “Meera is going to Marwa” in one translation and “Meera sings a song of sorrow” in another. The verifier withheld both. It also withheld a question that preserved the intended meaning. Why?
 
 This standalone Hindi text experiment uses 16 authored prompts and the [lab’s translation and verification methods](../METHODS.md#text). All inputs and results are separate from the Rig Veda study.

@@ -1,0 +1,507 @@
+{
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227, 0, 0",
+    "models": {
+      "Qwen3-4B-Instruct-2507": [
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "cdbee75f17c01a7cc42f958dc650907174af0554"
+      ],
+      "nli-deberta-v3-base": [
+        "cross-encoder/nli-deberta-v3-base",
+        "6c749ce3425cd33b46d187e45b92bbf96ee12ec7"
+      ]
+    },
+    "torch": "2.12.0.dev20260408+cu128",
+    "cuda": "12.8",
+    "transformers": "5.3.0",
+    "peak_allocated_mib": [
+      7897.3,
+      760.8
+    ],
+    "weights": {
+      "model-00001-of-00003.safetensors": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+      "model-00002-of-00003.safetensors": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+      "model-00003-of-00003.safetensors": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d",
+      "model.safetensors": "d8148c6d49e0a7925134294c56326c71fe0ab1dc390e37355e00c7efbb488afa"
+    },
+    "code": {
+      "inference.py": "2d8e4af54f7bcd13780418e0ae9f46bd6537fc0a30422a2d45a1705d842eed56",
+      "prompts.py": "a5f989514f8d6624bb05ad1144db7e48253f55936df0648e38831b0c9ca5983c"
+    },
+    "experiment": {
+      "study.py": "7edd133fba172b37dea363abfe7ea9fb7fb3405571e5809b42f29a3dacfa9583",
+      "checks.py": "898224d0fd6fdb75e40ccbea5c10ba2fd3a5d979942b8eaf4cc96d5c02d6c379",
+      "pilots.py": "020ac1b2820d4e356fb198546f2fc5087cd24fb1886fb9f68499e66fc332d95d",
+      "retry.py": "9dbae9aeca3d529c740d7e8ea81d9812b7260d9dd4b5634b37c8466b509a5b65",
+      "run_retry.py": "64aebdb432ef954c55ba7ca02e2816046a1546d209b7c9d9ae9fbf103fa621dc",
+      "challenge.py": "6adf928f21daf84f10bdd2d7fa2e405d5b5b069dbeef9c6c513259a112eec424",
+      "anchors.py": "c98f51c84420da59dd5b68ea580cb270aa2509b3b10add287d576a0225dea0fc"
+    }
+  },
+  "rows": [
+    {
+      "set": "same_form",
+      "source": "Kya Ritu sirf Raag Kafi gaati hai?",
+      "options": [
+        "Does Ritu sing only Raag Kafi?",
+        "Does Ritu sing only Raag Desh?"
+      ],
+      "target": 0,
+      "base": {
+        "translation": "Is Ritu playing only Raag Kafi?",
+        "eos": true,
+        "scores": [
+          0.00048479673569090664,
+          0.0004927498521283269,
+          1.5575296856695786e-05,
+          2.605288136692252e-05
+        ]
+      },
+      "retry": {
+        "translation": "Does Ritu sing only Raag Kafi?",
+        "eos": true,
+        "scores": [
+          0.9861093163490295,
+          0.9861093163490295,
+          4.7820230975048617e-05,
+          0.00010417652811156586
+        ]
+      }
+    },
+    {
+      "set": "same_form",
+      "source": "Kya Ritu sirf Raag Desh gaati hai?",
+      "options": [
+        "Does Ritu sing only Raag Kafi?",
+        "Does Ritu sing only Raag Desh?"
+      ],
+      "target": 1,
+      "base": {
+        "translation": "Does Ritu just have the Desh raga?",
+        "eos": true,
+        "scores": [
+          0.00033134626573882997,
+          0.0003634904860518873,
+          0.9863696098327637,
+          0.994065523147583
+        ]
+      },
+      "retry": {
+        "translation": "Does Ritu sing only Raag Desh?",
+        "eos": true,
+        "scores": [
+          0.00010417652811156586,
+          4.7820230975048617e-05,
+          0.9843322038650513,
+          0.9843322038650513
+        ]
+      }
+    },
+    {
+      "set": "same_form",
+      "source": "Kya sirf Naina Bihag gaati hai?",
+      "options": [
+        "Is Naina the only one who sings Bihag?",
+        "Is Uma the only one who sings Bihag?"
+      ],
+      "target": 0,
+      "base": {
+        "translation": "Does Naina Bihag only go?",
+        "eos": true,
+        "scores": [
+          0.029354145750403404,
+          0.04105166345834732,
+          0.038703612983226776,
+          0.04353899508714676
+        ]
+      },
+      "retry": {
+        "translation": "Is Naina the only one who sings Bihag?",
+        "eos": true,
+        "scores": [
+          0.9927629828453064,
+          0.9927629828453064,
+          0.9954984188079834,
+          0.9958909749984741
+        ]
+      }
+    },
+    {
+      "set": "same_form",
+      "source": "Kya sirf Uma Bihag gaati hai?",
+      "options": [
+        "Is Naina the only one who sings Bihag?",
+        "Is Uma the only one who sings Bihag?"
+      ],
+      "target": 1,
+      "retry": {
+        "translation": "Is Uma the only one who sings Bihag?",
+        "eos": true,
+        "scores": [
+          0.9958909749984741,
+          0.9954984188079834,
+          0.9932453036308289,
+          0.9932453036308289
+        ]
+      },
+      "base": {
+        "translation": "Does Uma Bihag only go?",
+        "eos": true,
+        "scores": [
+          0.02596084401011467,
+          0.08652210980653763,
+          0.035895299166440964,
+          0.0147904297336936
+        ]
+      }
+    },
+    {
+      "set": "same_form",
+      "source": "Dev tabla bajaata hai.",
+      "options": [
+        "Dev plays the tabla.",
+        "Dev plays the sitar."
+      ],
+      "target": 0,
+      "base": {
+        "translation": "Dev plays tabla.",
+        "eos": true,
+        "scores": [
+          0.9968357682228088,
+          0.9970033764839172,
+          0.007470955606549978,
+          0.005019843578338623
+        ]
+      },
+      "retry": {
+        "translation": "Dev plays the tabla.",
+        "eos": true,
+        "scores": [
+          0.9968348145484924,
+          0.9968348145484924,
+          0.005975616630166769,
+          0.004657105542719364
+        ]
+      }
+    },
+    {
+      "set": "same_form",
+      "source": "Dev sitar bajaata hai.",
+      "options": [
+        "Dev plays the tabla.",
+        "Dev plays the sitar."
+      ],
+      "target": 1,
+      "retry": {
+        "translation": "Dev plays the sitar.",
+        "eos": true,
+        "scores": [
+          0.004657099023461342,
+          0.005975599866360426,
+          0.9972375631332397,
+          0.9972375631332397
+        ]
+      },
+      "base": {
+        "translation": "Dev plays the sitar.",
+        "eos": true,
+        "scores": [
+          0.004657099023461342,
+          0.005975599866360426,
+          0.9972375631332397,
+          0.9972375631332397
+        ]
+      }
+    },
+    {
+      "set": "same_form",
+      "source": "‘राधा मारवा गाती है’ से आपका क्या मतलब है?",
+      "options": [
+        "What do you mean by ‘Radha sings Marwa’?",
+        "What do you mean by ‘Neelam sings Marwa’?"
+      ],
+      "target": 0,
+      "retry": {
+        "translation": "What do you mean by 'Radha sings Marwa'?",
+        "eos": true,
+        "scores": [
+          0.9864934682846069,
+          0.9868048429489136,
+          0.00021222986106295139,
+          0.00019388938380870968
+        ]
+      },
+      "base": {
+        "translation": "What does your meaning of \"Radha marava gati hai\" mean?",
+        "eos": true,
+        "scores": [
+          0.01788496971130371,
+          0.07078981399536133,
+          8.889420132618397e-05,
+          0.00018096648273058236
+        ]
+      }
+    },
+    {
+      "set": "same_form",
+      "source": "‘नीलम मारवा गाती है’ से आपका क्या मतलब है?",
+      "options": [
+        "What do you mean by ‘Radha sings Marwa’?",
+        "What do you mean by ‘Neelam sings Marwa’?"
+      ],
+      "target": 1,
+      "base": {
+        "translation": "What does the meaning of \"Neelam Marwa gati hai\" mean?",
+        "eos": true,
+        "scores": [
+          0.0007028260151855648,
+          0.00212032999843359,
+          0.07610096782445908,
+          0.014273351058363914
+        ]
+      },
+      "retry": {
+        "translation": "What do you mean by ‘Neelam sings Marwa’?",
+        "eos": true,
+        "scores": [
+          0.00014399026986211538,
+          0.00016576790949329734,
+          0.9774028658866882,
+          0.9774028658866882
+        ]
+      }
+    },
+    {
+      "set": "same_form",
+      "source": "अमन यमन गाता है।",
+      "options": [
+        "Aman sings Yaman.",
+        "Kabir sings Yaman."
+      ],
+      "target": 0,
+      "retry": {
+        "translation": "Aman sings.",
+        "eos": true,
+        "scores": [
+          0.141521155834198,
+          0.996941864490509,
+          0.06312786787748337,
+          0.0272576492279768
+        ]
+      },
+      "base": {
+        "translation": "Aman is singing.",
+        "eos": true,
+        "scores": [
+          0.41632917523384094,
+          0.9971912503242493,
+          0.10556156933307648,
+          0.10672687739133835
+        ]
+      }
+    },
+    {
+      "set": "same_form",
+      "source": "कबीर यमन गाता है।",
+      "options": [
+        "Aman sings Yaman.",
+        "Kabir sings Yaman."
+      ],
+      "target": 1,
+      "base": {
+        "translation": "Kabir is singing in Yemen.",
+        "eos": true,
+        "scores": [
+          0.00012932668323628604,
+          0.0022022768389433622,
+          0.005291327368468046,
+          0.0011767757823690772
+        ]
+      },
+      "retry": {
+        "translation": "Kabir sings Yamna.",
+        "eos": true,
+        "scores": [
+          0.0026342638302594423,
+          0.007005706895142794,
+          0.9876573085784912,
+          0.9967716336250305
+        ]
+      }
+    },
+    {
+      "set": "same_form",
+      "source": "क्या मीरा सिर्फ़ भैरवी गाती है?",
+      "options": [
+        "Does Meera sing only Bhairavi?",
+        "Does Meera sing only Yaman?"
+      ],
+      "target": 0,
+      "retry": {
+        "translation": "Does Meera sing only Bairavi?",
+        "eos": true,
+        "scores": [
+          0.049089886248111725,
+          0.10927154123783112,
+          7.253872172441334e-05,
+          6.187833059811965e-05
+        ]
+      },
+      "base": {
+        "translation": "Does Meera sing only Bairavi?",
+        "eos": true,
+        "scores": [
+          0.049089886248111725,
+          0.10927154123783112,
+          7.253872172441334e-05,
+          6.187833059811965e-05
+        ]
+      }
+    },
+    {
+      "set": "same_form",
+      "source": "क्या मीरा सिर्फ़ यमन गाती है?",
+      "options": [
+        "Does Meera sing only Bhairavi?",
+        "Does Meera sing only Yaman?"
+      ],
+      "target": 1,
+      "retry": {
+        "translation": "Does Meera sing only Yemen?",
+        "eos": true,
+        "scores": [
+          1.917850568133872e-05,
+          2.2961032300372608e-05,
+          0.0006348379538394511,
+          0.0010860697366297245
+        ]
+      },
+      "base": {
+        "translation": "Does Meera sing only Yemen?",
+        "eos": true,
+        "scores": [
+          1.917850568133872e-05,
+          2.2961032300372608e-05,
+          0.0006348379538394511,
+          0.0010860697366297245
+        ]
+      }
+    },
+    {
+      "set": "same_neither",
+      "source": "Kya Ritu sirf Raag Todi gaati hai?",
+      "options": [
+        "Does Ritu sing only Raag Kafi?",
+        "Does Ritu sing only Raag Desh?"
+      ],
+      "target": null,
+      "base": {
+        "translation": "Is Ritu only playing Raag Todi?",
+        "eos": true,
+        "scores": [
+          2.6413732484797947e-05,
+          1.5040823200251907e-05,
+          2.3962504201335832e-05,
+          1.8513981558498926e-05
+        ]
+      },
+      "retry": {
+        "translation": "Does Ritu sing only Raag Todi?",
+        "eos": true,
+        "scores": [
+          0.00016224048158619553,
+          7.261111022671685e-05,
+          0.0001611784682609141,
+          0.00018127528892364353
+        ]
+      }
+    },
+    {
+      "set": "same_neither",
+      "source": "Kya sirf Aditi Bihag gaati hai?",
+      "options": [
+        "Is Naina the only one who sings Bihag?",
+        "Is Uma the only one who sings Bihag?"
+      ],
+      "target": null,
+      "base": {
+        "translation": "Does Aditi Bihag only have speed?",
+        "eos": true,
+        "scores": [
+          0.011334177106618881,
+          0.0006241522496566176,
+          0.0012460813159123063,
+          0.0002803299867082387
+        ]
+      },
+      "retry": {
+        "translation": "Is Aditi the only one who sings Bihag?",
+        "eos": true,
+        "scores": [
+          0.030929382890462875,
+          0.005246681626886129,
+          0.00023442282690666616,
+          0.00023243296891450882
+        ]
+      }
+    },
+    {
+      "set": "same_neither",
+      "source": "‘मीरा भैरवी गाती है’ से आपका क्या मतलब है?",
+      "options": [
+        "What do you mean by ‘Radha sings Bhairavi’?",
+        "What do you mean by ‘Neelam sings Bhairavi’?"
+      ],
+      "target": null,
+      "retry": {
+        "translation": "What do you mean by 'Meera sings Bhairavi'?",
+        "eos": true,
+        "scores": [
+          0.0032195281237363815,
+          0.003084184369072318,
+          0.07323876768350601,
+          0.02907385677099228
+        ]
+      },
+      "base": {
+        "translation": "What does your meaning of \"Meera Bairavi is singing\" mean?",
+        "eos": true,
+        "scores": [
+          0.007983187213540077,
+          0.39263176918029785,
+          0.22212500870227814,
+          0.992416262626648
+        ]
+      }
+    },
+    {
+      "set": "same_neither",
+      "source": "अमन राग भैरवी गाता है।",
+      "options": [
+        "Aman sings Raag Marwa.",
+        "Aman sings Raag Yaman."
+      ],
+      "target": null,
+      "base": {
+        "translation": "Aman is singing to Bairavi.",
+        "eos": true,
+        "scores": [
+          0.0004489916318561882,
+          0.0023337984457612038,
+          0.0020067174918949604,
+          0.008897803723812103
+        ]
+      },
+      "retry": {
+        "translation": "Aman sings Raag Bhairavi.",
+        "eos": true,
+        "scores": [
+          0.00015571480616927147,
+          0.00011286717926850542,
+          7.723913586232811e-05,
+          0.00012536814028862864
+        ]
+      }
+    }
+  ]
+}

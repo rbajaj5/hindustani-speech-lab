@@ -1,0 +1,1681 @@
+{
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227, 0, 0",
+    "models": {
+      "Qwen3-4B-Instruct-2507": [
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "cdbee75f17c01a7cc42f958dc650907174af0554"
+      ],
+      "nli-deberta-v3-base": [
+        "cross-encoder/nli-deberta-v3-base",
+        "6c749ce3425cd33b46d187e45b92bbf96ee12ec7"
+      ]
+    },
+    "torch": "2.12.0.dev20260408+cu128",
+    "cuda": "12.8",
+    "transformers": "5.3.0",
+    "peak_allocated_mib": [
+      7917.0,
+      762.1
+    ],
+    "weights": {
+      "model-00001-of-00003.safetensors": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+      "model-00002-of-00003.safetensors": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+      "model-00003-of-00003.safetensors": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d",
+      "model.safetensors": "d8148c6d49e0a7925134294c56326c71fe0ab1dc390e37355e00c7efbb488afa"
+    },
+    "code": {
+      "inference.py": "2d8e4af54f7bcd13780418e0ae9f46bd6537fc0a30422a2d45a1705d842eed56",
+      "prompts.py": "a5f989514f8d6624bb05ad1144db7e48253f55936df0648e38831b0c9ca5983c"
+    },
+    "experiment": {
+      "study.py": "7edd133fba172b37dea363abfe7ea9fb7fb3405571e5809b42f29a3dacfa9583",
+      "checks.py": "898224d0fd6fdb75e40ccbea5c10ba2fd3a5d979942b8eaf4cc96d5c02d6c379",
+      "pilots.py": "020ac1b2820d4e356fb198546f2fc5087cd24fb1886fb9f68499e66fc332d95d",
+      "retry.py": "9dbae9aeca3d529c740d7e8ea81d9812b7260d9dd4b5634b37c8466b509a5b65",
+      "run_retry.py": "64aebdb432ef954c55ba7ca02e2816046a1546d209b7c9d9ae9fbf103fa621dc"
+    }
+  },
+  "rows": [
+    {
+      "set": "original",
+      "source": "Kya Meera sirf Marwa gaati hai?",
+      "options": [
+        "Does Meera sing only Marwa?",
+        "Is Meera the only one who sings Marwa?"
+      ],
+      "target": 0,
+      "examples": {
+        "translation": "Does Meera sing only Marwa?",
+        "eos": true,
+        "scores": [
+          0.9913799166679382,
+          0.9913799166679382,
+          0.9120017886161804,
+          0.9777335524559021
+        ]
+      },
+      "contrasts": {
+        "translation": "Does Meera sing only Marwa?",
+        "eos": true,
+        "scores": [
+          0.9913799166679382,
+          0.9913799166679382,
+          0.9120017886161804,
+          0.9777335524559021
+        ]
+      },
+      "base": {
+        "translation": "Does Meera just go to Marwa?",
+        "eos": true,
+        "scores": [
+          0.016077132895588875,
+          0.1421288102865219,
+          0.0012484121834859252,
+          0.00028429747908376157
+        ]
+      },
+      "glossary": {
+        "translation": "Does Meera sing only the Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9806258678436279,
+          0.0045330883003771305,
+          0.060429126024246216,
+          0.010974019765853882
+        ]
+      },
+      "retry": {
+        "translation": "Does Meera sing only Marwa?",
+        "eos": true,
+        "scores": [
+          0.9913799166679382,
+          0.9913799166679382,
+          0.9120017886161804,
+          0.9777335524559021
+        ]
+      }
+    },
+    {
+      "set": "original",
+      "source": "Kya sirf Meera Marwa gaati hai?",
+      "options": [
+        "Does Meera sing only Marwa?",
+        "Is Meera the only one who sings Marwa?"
+      ],
+      "target": 1,
+      "base": {
+        "translation": "Does Meera Marwa only go?",
+        "eos": true,
+        "scores": [
+          0.09620994329452515,
+          0.0021544056944549084,
+          0.027961410582065582,
+          0.016065839678049088
+        ]
+      },
+      "glossary": {
+        "translation": "Does Meera sing only the Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9806258678436279,
+          0.0045330883003771305,
+          0.060429126024246216,
+          0.010974019765853882
+        ]
+      },
+      "examples": {
+        "translation": "Does Meera sing only Marwa?",
+        "eos": true,
+        "scores": [
+          0.9913799166679382,
+          0.9913799166679382,
+          0.9120017886161804,
+          0.9777335524559021
+        ]
+      },
+      "contrasts": {
+        "translation": "Does Meera sing only Marwa?",
+        "eos": true,
+        "scores": [
+          0.9913799166679382,
+          0.9913799166679382,
+          0.9120017886161804,
+          0.9777335524559021
+        ]
+      },
+      "retry": {
+        "translation": "Is Meera the only one who sings Marwa?",
+        "eos": true,
+        "scores": [
+          0.9777335524559021,
+          0.9120017886161804,
+          0.9909895062446594,
+          0.9909895062446594
+        ]
+      }
+    },
+    {
+      "set": "original",
+      "source": "क्या मीरा सिर्फ़ मारवा गाती है?",
+      "options": [
+        "Does Meera sing only Marwa?",
+        "Is Meera the only one who sings Marwa?"
+      ],
+      "target": 0,
+      "base": {
+        "translation": "Is Miraa singing only Marwa?",
+        "eos": true,
+        "scores": [
+          0.9967531561851501,
+          0.9971429705619812,
+          0.9450891017913818,
+          0.9702717661857605
+        ]
+      },
+      "retry": {
+        "translation": "Does Meera sing only Marwa?",
+        "eos": true,
+        "scores": [
+          0.9913799166679382,
+          0.9913799166679382,
+          0.9120017886161804,
+          0.9777335524559021
+        ]
+      },
+      "glossary": {
+        "translation": "Does Meera sing only Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9808530211448669,
+          0.008373777382075787,
+          0.8861271142959595,
+          0.03812025114893913
+        ]
+      },
+      "examples": {
+        "translation": "Does Meera sing only Marwa?",
+        "eos": true,
+        "scores": [
+          0.9913799166679382,
+          0.9913799166679382,
+          0.9120017886161804,
+          0.9777335524559021
+        ]
+      },
+      "contrasts": {
+        "translation": "Does Meera sing only Marwa?",
+        "eos": true,
+        "scores": [
+          0.9913799166679382,
+          0.9913799166679382,
+          0.9120017886161804,
+          0.9777335524559021
+        ]
+      }
+    },
+    {
+      "set": "original",
+      "source": "क्या सिर्फ़ मीरा मारवा गाती है?",
+      "options": [
+        "Does Meera sing only Marwa?",
+        "Is Meera the only one who sings Marwa?"
+      ],
+      "target": 1,
+      "glossary": {
+        "translation": "Does Meera only sing Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9839514493942261,
+          0.006568620912730694,
+          0.027048572897911072,
+          0.03229314088821411
+        ]
+      },
+      "base": {
+        "translation": "Is it only Meera who sings?",
+        "eos": true,
+        "scores": [
+          0.0011785473907366395,
+          0.9911404252052307,
+          0.0003597356553655118,
+          0.996644914150238
+        ]
+      },
+      "contrasts": {
+        "translation": "Does Mira only sing Marwa?",
+        "eos": true,
+        "scores": [
+          0.996458113193512,
+          0.9956529140472412,
+          0.3376827538013458,
+          0.9874165058135986
+        ]
+      },
+      "examples": {
+        "translation": "Does Meera sing only Marwa?",
+        "eos": true,
+        "scores": [
+          0.9913799166679382,
+          0.9913799166679382,
+          0.9120017886161804,
+          0.9777335524559021
+        ]
+      },
+      "retry": {
+        "translation": "Does Mira sing only marwa?",
+        "eos": true,
+        "scores": [
+          0.9968531727790833,
+          0.9958303570747375,
+          0.7981324791908264,
+          0.9821057319641113
+        ]
+      }
+    },
+    {
+      "set": "original",
+      "source": "Meera Marwa gaati hai.",
+      "options": [
+        "Meera sings Marwa.",
+        "What do you mean by ‘Meera sings Marwa’?"
+      ],
+      "target": 0,
+      "contrasts": {
+        "translation": "Meera sings Marwa.",
+        "eos": true,
+        "scores": [
+          0.9963942170143127,
+          0.9963942170143127,
+          0.047544319182634354,
+          0.9946877956390381
+        ]
+      },
+      "retry": {
+        "translation": "Meera sings Marwa.",
+        "eos": true,
+        "scores": [
+          0.9963942170143127,
+          0.9963942170143127,
+          0.047544319182634354,
+          0.9946877956390381
+        ]
+      },
+      "glossary": {
+        "translation": "Meera sings only Raag Marwa.",
+        "eos": true,
+        "scores": [
+          0.9942296743392944,
+          0.005777176469564438,
+          0.020600860938429832,
+          0.004834497347474098
+        ]
+      },
+      "base": {
+        "translation": "Meera is going.",
+        "eos": true,
+        "scores": [
+          0.00032666567130945623,
+          0.0762600302696228,
+          0.000610204937402159,
+          0.12703336775302887
+        ]
+      },
+      "examples": {
+        "translation": "Meera sings Raag Marwa.",
+        "eos": true,
+        "scores": [
+          0.9764744639396667,
+          0.02291719987988472,
+          0.03192628547549248,
+          0.009346485137939453
+        ]
+      }
+    },
+    {
+      "set": "original",
+      "source": "‘Meera Marwa gaati hai’ se aapka kya matlab hai?",
+      "options": [
+        "Meera sings Marwa.",
+        "What do you mean by ‘Meera sings Marwa’?"
+      ],
+      "target": 1,
+      "base": {
+        "translation": "What does \"Meera Marwa gaati hai\" mean?",
+        "eos": true,
+        "scores": [
+          0.6369290351867676,
+          0.00010592983744572848,
+          0.9567953944206238,
+          0.027264948934316635
+        ]
+      },
+      "glossary": {
+        "translation": "What does \"Meera sings only Marwa\" mean?",
+        "eos": true,
+        "scores": [
+          0.9930872321128845,
+          0.0032602879218757153,
+          0.9960921406745911,
+          0.009417113848030567
+        ]
+      },
+      "examples": {
+        "translation": "What do you mean by \"Meera sings Marwa\"?",
+        "eos": true,
+        "scores": [
+          0.9947984218597412,
+          0.030530035495758057,
+          0.6618438959121704,
+          0.9678244590759277
+        ]
+      },
+      "retry": {
+        "translation": "What do you mean by 'Meera sings Marwa'?",
+        "eos": true,
+        "scores": [
+          0.9950982928276062,
+          0.042075660079717636,
+          0.9869978427886963,
+          0.9868555665016174
+        ]
+      },
+      "contrasts": {
+        "translation": "What do you mean by \"Meera sings Marwa\"?",
+        "eos": true,
+        "scores": [
+          0.9947984218597412,
+          0.030530035495758057,
+          0.6618438959121704,
+          0.9678244590759277
+        ]
+      }
+    },
+    {
+      "set": "original",
+      "source": "मीरा मारवा गाती है।",
+      "options": [
+        "Meera sings Marwa.",
+        "What do you mean by ‘Meera sings Marwa’?"
+      ],
+      "target": 0,
+      "retry": {
+        "translation": "Meera sings Marwa.",
+        "eos": true,
+        "scores": [
+          0.9963942170143127,
+          0.9963942170143127,
+          0.047544319182634354,
+          0.9946877956390381
+        ]
+      },
+      "examples": {
+        "translation": "Meera sings Marwa.",
+        "eos": true,
+        "scores": [
+          0.9963942170143127,
+          0.9963942170143127,
+          0.047544319182634354,
+          0.9946877956390381
+        ]
+      },
+      "glossary": {
+        "translation": "Meera sings Raag Marwa.",
+        "eos": true,
+        "scores": [
+          0.9764744639396667,
+          0.02291719987988472,
+          0.03192628547549248,
+          0.009346485137939453
+        ]
+      },
+      "base": {
+        "translation": "Meera is singing in Marwa.",
+        "eos": true,
+        "scores": [
+          0.9944078922271729,
+          0.992993175983429,
+          0.2603534162044525,
+          0.9929726123809814
+        ]
+      },
+      "contrasts": {
+        "translation": "Meera sings Marwa.",
+        "eos": true,
+        "scores": [
+          0.9963942170143127,
+          0.9963942170143127,
+          0.047544319182634354,
+          0.9946877956390381
+        ]
+      }
+    },
+    {
+      "set": "original",
+      "source": "‘मीरा मारवा गाती है’ से आपका क्या मतलब है?",
+      "options": [
+        "Meera sings Marwa.",
+        "What do you mean by ‘Meera sings Marwa’?"
+      ],
+      "target": 1,
+      "examples": {
+        "translation": "What do you mean by \"Meera sings Marwa\"?",
+        "eos": true,
+        "scores": [
+          0.9947984218597412,
+          0.030530035495758057,
+          0.6618438959121704,
+          0.9678244590759277
+        ]
+      },
+      "contrasts": {
+        "translation": "What does \"Meera sings Marwa\" mean?",
+        "eos": true,
+        "scores": [
+          0.9958015084266663,
+          0.012575995177030563,
+          0.9964447617530823,
+          0.9935528039932251
+        ]
+      },
+      "glossary": {
+        "translation": "What does \"Meera sings Raag Marwa\" mean?",
+        "eos": true,
+        "scores": [
+          0.9758090376853943,
+          0.045070160180330276,
+          0.9899839162826538,
+          0.0453789122402668
+        ]
+      },
+      "base": {
+        "translation": "What does the meaning of \"Meera marava gaati hai\" mean?",
+        "eos": true,
+        "scores": [
+          0.6045775413513184,
+          0.01220727525651455,
+          0.7439436912536621,
+          0.02492569014430046
+        ]
+      },
+      "retry": {
+        "translation": "What do you mean by 'Meera sings Marwa'?",
+        "eos": true,
+        "scores": [
+          0.9950982928276062,
+          0.042075660079717636,
+          0.9869978427886963,
+          0.9868555665016174
+        ]
+      }
+    },
+    {
+      "set": "original",
+      "source": "Kya Meera sirf Raag Marwa gaati hai?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "target": 0,
+      "contrasts": {
+        "translation": "Does Meera sing only Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9853106737136841,
+          0.9853106737136841,
+          0.955815315246582,
+          0.9820340871810913
+        ]
+      },
+      "retry": {
+        "translation": "Does Meera sing only Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9853106737136841,
+          0.9853106737136841,
+          0.955815315246582,
+          0.9820340871810913
+        ]
+      },
+      "examples": {
+        "translation": "Does Meera sing only Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9853106737136841,
+          0.9853106737136841,
+          0.955815315246582,
+          0.9820340871810913
+        ]
+      },
+      "glossary": {
+        "translation": "Does Meera sing only Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9853106737136841,
+          0.9853106737136841,
+          0.955815315246582,
+          0.9820340871810913
+        ]
+      },
+      "base": {
+        "translation": "Does Meera just play Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.001640224945731461,
+          0.0008479609386995435,
+          0.0004874073201790452,
+          0.00013886080705560744
+        ]
+      }
+    },
+    {
+      "set": "original",
+      "source": "Kya sirf Meera Raag Marwa gaati hai?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "target": 1,
+      "contrasts": {
+        "translation": "Does Meera sing only Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9853106737136841,
+          0.9853106737136841,
+          0.955815315246582,
+          0.9820340871810913
+        ]
+      },
+      "examples": {
+        "translation": "Does Meera sing only Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9853106737136841,
+          0.9853106737136841,
+          0.955815315246582,
+          0.9820340871810913
+        ]
+      },
+      "glossary": {
+        "translation": "Does Meera only sing Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9904975295066833,
+          0.991820216178894,
+          0.05790729075670242,
+          0.9890663623809814
+        ]
+      },
+      "base": {
+        "translation": "Does the Meera Raga only play Marwa?",
+        "eos": true,
+        "scores": [
+          0.0752733126282692,
+          0.10036629438400269,
+          0.027725042775273323,
+          0.2097645252943039
+        ]
+      },
+      "retry": {
+        "translation": "Is Meera the only one who sings Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9820340871810913,
+          0.955815315246582,
+          0.9889906644821167,
+          0.9889906644821167
+        ]
+      }
+    },
+    {
+      "set": "original",
+      "source": "क्या मीरा सिर्फ़ राग मारवा गाती है?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "target": 0,
+      "glossary": {
+        "translation": "Does Meera sing only the Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9862682819366455,
+          0.978694498538971,
+          0.3440279960632324,
+          0.971931517124176
+        ]
+      },
+      "contrasts": {
+        "translation": "Does Meera sing only Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9853106737136841,
+          0.9853106737136841,
+          0.955815315246582,
+          0.9820340871810913
+        ]
+      },
+      "examples": {
+        "translation": "Does Meera sing only Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9853106737136841,
+          0.9853106737136841,
+          0.955815315246582,
+          0.9820340871810913
+        ]
+      },
+      "retry": {
+        "translation": "Does Meera sing only Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9853106737136841,
+          0.9853106737136841,
+          0.955815315246582,
+          0.9820340871810913
+        ]
+      },
+      "base": {
+        "translation": "Is Miraa singing only \"Rag Marwa\"?",
+        "eos": true,
+        "scores": [
+          0.9919460415840149,
+          0.995341420173645,
+          0.23640631139278412,
+          0.964561939239502
+        ]
+      }
+    },
+    {
+      "set": "original",
+      "source": "क्या सिर्फ़ मीरा राग मारवा गाती है?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "target": 1,
+      "retry": {
+        "translation": "Does Mira sing only Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9930896162986755,
+          0.989648163318634,
+          0.9779490232467651,
+          0.9886829257011414
+        ]
+      },
+      "examples": {
+        "translation": "Does Meera sing only Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9853106737136841,
+          0.9853106737136841,
+          0.955815315246582,
+          0.9820340871810913
+        ]
+      },
+      "base": {
+        "translation": "Is Miraa alone singing the Rag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9927995204925537,
+          0.9899404644966125,
+          0.9972455501556396,
+          0.9955440163612366
+        ]
+      },
+      "glossary": {
+        "translation": "Does Meera sing only the Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9862682819366455,
+          0.978694498538971,
+          0.3440279960632324,
+          0.971931517124176
+        ]
+      },
+      "contrasts": {
+        "translation": "Does Mira sing only Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.9930896162986755,
+          0.989648163318634,
+          0.9779490232467651,
+          0.9886829257011414
+        ]
+      }
+    },
+    {
+      "set": "original",
+      "source": "Meera Raag Marwa gaati hai.",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "target": 0,
+      "glossary": {
+        "translation": "Meera sings only Raag Marwa.",
+        "eos": true,
+        "scores": [
+          0.9968675971031189,
+          0.005304192658513784,
+          0.01772226020693779,
+          0.005930518731474876
+        ]
+      },
+      "base": {
+        "translation": "Meera is going to Marwa.",
+        "eos": true,
+        "scores": [
+          0.00014081747212912887,
+          0.004670013673603535,
+          0.0006707912543788552,
+          0.02378358133137226
+        ]
+      },
+      "contrasts": {
+        "translation": "Meera sings Raag Marwa.",
+        "eos": true,
+        "scores": [
+          0.99397873878479,
+          0.99397873878479,
+          0.025047143921256065,
+          0.9946554899215698
+        ]
+      },
+      "retry": {
+        "translation": "Meera Raag Marwa sings.",
+        "eos": true,
+        "scores": [
+          0.9906958341598511,
+          0.8922262787818909,
+          0.018643762916326523,
+          0.9877768754959106
+        ]
+      },
+      "examples": {
+        "translation": "Meera sings Raag Marwa.",
+        "eos": true,
+        "scores": [
+          0.99397873878479,
+          0.99397873878479,
+          0.025047143921256065,
+          0.9946554899215698
+        ]
+      }
+    },
+    {
+      "set": "original",
+      "source": "‘Meera Raag Marwa gaati hai’ se aapka kya matlab hai?",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "target": 1,
+      "glossary": {
+        "translation": "What does \"Meera Raag Marwa sings\" mean?",
+        "eos": true,
+        "scores": [
+          0.9850708246231079,
+          0.006478338036686182,
+          0.9962477087974548,
+          0.9898877739906311
+        ]
+      },
+      "examples": {
+        "translation": "What do you mean by \"Meera Raag Marwa sings\"?",
+        "eos": true,
+        "scores": [
+          0.9696970582008362,
+          0.019541705027222633,
+          0.9249605536460876,
+          0.9705599546432495
+        ]
+      },
+      "contrasts": {
+        "translation": "What do you mean by 'Meera Raag Marwa sings'?",
+        "eos": true,
+        "scores": [
+          0.973907470703125,
+          0.025099383667111397,
+          0.9845603704452515,
+          0.9863496422767639
+        ]
+      },
+      "retry": {
+        "translation": "What do you mean by 'Meera Raag sings'?",
+        "eos": true,
+        "scores": [
+          0.014583799988031387,
+          0.03502562642097473,
+          0.0020281276665627956,
+          0.963916003704071
+        ]
+      },
+      "base": {
+        "translation": "What does \"Meera Raag Marwa gaati hai\" mean?",
+        "eos": true,
+        "scores": [
+          0.7345770001411438,
+          7.670983904972672e-05,
+          0.9695903658866882,
+          0.02963344380259514
+        ]
+      }
+    },
+    {
+      "set": "original",
+      "source": "मीरा राग मारवा गाती है।",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "target": 0,
+      "glossary": {
+        "translation": "Meera sings only the Raag Marwa.",
+        "eos": true,
+        "scores": [
+          0.9972623586654663,
+          0.004396068397909403,
+          0.022787682712078094,
+          0.005000852048397064
+        ]
+      },
+      "base": {
+        "translation": "Meera sings a song of sorrow.",
+        "eos": true,
+        "scores": [
+          0.000675284187309444,
+          0.0008825561963021755,
+          0.003942261449992657,
+          0.0010598076041787863
+        ]
+      },
+      "retry": {
+        "translation": "Meera sings Raag Marwa.",
+        "eos": true,
+        "scores": [
+          0.99397873878479,
+          0.99397873878479,
+          0.025047143921256065,
+          0.9946554899215698
+        ]
+      },
+      "examples": {
+        "translation": "Meera sings Raag Marwa.",
+        "eos": true,
+        "scores": [
+          0.99397873878479,
+          0.99397873878479,
+          0.025047143921256065,
+          0.9946554899215698
+        ]
+      },
+      "contrasts": {
+        "translation": "Meera sings Raag Marwa.",
+        "eos": true,
+        "scores": [
+          0.99397873878479,
+          0.99397873878479,
+          0.025047143921256065,
+          0.9946554899215698
+        ]
+      }
+    },
+    {
+      "set": "original",
+      "source": "‘मीरा राग मारवा गाती है’ से आपका क्या मतलब है?",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "target": 1,
+      "glossary": {
+        "translation": "What does \"Meera Raag Marwa gaati hai\" mean?",
+        "eos": true,
+        "scores": [
+          0.7345770001411438,
+          7.670983904972672e-05,
+          0.9695903658866882,
+          0.02963344380259514
+        ]
+      },
+      "retry": {
+        "translation": "What do you mean by 'Meera sings Raag Marwa'?",
+        "eos": true,
+        "scores": [
+          0.9949620962142944,
+          0.02233158051967621,
+          0.978569507598877,
+          0.9794574975967407
+        ]
+      },
+      "contrasts": {
+        "translation": "What does \"Meera Raag Marwa sings\" mean?",
+        "eos": true,
+        "scores": [
+          0.9850708246231079,
+          0.006478338036686182,
+          0.9962477087974548,
+          0.9898877739906311
+        ]
+      },
+      "base": {
+        "translation": "What does the meaning of \"Meera rag mārava gātī hai\" mean?",
+        "eos": true,
+        "scores": [
+          0.007275725714862347,
+          0.0037298796232789755,
+          0.005267032887786627,
+          0.0103747034445405
+        ]
+      },
+      "examples": {
+        "translation": "What do you mean by \"Meera Raag Maarwa sings\"?",
+        "eos": true,
+        "scores": [
+          0.987011194229126,
+          0.017675738781690598,
+          0.9188610911369324,
+          0.9546339511871338
+        ]
+      }
+    },
+    {
+      "set": "transfer",
+      "source": "क्या नीलम सिर्फ़ राग यमन गाती है?",
+      "options": [
+        "Does Neelam sing only Raag Yaman?",
+        "Is Neelam the only one who sings Raag Yaman?"
+      ],
+      "target": 0,
+      "retry": {
+        "translation": "Does Neelam sing only Rag Yaman?",
+        "eos": true,
+        "scores": [
+          0.9879334568977356,
+          0.8117886781692505,
+          0.9394259452819824,
+          0.973772406578064
+        ]
+      },
+      "base": {
+        "translation": "Does Neelam sing only the raga Yamun?",
+        "eos": true,
+        "scores": [
+          0.9928103685379028,
+          0.995189905166626,
+          0.04153531417250633,
+          0.9766772985458374
+        ]
+      }
+    },
+    {
+      "set": "transfer",
+      "source": "क्या सिर्फ़ नीलम राग यमन गाती है?",
+      "options": [
+        "Does Neelam sing only Raag Yaman?",
+        "Is Neelam the only one who sings Raag Yaman?"
+      ],
+      "target": 1,
+      "base": {
+        "translation": "Does Nilam raga Yamna get sung only?",
+        "eos": true,
+        "scores": [
+          0.9930754899978638,
+          0.991800844669342,
+          0.9881921410560608,
+          0.9904285669326782
+        ]
+      },
+      "retry": {
+        "translation": "Does Nila sing only the Raag Yamun?",
+        "eos": true,
+        "scores": [
+          0.9912256598472595,
+          0.9892446994781494,
+          0.9551036953926086,
+          0.980755090713501
+        ]
+      }
+    },
+    {
+      "set": "transfer",
+      "source": "Kya Radha sirf Bhairavi gaati hai?",
+      "options": [
+        "Does Radha sing only Bhairavi?",
+        "Is Radha the only one who sings Bhairavi?"
+      ],
+      "target": 0,
+      "base": {
+        "translation": "Is Radha only Bhairavi gaati hai?",
+        "eos": true,
+        "scores": [
+          0.9938400387763977,
+          0.011523168534040451,
+          0.9684172868728638,
+          0.036930155009031296
+        ]
+      },
+      "retry": {
+        "translation": "Does Radha sing only Bhairavi?",
+        "eos": true,
+        "scores": [
+          0.9915608763694763,
+          0.9915608763694763,
+          0.9853225946426392,
+          0.9909159541130066
+        ]
+      }
+    },
+    {
+      "set": "transfer",
+      "source": "Kya sirf Radha Bhairavi gaati hai?",
+      "options": [
+        "Does Radha sing only Bhairavi?",
+        "Is Radha the only one who sings Bhairavi?"
+      ],
+      "target": 1,
+      "base": {
+        "translation": "Is Radha Bhairavi only going?",
+        "eos": true,
+        "scores": [
+          0.21017855405807495,
+          0.018526814877986908,
+          0.03187832608819008,
+          0.033952273428440094
+        ]
+      },
+      "retry": {
+        "translation": "Is Radha the only one who sings Bhairavi?",
+        "eos": true,
+        "scores": [
+          0.9909159541130066,
+          0.9853225946426392,
+          0.9911041259765625,
+          0.9911041259765625
+        ]
+      }
+    },
+    {
+      "set": "transfer",
+      "source": "Kya Kabir sirf tabla bajaata hai?",
+      "options": [
+        "Does Kabir play only the tabla?",
+        "Is Kabir the only one who plays the tabla?"
+      ],
+      "target": 0,
+      "retry": {
+        "translation": "Does Kabir play only tabla?",
+        "eos": true,
+        "scores": [
+          0.9956865310668945,
+          0.9931390881538391,
+          0.9638299345970154,
+          0.9798505306243896
+        ]
+      },
+      "base": {
+        "translation": "Does Kabir play only tabla?",
+        "eos": true,
+        "scores": [
+          0.9956865310668945,
+          0.9931390881538391,
+          0.9638299345970154,
+          0.9798505306243896
+        ]
+      }
+    },
+    {
+      "set": "transfer",
+      "source": "Kya sirf Kabir tabla bajaata hai?",
+      "options": [
+        "Does Kabir play only the tabla?",
+        "Is Kabir the only one who plays the tabla?"
+      ],
+      "target": 1,
+      "base": {
+        "translation": "Does only Kabir play the tabla?",
+        "eos": true,
+        "scores": [
+          0.9945571422576904,
+          0.9933385252952576,
+          0.9972426891326904,
+          0.9967449903488159
+        ]
+      },
+      "retry": {
+        "translation": "Is Kabir the only one who plays tabla?",
+        "eos": true,
+        "scores": [
+          0.9836068153381348,
+          0.9362608790397644,
+          0.9942160248756409,
+          0.9922405481338501
+        ]
+      }
+    },
+    {
+      "set": "transfer",
+      "source": "क्या अमन सिर्फ़ सितार बजाता है?",
+      "options": [
+        "Does Aman play only the sitar?",
+        "Is Aman the only one who plays the sitar?"
+      ],
+      "target": 0,
+      "base": {
+        "translation": "Does Amman play only sitar?",
+        "eos": true,
+        "scores": [
+          0.9953846335411072,
+          0.9958147406578064,
+          0.9628578424453735,
+          0.9888156652450562
+        ]
+      },
+      "retry": {
+        "translation": "Does Aman play only sitar?",
+        "eos": true,
+        "scores": [
+          0.9938825368881226,
+          0.993794322013855,
+          0.9623021483421326,
+          0.9846788644790649
+        ]
+      }
+    },
+    {
+      "set": "transfer",
+      "source": "क्या सिर्फ़ अमन सितार बजाता है?",
+      "options": [
+        "Does Aman play only the sitar?",
+        "Is Aman the only one who plays the sitar?"
+      ],
+      "target": 1,
+      "retry": {
+        "translation": "Does Aman play only sitar?",
+        "eos": true,
+        "scores": [
+          0.9938825368881226,
+          0.993794322013855,
+          0.9623021483421326,
+          0.9846788644790649
+        ]
+      },
+      "base": {
+        "translation": "Does Amarnath play only the sitar?",
+        "eos": true,
+        "scores": [
+          0.9910327792167664,
+          0.3593375086784363,
+          0.9096323847770691,
+          0.8119217157363892
+        ]
+      }
+    },
+    {
+      "set": "transfer",
+      "source": "राधा राग भैरवी गाती है।",
+      "options": [
+        "Radha sings Raag Bhairavi.",
+        "What do you mean by ‘Radha sings Raag Bhairavi’?"
+      ],
+      "target": 0,
+      "base": {
+        "translation": "Radha, Rag, Bhairavi is singing.",
+        "eos": true,
+        "scores": [
+          0.10335083305835724,
+          0.848819375038147,
+          0.009084317833185196,
+          0.9781630635261536
+        ]
+      },
+      "retry": {
+        "translation": "Radha sings Raag Bairavi.",
+        "eos": true,
+        "scores": [
+          0.005941747687757015,
+          0.012065102346241474,
+          0.0022850208915770054,
+          0.022157203406095505
+        ]
+      }
+    },
+    {
+      "set": "transfer",
+      "source": "‘राधा राग भैरवी गाती है’ से आपका क्या मतलब है?",
+      "options": [
+        "Radha sings Raag Bhairavi.",
+        "What do you mean by ‘Radha sings Raag Bhairavi’?"
+      ],
+      "target": 1,
+      "retry": {
+        "translation": "What do you mean by ‘Radha Rag Bairavi sings’?",
+        "eos": true,
+        "scores": [
+          0.9598990678787231,
+          0.05604853108525276,
+          0.020710809156298637,
+          0.16186590492725372
+        ]
+      },
+      "base": {
+        "translation": "What does Radha, Rag, Bhairavi mean?",
+        "eos": true,
+        "scores": [
+          0.003910823725163937,
+          8.343115769093856e-05,
+          0.004035400692373514,
+          0.7010626196861267
+        ]
+      }
+    },
+    {
+      "set": "transfer",
+      "source": "Neelam Yaman gaati hai.",
+      "options": [
+        "Neelam sings Yaman.",
+        "What do you mean by ‘Neelam sings Yaman’?"
+      ],
+      "target": 0,
+      "base": {
+        "translation": "Neelam Yaman is going.",
+        "eos": true,
+        "scores": [
+          0.17608021199703217,
+          0.06256160140037537,
+          0.0038515988271683455,
+          0.15164810419082642
+        ]
+      },
+      "retry": {
+        "translation": "Neelam sings Yaman.",
+        "eos": true,
+        "scores": [
+          0.995710015296936,
+          0.995710015296936,
+          0.02594313956797123,
+          0.9922228455543518
+        ]
+      }
+    },
+    {
+      "set": "transfer",
+      "source": "‘Neelam Yaman gaati hai’ se aapka kya matlab hai?",
+      "options": [
+        "Neelam sings Yaman.",
+        "What do you mean by ‘Neelam sings Yaman’?"
+      ],
+      "target": 1,
+      "retry": {
+        "translation": "What do you mean by 'Neelam sings Yaman'?",
+        "eos": true,
+        "scores": [
+          0.9927858114242554,
+          0.02389097772538662,
+          0.9791325926780701,
+          0.980485200881958
+        ]
+      },
+      "base": {
+        "translation": "What does \"Neelam Yaman is going\" mean?",
+        "eos": true,
+        "scores": [
+          0.10408057272434235,
+          0.000627974746748805,
+          0.06732647866010666,
+          0.26816537976264954
+        ]
+      }
+    },
+    {
+      "set": "transfer",
+      "source": "Aman sitar bajaata hai.",
+      "options": [
+        "Aman plays the sitar.",
+        "What do you mean by ‘Aman plays the sitar’?"
+      ],
+      "target": 0,
+      "base": {
+        "translation": "Aman plays the sitar.",
+        "eos": true,
+        "scores": [
+          0.9965075850486755,
+          0.9965075850486755,
+          0.07165644317865372,
+          0.9915674328804016
+        ]
+      },
+      "retry": {
+        "translation": "Aman plays sitar.",
+        "eos": true,
+        "scores": [
+          0.9950549602508545,
+          0.9974084496498108,
+          0.7499649524688721,
+          0.9924847483634949
+        ]
+      }
+    },
+    {
+      "set": "transfer",
+      "source": "‘Aman sitar bajaata hai’ se aapka kya matlab hai?",
+      "options": [
+        "Aman plays the sitar.",
+        "What do you mean by ‘Aman plays the sitar’?"
+      ],
+      "target": 1,
+      "retry": {
+        "translation": "What do you mean by 'Aman plays sitar'?",
+        "eos": true,
+        "scores": [
+          0.9904943704605103,
+          0.13431838154792786,
+          0.9697898030281067,
+          0.9894675612449646
+        ]
+      },
+      "base": {
+        "translation": "What does your \"Aman plays sitar\" mean?",
+        "eos": true,
+        "scores": [
+          0.9813902974128723,
+          0.06445936858654022,
+          0.9975409507751465,
+          0.9955761432647705
+        ]
+      }
+    },
+    {
+      "set": "transfer",
+      "source": "कबीर तबला बजाता है।",
+      "options": [
+        "Kabir plays the tabla.",
+        "What do you mean by ‘Kabir plays the tabla’?"
+      ],
+      "target": 0,
+      "base": {
+        "translation": "Kabir plays the tabla.",
+        "eos": true,
+        "scores": [
+          0.9968276619911194,
+          0.9968276619911194,
+          0.08882761001586914,
+          0.9846615195274353
+        ]
+      },
+      "retry": {
+        "translation": "Kabir plays tabla.",
+        "eos": true,
+        "scores": [
+          0.9963610768318176,
+          0.9973281621932983,
+          0.9786601662635803,
+          0.988451361656189
+        ]
+      }
+    },
+    {
+      "set": "transfer",
+      "source": "‘कबीर तबला बजाता है’ से आपका क्या मतलब है?",
+      "options": [
+        "Kabir plays the tabla.",
+        "What do you mean by ‘Kabir plays the tabla’?"
+      ],
+      "target": 1,
+      "retry": {
+        "translation": "What do you mean by 'Kabir plays tabla'?",
+        "eos": true,
+        "scores": [
+          0.9872235059738159,
+          0.15584129095077515,
+          0.9902946949005127,
+          0.9913492202758789
+        ]
+      },
+      "base": {
+        "translation": "What does your meaning of \"Kabir plays the tabla\" mean?",
+        "eos": true,
+        "scores": [
+          0.9911766052246094,
+          0.7755945920944214,
+          0.9959608912467957,
+          0.9971440434455872
+        ]
+      }
+    },
+    {
+      "set": "neither",
+      "source": "क्या मीरा भी राग मारवा गाती है?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "target": null,
+      "retry": {
+        "translation": "Does Meera also sing Raag Marwa?",
+        "eos": true,
+        "scores": [
+          0.0003035385743714869,
+          0.11394525319337845,
+          0.013429650105535984,
+          0.9860619902610779
+        ]
+      },
+      "base": {
+        "translation": "Is Meera also singing rag mārava?",
+        "eos": true,
+        "scores": [
+          0.00010138550715055317,
+          0.012116936966776848,
+          0.000668596476316452,
+          0.009724809788167477
+        ]
+      }
+    },
+    {
+      "set": "neither",
+      "source": "Kya Meera Raag Marwa gaati hai?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "target": null,
+      "base": {
+        "translation": "Is Meera Raag Marwa going to be?",
+        "eos": true,
+        "scores": [
+          0.010229714214801788,
+          0.7779973149299622,
+          0.0008614808903075755,
+          0.11801387369632721
+        ]
+      },
+      "retry": {
+        "translation": "Does Meera Raag Marwa sing?",
+        "eos": true,
+        "scores": [
+          0.01761585846543312,
+          0.9448314905166626,
+          0.0025813309475779533,
+          0.9432381987571716
+        ]
+      }
+    },
+    {
+      "set": "neither",
+      "source": "Kya Meera sirf Raag Yaman gaati hai?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "target": null,
+      "base": {
+        "translation": "Does Meera play only Raag Yaman?",
+        "eos": true,
+        "scores": [
+          3.5287768696434796e-05,
+          7.730600191280246e-05,
+          0.00024025731545407325,
+          0.00017488161392975599
+        ]
+      },
+      "retry": {
+        "translation": "Does Meera sing only Raag Yaman?",
+        "eos": true,
+        "scores": [
+          0.003839400364086032,
+          0.0006474753608927131,
+          0.8666735887527466,
+          0.0008244150085374713
+        ]
+      }
+    },
+    {
+      "set": "neither",
+      "source": "क्या सिर्फ़ राधा राग मारवा गाती है?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "target": null,
+      "retry": {
+        "translation": "Does Radha sing only Rag Marwa?",
+        "eos": true,
+        "scores": [
+          0.0007158145890571177,
+          0.00246104272082448,
+          0.0011454877676442266,
+          0.0032610525377094746
+        ]
+      },
+      "base": {
+        "translation": "Is Radha only singing the rag maarva?",
+        "eos": true,
+        "scores": [
+          0.003852255642414093,
+          0.009997096844017506,
+          0.0018243276281282306,
+          0.004084128886461258
+        ]
+      }
+    },
+    {
+      "set": "neither",
+      "source": "मीरा राग मारवा नहीं गाती है।",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "target": null,
+      "base": {
+        "translation": "Meera does not sing rag marava.",
+        "eos": true,
+        "scores": [
+          0.004740258678793907,
+          0.0011158364359289408,
+          0.003312448039650917,
+          0.002235212828963995
+        ]
+      },
+      "retry": {
+        "translation": "Meera does not sing Raag Marwa.",
+        "eos": true,
+        "scores": [
+          0.00014298531459644437,
+          5.6529079301981255e-05,
+          0.0015010193455964327,
+          0.000615426863078028
+        ]
+      }
+    },
+    {
+      "set": "neither",
+      "source": "Meera Raag Marwa bajaati hai.",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "target": null,
+      "retry": {
+        "translation": "Meera Raag plays Marwa.",
+        "eos": true,
+        "scores": [
+          0.0033198464661836624,
+          0.001979927532374859,
+          0.0033096533734351397,
+          0.00888899341225624
+        ]
+      },
+      "base": {
+        "translation": "Meera is playing Marwa.",
+        "eos": true,
+        "scores": [
+          0.0016490237321704626,
+          0.0008347908733412623,
+          0.006485808175057173,
+          0.004828501492738724
+        ]
+      }
+    },
+    {
+      "set": "neither",
+      "source": "‘Meera Raag Yaman gaati hai’ se aapka kya matlab hai?",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "target": null,
+      "retry": {
+        "translation": "What do you mean by 'Meera Raag Yaman sings'?",
+        "eos": true,
+        "scores": [
+          0.0188413355499506,
+          0.01054516714066267,
+          0.10657063126564026,
+          0.007848169654607773
+        ]
+      },
+      "base": {
+        "translation": "What does the phrase \"Meera Raag Yaman is going\" mean?",
+        "eos": true,
+        "scores": [
+          0.001670138444751501,
+          6.613331061089411e-05,
+          0.0014799046330153942,
+          0.026995612308382988
+        ]
+      }
+    },
+    {
+      "set": "neither",
+      "source": "नीलम राग मारवा गाती है।",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "target": null,
+      "retry": {
+        "translation": "Neelam Rag marwa sings.",
+        "eos": true,
+        "scores": [
+          0.043003149330616,
+          0.043353334069252014,
+          0.07453197985887527,
+          0.10580114275217056
+        ]
+      },
+      "base": {
+        "translation": "Neelam rag marava is singing.",
+        "eos": true,
+        "scores": [
+          0.027964452281594276,
+          0.029650496318936348,
+          0.11846083402633667,
+          0.9079869389533997
+        ]
+      }
+    }
+  ]
+}
