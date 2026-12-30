@@ -1,5 +1,9 @@
 # Raag Marwa · Does Meera sing only Marwa?
 
+**[All ten remaining answers recovered](scope/README.md)**
+
+After one false positive on the first new test, a revised rule added five correct choices on a second independent test. Correct choices rose from 12 to 17 out of 24. Both the previous and revised methods made the same station-type error. [Compare every decision](scope/validation/decisions.csv).
+
 **[All nine remaining answers recovered, with no gain on fresh patterns](contrast/README.md)**
 
 The glossary and revised language checks recovered the nine answerable deferrals. On 32 fresh cases, both methods selected the same 14 correct answers and withheld 18. No wrong answers were released in either set. [Inspect the comparison](contrast/decisions.csv).

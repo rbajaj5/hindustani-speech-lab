@@ -1,5 +1,7 @@
 # Can we recover the nine remaining answers?
 
+[Next experiment](../scope/README.md) · The follow-up recovered the ten remaining answers, recorded a false positive on new sentences and tested a revision on a second independent set.
+
 **Yes on the examples used to develop the method.** The revised checks recovered all nine deferred answers and withheld the eight cases with no valid choice. **The gain did not carry over to 32 fresh sentences.** Both methods answered the same 14 of 24 answerable cases. Neither released a wrong answer.
 
 [Decisions for all 212 inputs](decisions.csv) · [Fresh sentences](unseen.json) · [Frozen plan](PLAN.md) · [Selection rule](policy.py) · [Earlier study](../transfer/README.md)

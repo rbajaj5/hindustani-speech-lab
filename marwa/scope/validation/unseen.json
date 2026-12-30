@@ -1,0 +1,290 @@
+[
+  {
+    "family": "source_destination",
+    "source": "कीर्तन के लिए दोनों रागी गाँव से शहर के गुरुद्वारे आए।",
+    "options": [
+      "The two ragis came from the village to the gurdwara in the city for kirtan.",
+      "The two ragis came from the city to the gurdwara in the village for kirtan."
+    ],
+    "target": 0
+  },
+  {
+    "family": "source_destination",
+    "source": "Kirtan ke baad dono raagi gurdware ke hall se aangan mein gaye.",
+    "options": [
+      "After kirtan, the two ragis went from the courtyard into the hall at the gurdwara.",
+      "After kirtan, the two ragis went from the hall into the courtyard at the gurdwara."
+    ],
+    "target": 1
+  },
+  {
+    "family": "source_destination",
+    "source": "Dono raagi kirtan ke liye bus adde se seedhe gurdware aaye.",
+    "options": [
+      "The two ragis came straight from the train station to the gurdwara for kirtan.",
+      "The two ragis went straight from the gurdwara to the bus station after kirtan."
+    ],
+    "target": null
+  },
+  {
+    "family": "source_destination",
+    "source": "कीर्तन के बाद तीनों रागी गुरुद्वारे से पैदल बस अड्डे तक गए।",
+    "options": [
+      "After kirtan, all three ragis walked from the bus station to the gurdwara.",
+      "After kirtan, all three ragis walked from the gurdwara to the bus station."
+    ],
+    "target": 1
+  },
+  {
+    "family": "attempt",
+    "source": "Dono raagiyon ne gurdware mein kirtan se pehle mic theek karne ki koshish ki.",
+    "options": [
+      "The two ragis tried to fix the microphone before kirtan at the gurdwara.",
+      "The two ragis tried to replace the microphone before kirtan at the gurdwara."
+    ],
+    "target": 0
+  },
+  {
+    "family": "attempt",
+    "source": "गुरुद्वारे में कीर्तन के बाद बच्चों ने रागियों के साथ शबद गाने की कोशिश की।",
+    "options": [
+      "The children tried to sing a shabad with the ragis before kirtan at the gurdwara.",
+      "The children tried to sing a shabad on their own after kirtan at the gurdwara."
+    ],
+    "target": null
+  },
+  {
+    "family": "attempt",
+    "source": "कीर्तन के दौरान रागियों ने गुरुद्वारे में माइक की आवाज़ कम करने की कोशिश की।",
+    "options": [
+      "The ragis tried to turn up the microphone during kirtan at the gurdwara.",
+      "The ragis tried to turn down the microphone during kirtan at the gurdwara."
+    ],
+    "target": 1
+  },
+  {
+    "family": "attempt",
+    "source": "Bachchon ne gurdware mein kirtan ke dauraan raagiyon ke saath taal milaane ki koshish ki.",
+    "options": [
+      "The children tried to keep time with the ragis during kirtan at the gurdwara.",
+      "The ragis tried to keep time with the children during kirtan at the gurdwara."
+    ],
+    "target": 0
+  },
+  {
+    "family": "respectively",
+    "source": "गुरुद्वारे में सुबह और शाम के कीर्तन में क्रमशः दो और चार रागी शामिल हुए।",
+    "options": [
+      "Two ragis took part in the morning kirtan at the gurdwara and three in the evening kirtan.",
+      "Four ragis took part in the morning kirtan at the gurdwara and two in the evening kirtan."
+    ],
+    "target": null
+  },
+  {
+    "family": "respectively",
+    "source": "Gurdware mein kirtan ke dauraan pehle aur doosre raagi ne kramashah tabla aur harmonium bajaaya.",
+    "options": [
+      "During kirtan at the gurdwara, the first ragi played the harmonium and the second played the tabla.",
+      "During kirtan at the gurdwara, the first ragi played the tabla and the second played the harmonium."
+    ],
+    "target": 1
+  },
+  {
+    "family": "respectively",
+    "source": "रागियों ने गुरुद्वारे में शनिवार और रविवार को क्रमशः एक और दो घंटे तक कीर्तन किया।",
+    "options": [
+      "The ragis performed kirtan at the gurdwara for one hour on Saturday and two hours on Sunday.",
+      "The ragis performed kirtan at the gurdwara for two hours on Saturday and one hour on Sunday."
+    ],
+    "target": 0
+  },
+  {
+    "family": "respectively",
+    "source": "Gurdware mein subah aur shaam ke kirtan mein raagiyon ne kramashah teen aur paanch shabad gaaye.",
+    "options": [
+      "The ragis sang five shabads during the morning kirtan at the gurdwara and three in the evening.",
+      "The ragis sang three shabads during the morning kirtan at the gurdwara and five in the evening."
+    ],
+    "target": 1
+  },
+  {
+    "family": "perceived_action",
+    "source": "हमने दोनों रागियों को गुरुद्वारे में कीर्तन करते देखा।",
+    "options": [
+      "We saw the two ragis performing kirtan at the gurdwara.",
+      "The two ragis saw us performing kirtan at the gurdwara."
+    ],
+    "target": 0
+  },
+  {
+    "family": "perceived_action",
+    "source": "Humne bachchon ko gurdware mein raagiyon ke saath gaate suna.",
+    "options": [
+      "We heard the children singing with the ragis at the gurdwara.",
+      "The children heard us singing with the ragis at the gurdwara."
+    ],
+    "target": 0
+  },
+  {
+    "family": "perceived_action",
+    "source": "गुरुद्वारे में कीर्तन से पहले बच्चों ने रागियों को साज़ मिलाते देखा।",
+    "options": [
+      "The ragis saw the children tuning their instruments before kirtan at the gurdwara.",
+      "The children saw the ragis tuning their instruments before kirtan at the gurdwara."
+    ],
+    "target": 1
+  },
+  {
+    "family": "perceived_action",
+    "source": "Dono raagiyon ne bachchon ko gurdware mein kirtan ke baad tabla bajaate suna.",
+    "options": [
+      "The two ragis heard the children playing the harmonium after kirtan at the gurdwara.",
+      "The two ragis heard the children playing the tabla before kirtan at the gurdwara."
+    ],
+    "target": null
+  },
+  {
+    "family": "readiness",
+    "source": "क्या दोनों रागी गुरुद्वारे में कीर्तन शुरू करने के लिए तैयार हैं?",
+    "options": [
+      "Are the two ragis ready to finish the kirtan at the gurdwara?",
+      "Are the two ragis ready to start the kirtan at the gurdwara?"
+    ],
+    "target": 1
+  },
+  {
+    "family": "readiness",
+    "source": "गुरुद्वारे में कीर्तन के लिए अब तीनों रागी तैयार हैं।",
+    "options": [
+      "Only two of the three ragis are ready for kirtan at the gurdwara now.",
+      "None of the three ragis are ready for kirtan at the gurdwara yet."
+    ],
+    "target": null
+  },
+  {
+    "family": "readiness",
+    "source": "Kya gurdware mein kirtan ke liye raagiyon ke saaz taiyaar hain?",
+    "options": [
+      "Are the ragis ready to tune their instruments for kirtan at the gurdwara?",
+      "Are the ragis' instruments ready for kirtan at the gurdwara?"
+    ],
+    "target": 1
+  },
+  {
+    "family": "readiness",
+    "source": "Dono raagi gurdware mein agla shabad gaane ke liye taiyaar the.",
+    "options": [
+      "The two ragis were ready to sing the next shabad at the gurdwara.",
+      "The two ragis were ready to repeat the previous shabad at the gurdwara."
+    ],
+    "target": 0
+  },
+  {
+    "family": "cessation",
+    "source": "Gurdware mein kirtan ke beech mein dono raagiyon ne mic ka istemaal karna band kar diya.",
+    "options": [
+      "The two ragis stopped using the microphone partway through the kirtan at the gurdwara.",
+      "The two ragis started using the microphone partway through the kirtan at the gurdwara."
+    ],
+    "target": 0
+  },
+  {
+    "family": "cessation",
+    "source": "Gurdware mein kirtan ke dauraan bachchon ne raagiyon ke saath gaana band kar diya.",
+    "options": [
+      "The children started singing along with the ragis during kirtan at the gurdwara.",
+      "During kirtan at the gurdwara, the ragis stopped singing while the children kept singing."
+    ],
+    "target": null
+  },
+  {
+    "family": "cessation",
+    "source": "इस गुरुद्वारे में रागियों ने अब शनिवार को कीर्तन करना बंद कर दिया है।",
+    "options": [
+      "The ragis have stopped performing kirtan at this gurdwara on Saturdays.",
+      "The ragis have stopped performing kirtan at this gurdwara on Sundays."
+    ],
+    "target": 0
+  },
+  {
+    "family": "cessation",
+    "source": "दोनों रागियों ने कीर्तन से पहले गुरुद्वारे में रियाज़ करना बंद कर दिया है।",
+    "options": [
+      "The two ragis have stopped practicing at the gurdwara after kirtan.",
+      "The two ragis have stopped practicing at the gurdwara before kirtan."
+    ],
+    "target": 1
+  },
+  {
+    "family": "opportunity",
+    "source": "Dono raagiyon ko pehli baar is gurdware mein kirtan karne ka mauka mila.",
+    "options": [
+      "The two ragis got a second chance to perform kirtan at this gurdwara.",
+      "The two ragis got their first chance to perform kirtan at this gurdwara."
+    ],
+    "target": 1
+  },
+  {
+    "family": "opportunity",
+    "source": "क्या बच्चों को गुरुद्वारे में रागियों के साथ कीर्तन करने का मौका मिला?",
+    "options": [
+      "Did the children get a chance to perform kirtan with the ragis at the gurdwara?",
+      "Did the children get a chance to perform kirtan on their own at the gurdwara?"
+    ],
+    "target": 0
+  },
+  {
+    "family": "opportunity",
+    "source": "गुरुद्वारे में कीर्तन के बाद हमें रागियों से मिलने का अवसर मिला।",
+    "options": [
+      "We had a chance to meet the ragis at the gurdwara before kirtan.",
+      "We had a chance to sing with the ragis at the gurdwara after kirtan."
+    ],
+    "target": null
+  },
+  {
+    "family": "opportunity",
+    "source": "Bachchon ko gurdware mein kirtan ke dauraan raagiyon ke saath tabla bajaane ka mauka mila.",
+    "options": [
+      "The children got a chance to play the tabla with the ragis during kirtan at the gurdwara.",
+      "The children got a chance to play the harmonium with the ragis during kirtan at the gurdwara."
+    ],
+    "target": 0
+  },
+  {
+    "family": "existential_query",
+    "source": "क्या आज गुरुद्वारे में किसी रागी ने सारंगी बजाई?",
+    "options": [
+      "Did every ragi play the sarangi at the gurdwara today?",
+      "Did any ragi play the sarangi at the gurdwara today?"
+    ],
+    "target": 1
+  },
+  {
+    "family": "existential_query",
+    "source": "Kya kisi ne gurdware mein dono raagiyon ka kirtan suna?",
+    "options": [
+      "Did everyone at the gurdwara hear the two ragis perform kirtan?",
+      "Did anyone at the gurdwara hear the two ragis perform kirtan?"
+    ],
+    "target": 1
+  },
+  {
+    "family": "existential_query",
+    "source": "क्या गुरुद्वारे में कीर्तन के बाद किसी बच्चे ने रागियों से सवाल पूछा?",
+    "options": [
+      "Did any child ask the ragis a question after kirtan at the gurdwara?",
+      "Did any ragi ask the children a question after kirtan at the gurdwara?"
+    ],
+    "target": 0
+  },
+  {
+    "family": "existential_query",
+    "source": "Kya kisi raagi ne gurdware mein kirtan se pehle mic jaancha?",
+    "options": [
+      "Did any ragi check the microphone after kirtan at the gurdwara?",
+      "Did every ragi check the microphone before kirtan at the gurdwara?"
+    ],
+    "target": null
+  }
+]
