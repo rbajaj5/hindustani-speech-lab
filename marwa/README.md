@@ -1,5 +1,9 @@
 # Raag Marwa · Does Meera sing only Marwa?
 
+**[Of the 27 abstentions, 19 had a valid answer. All 19 were recovered.](kirtan/README.md)**
+
+The other eight had no valid option. On a separate GPU test about rāgīs performing kirtan at gurdwaras, correct answers rose from 6 to 10 out of 24 answerable cases. Both sets had zero observed false positives. [Inspect the choices and abstentions](kirtan/decisions.csv).
+
 **[Changing scripts recovered all four remaining answers](recovery/README.md)**
 
 On 32 new sentences, the system selected five correct answers and withheld 27. [Inspect the decisions](recovery/decisions.csv) or read the [separate note on sunset, daily routines, vocal feedback and altitude](recovery/TIME.md).

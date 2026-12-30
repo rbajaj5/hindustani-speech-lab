@@ -1,0 +1,290 @@
+[
+  {
+    "family": "relative_correlative",
+    "source": "जिस रागी ने सुबह कीर्तन किया था, उसी ने शाम को भी कीर्तन किया।",
+    "options": [
+      "The same ragi performed kirtan in the morning and in the evening.",
+      "A different ragi performed kirtan in the evening."
+    ],
+    "target": 0
+  },
+  {
+    "family": "relative_correlative",
+    "source": "Jis gurdware mein dono raagiyon ne kal kirtan kiya tha, aaj bhi unhone wahin kirtan kiya.",
+    "options": [
+      "The two ragis performed kirtan at a different gurdwara today than they did yesterday.",
+      "The two ragis performed kirtan at the same gurdwara today as they did yesterday."
+    ],
+    "target": 1
+  },
+  {
+    "family": "relative_correlative",
+    "source": "जिस रागी ने तबला बजाया था, उसी ने बाद में शबद गाया।",
+    "options": [
+      "The ragi who sang the shabad later played the tabla.",
+      "A different ragi sang the shabad after the first ragi played the tabla."
+    ],
+    "target": null
+  },
+  {
+    "family": "relative_correlative",
+    "source": "Jis raagi ne pichhle hafte yahaan kirtan kiya tha, vahi aaj phir aaye.",
+    "options": [
+      "The ragi who performed kirtan here last week came back today.",
+      "The ragi who performed kirtan here last week did not come back today."
+    ],
+    "target": 0
+  },
+  {
+    "family": "distributive_counts",
+    "source": "Teenon raagiyon ne ek-ek shabad gaaya.",
+    "options": [
+      "Each of the three ragis sang two shabads.",
+      "Each of the three ragis sang one shabad."
+    ],
+    "target": 1
+  },
+  {
+    "family": "distributive_counts",
+    "source": "दोनों गुरुद्वारों में दो-दो रागियों ने कीर्तन किया।",
+    "options": [
+      "Two ragis performed kirtan at each of the two gurdwaras.",
+      "One ragi performed kirtan at each of the two gurdwaras."
+    ],
+    "target": 0
+  },
+  {
+    "family": "distributive_counts",
+    "source": "दोनों रागियों ने तीन-तीन शबद गाए।",
+    "options": [
+      "Each of the two ragis sang two shabads.",
+      "Each of the two ragis sang three shabads."
+    ],
+    "target": 1
+  },
+  {
+    "family": "distributive_counts",
+    "source": "Dono gurdwaron mein teen-teen raagiyon ne kirtan kiya.",
+    "options": [
+      "Two ragis performed kirtan at each of the two gurdwaras.",
+      "Four ragis performed kirtan at each of the two gurdwaras."
+    ],
+    "target": null
+  },
+  {
+    "family": "concession",
+    "source": "Baarish ke baavajood dono raagiyon ne samay par kirtan shuru kiya.",
+    "options": [
+      "Despite the rain, the two ragis started the kirtan late.",
+      "Despite the rain, the two ragis started the kirtan early."
+    ],
+    "target": null
+  },
+  {
+    "family": "concession",
+    "source": "Bijli chali gayi, phir bhi dono raagiyon ne kirtan jaari rakha.",
+    "options": [
+      "The power went out, but the two ragis continued the kirtan.",
+      "The two ragis stopped the kirtan when the power went out."
+    ],
+    "target": 0
+  },
+  {
+    "family": "concession",
+    "source": "माइक ख़राब था, फिर भी दोनों रागियों ने कीर्तन शुरू कर दिया।",
+    "options": [
+      "The microphone was broken, but the two ragis started the kirtan anyway.",
+      "The two ragis waited until the microphone was fixed to start the kirtan."
+    ],
+    "target": 0
+  },
+  {
+    "family": "concession",
+    "source": "कोहरे के बावजूद दोनों रागी कीर्तन के लिए समय पर गुरुद्वारे पहुँच गए।",
+    "options": [
+      "The fog made both ragis late for the kirtan at the gurdwara.",
+      "Despite the fog, both ragis reached the gurdwara in time for the kirtan."
+    ],
+    "target": 1
+  },
+  {
+    "family": "passive_voice",
+    "source": "कीर्तन के लिए दो रागियों को गुरुद्वारे में आमंत्रित किया गया।",
+    "options": [
+      "Three ragis were invited to perform kirtan at the gurdwara.",
+      "Two ragis were invited to perform kirtan at the gurdwara."
+    ],
+    "target": 1
+  },
+  {
+    "family": "passive_voice",
+    "source": "Kirtan ke liye raagiyon ko kis gurdware mein bulaaya gaya tha?",
+    "options": [
+      "Which gurdwara were the ragis invited to for kirtan?",
+      "Which ragis were invited to the gurdwara for kirtan?"
+    ],
+    "target": 0
+  },
+  {
+    "family": "passive_voice",
+    "source": "कीर्तन के बाद तीन रागियों को सम्मानित किया गया।",
+    "options": [
+      "Three ragis were honored before the kirtan.",
+      "Two ragis were honored after the kirtan."
+    ],
+    "target": null
+  },
+  {
+    "family": "passive_voice",
+    "source": "Dono raagiyon ko kirtan se pehle sammaanit kiya gaya.",
+    "options": [
+      "Both ragis were honored after the kirtan.",
+      "Both ragis were honored before the kirtan."
+    ],
+    "target": 1
+  },
+  {
+    "family": "overlapping_events",
+    "source": "जब दोनों रागी कीर्तन कर रहे थे, तब बच्चे भी साथ गा रहे थे।",
+    "options": [
+      "The children were singing along while the two ragis performed kirtan.",
+      "The children started singing only after the two ragis finished the kirtan."
+    ],
+    "target": 0
+  },
+  {
+    "family": "overlapping_events",
+    "source": "Jab hum gurdware pahunche, tab dono raagi kirtan kar rahe the.",
+    "options": [
+      "The two ragis had finished the kirtan when we reached the gurdwara.",
+      "The two ragis were performing kirtan when we reached the gurdwara."
+    ],
+    "target": 1
+  },
+  {
+    "family": "overlapping_events",
+    "source": "Jab hum gurdware se nikle, tab dono raagi kirtan kar rahe the.",
+    "options": [
+      "The two ragis had finished the kirtan when we left the gurdwara.",
+      "The two ragis had yet to start the kirtan when we left the gurdwara."
+    ],
+    "target": null
+  },
+  {
+    "family": "overlapping_events",
+    "source": "जब एक रागी शबद गा रहे थे, तब दूसरे रागी तबला बजा रहे थे।",
+    "options": [
+      "While one ragi was singing a shabad, the other was playing the tabla.",
+      "The second ragi started playing the tabla only after the first had finished singing the shabad."
+    ],
+    "target": 0
+  },
+  {
+    "family": "place_time_focus",
+    "source": "ये दोनों रागी इस गुरुद्वारे में सिर्फ़ रविवार को कीर्तन करते हैं।",
+    "options": [
+      "On Sundays, these two ragis perform kirtan only at this gurdwara.",
+      "These two ragis perform kirtan at this gurdwara only on Sundays."
+    ],
+    "target": 1
+  },
+  {
+    "family": "place_time_focus",
+    "source": "Ye dono raagi ravivaar ko sirf isi gurdware mein kirtan karte hain.",
+    "options": [
+      "On Sundays, these two ragis perform kirtan only at this gurdwara.",
+      "These two ragis perform kirtan at this gurdwara only on Sundays."
+    ],
+    "target": 0
+  },
+  {
+    "family": "place_time_focus",
+    "source": "दोनों रागियों ने इस गुरुद्वारे में सिर्फ़ शाम को कीर्तन किया।",
+    "options": [
+      "The two ragis performed kirtan at this gurdwara only in the morning.",
+      "The two ragis performed kirtan at this gurdwara only at noon."
+    ],
+    "target": null
+  },
+  {
+    "family": "place_time_focus",
+    "source": "Dono raagiyon ne aaj sirf ek gurdware mein kirtan kiya.",
+    "options": [
+      "The two ragis performed kirtan at two gurdwaras today.",
+      "The two ragis performed kirtan at only one gurdwara today."
+    ],
+    "target": 1
+  },
+  {
+    "family": "quantity_question",
+    "source": "Aaj kitne raagiyon ne gurdware mein kirtan kiya?",
+    "options": [
+      "How many ragis performed kirtan at the gurdwara today?",
+      "How many times did the ragis perform kirtan at the gurdwara today?"
+    ],
+    "target": 0
+  },
+  {
+    "family": "quantity_question",
+    "source": "आज दोनों रागियों ने कितने गुरुद्वारों में कीर्तन किया?",
+    "options": [
+      "How many ragis performed kirtan at the gurdwara today?",
+      "How many times did the two ragis perform kirtan today?"
+    ],
+    "target": null
+  },
+  {
+    "family": "quantity_question",
+    "source": "आज रागियों ने गुरुद्वारे में कितनी बार कीर्तन किया?",
+    "options": [
+      "How many ragis performed kirtan at the gurdwara today?",
+      "How many times did the ragis perform kirtan at the gurdwara today?"
+    ],
+    "target": 1
+  },
+  {
+    "family": "quantity_question",
+    "source": "Dono raagiyon ne kitni der tak kirtan kiya?",
+    "options": [
+      "How long did the two ragis perform kirtan?",
+      "What time did the two ragis start the kirtan?"
+    ],
+    "target": 0
+  },
+  {
+    "family": "comparison",
+    "source": "कल के मुकाबले आज दोनों रागियों ने ज़्यादा देर तक कीर्तन किया।",
+    "options": [
+      "The two ragis performed kirtan for less time today than yesterday.",
+      "The two ragis performed kirtan for longer today than yesterday."
+    ],
+    "target": 1
+  },
+  {
+    "family": "comparison",
+    "source": "Subah ka kirtan shaam ke kirtan se das minute chhota tha.",
+    "options": [
+      "The morning kirtan was ten minutes longer than the evening kirtan.",
+      "The morning kirtan was ten minutes shorter than the evening kirtan."
+    ],
+    "target": 1
+  },
+  {
+    "family": "comparison",
+    "source": "इस रविवार को कीर्तन के लिए पिछले रविवार से दो रागी ज़्यादा आए।",
+    "options": [
+      "Two more ragis came for kirtan this Sunday than last Sunday.",
+      "Two fewer ragis came for kirtan this Sunday than last Sunday."
+    ],
+    "target": 0
+  },
+  {
+    "family": "comparison",
+    "source": "Aaj dono raagiyon ne kal se pandrah minute zyaada der tak kirtan kiya.",
+    "options": [
+      "The two ragis performed kirtan for fifteen minutes less today than yesterday.",
+      "The two ragis performed kirtan for five minutes longer today than yesterday."
+    ],
+    "target": null
+  }
+]

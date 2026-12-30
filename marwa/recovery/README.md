@@ -1,5 +1,7 @@
 # Can a change of script recover the last four answers?
 
+[Follow-up on the 27 abstentions](../kirtan/README.md) · The next experiment recovered the 19 answerable cases, withheld the eight with no valid choice and tested the frozen rules on new kirtan examples.
+
 **Yes on the 16 original prompts.** Keeping the 12 previous choices and translating the four deferred sentences in the other script produced four more correct choices. On 32 new examples with different sentence structures, the frozen policy chose only **five** answers. All five were correct.
 
 [Every decision](decisions.csv) · [Frozen plan](PRECOMMIT.md) · [Unseen examples](unseen.json) · [Solar time, auditory feedback and altitude](TIME.md) · [Earlier results](../RETRY.md)

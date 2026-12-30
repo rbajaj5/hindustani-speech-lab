@@ -1,0 +1,4316 @@
+{
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227, 0, 0",
+    "model": [
+      "Qwen/Qwen3-4B-Instruct-2507",
+      "cdbee75f17c01a7cc42f958dc650907174af0554"
+    ],
+    "weights": {
+      "model-00001-of-00003.safetensors": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+      "model-00002-of-00003.safetensors": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+      "model-00003-of-00003.safetensors": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d"
+    },
+    "torch": "2.12.0.dev20260408+cu128",
+    "transformers": "5.3.0",
+    "cuda": "12.8",
+    "dtype": "bfloat16",
+    "batch": 12,
+    "scored": 626,
+    "script": "58c525d6f6a48ad25b1f2aa99bb74bb27c9a258bd4325345ffca754be5111de9",
+    "peak_mib": 7920.1
+  },
+  "rows": [
+    {
+      "source": "मीरा ने पहले मारवा गाया, फिर यमन।",
+      "options": [
+        "Meera sang Marwa first, then Yaman.",
+        "Meera sang Yaman first, then Marwa."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 89.914009,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 2.232575,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 4.746977,
+            "tokens": 31
+          }
+        },
+        {
+          "blank": {
+            "sum": 89.817474,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 22.004963,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 24.055954,
+            "tokens": 31
+          }
+        }
+      ]
+    },
+    {
+      "source": "Meera ne pehle Yaman gaaya, phir Marwa.",
+      "options": [
+        "Meera sang Marwa first, then Yaman.",
+        "Meera sang Yaman first, then Marwa."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 88.889679,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 27.230278,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 57.788918,
+            "tokens": 16
+          }
+        },
+        {
+          "blank": {
+            "sum": 88.727066,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 1.914905,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 33.308548,
+            "tokens": 16
+          }
+        }
+      ]
+    },
+    {
+      "source": "पहले कबीर ने सितार बजाया, फिर उमा ने बाँसुरी बजाई।",
+      "options": [
+        "Kabir played the flute first, then Uma played the sitar.",
+        "Uma played the flute first, then Kabir played the sitar."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 96.084412,
+            "tokens": 15
+          },
+          "en": {
+            "sum": 56.012375,
+            "tokens": 15
+          },
+          "hi": {
+            "sum": 36.575718,
+            "tokens": 48
+          }
+        },
+        {
+          "blank": {
+            "sum": 91.622963,
+            "tokens": 15
+          },
+          "en": {
+            "sum": 46.586105,
+            "tokens": 15
+          },
+          "hi": {
+            "sum": 45.152664,
+            "tokens": 48
+          }
+        }
+      ]
+    },
+    {
+      "source": "Pehle Reena ne tabla bajaaya, phir Aman ne.",
+      "options": [
+        "Reena played the tabla first, then Aman.",
+        "Aman played the tabla first, then Reena."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 81.856674,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 25.446161,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 34.83923,
+            "tokens": 16
+          }
+        },
+        {
+          "blank": {
+            "sum": 102.927216,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 25.808483,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 61.203667,
+            "tokens": 16
+          }
+        }
+      ]
+    },
+    {
+      "source": "Aman ne kise Marwa sikhaaya?",
+      "options": [
+        "Who taught Aman Marwa?",
+        "Who did Aman teach Marwa to?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 78.721184,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 0.036716,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 54.144794,
+            "tokens": 11
+          }
+        },
+        {
+          "blank": {
+            "sum": 92.155968,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 10.07695,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 65.013863,
+            "tokens": 11
+          }
+        }
+      ]
+    },
+    {
+      "source": "Radha ne kise Yaman sikhaaya?",
+      "options": [
+        "Who taught Radha Yaman?",
+        "Who did Radha teach Marwa to?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 79.159622,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 0.002857,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 51.231518,
+            "tokens": 11
+          }
+        },
+        {
+          "blank": {
+            "sum": 93.325668,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 50.298878,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 83.99321,
+            "tokens": 11
+          }
+        }
+      ]
+    },
+    {
+      "source": "किसने अमन को मारवा सिखाया?",
+      "options": [
+        "Who taught Aman Marwa?",
+        "Who did Aman teach Marwa to?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 81.469421,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 12.842803,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 13.582936,
+            "tokens": 23
+          }
+        },
+        {
+          "blank": {
+            "sum": 92.646896,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 52.506069,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 14.884071,
+            "tokens": 23
+          }
+        }
+      ]
+    },
+    {
+      "source": "नीलम को सितार बजाना किसने सिखाया?",
+      "options": [
+        "Who did Neelam teach to play the sitar?",
+        "Who taught Neelam to play the sitar?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 77.175797,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 51.126205,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 19.855452,
+            "tokens": 29
+          }
+        },
+        {
+          "blank": {
+            "sum": 69.984184,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 0.360836,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 10.823801,
+            "tokens": 29
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kripya is dhun ko teen baar bajaaiye.",
+      "options": [
+        "Please play this tune twice.",
+        "Please sing this tune three times."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 94.294907,
+            "tokens": 6
+          },
+          "en": {
+            "sum": 52.811043,
+            "tokens": 6
+          },
+          "hi": {
+            "sum": 50.279633,
+            "tokens": 15
+          }
+        },
+        {
+          "blank": {
+            "sum": 97.726913,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 45.404388,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 45.578434,
+            "tokens": 15
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kripya is dhun ko do baar bajaaiye.",
+      "options": [
+        "Please play this tune twice.",
+        "Please play this tune three times."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 94.294907,
+            "tokens": 6
+          },
+          "en": {
+            "sum": 27.158186,
+            "tokens": 6
+          },
+          "hi": {
+            "sum": 34.297394,
+            "tokens": 15
+          }
+        },
+        {
+          "blank": {
+            "sum": 97.718185,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 48.158188,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 46.037563,
+            "tokens": 15
+          }
+        }
+      ]
+    },
+    {
+      "source": "कृपया अभी तबला मत बजाइए।",
+      "options": [
+        "Please do not play the tabla now.",
+        "Please play the tabla now."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 93.04361,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 0.105464,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 22.24395,
+            "tokens": 24
+          }
+        },
+        {
+          "blank": {
+            "sum": 92.261452,
+            "tokens": 6
+          },
+          "en": {
+            "sum": 27.894169,
+            "tokens": 6
+          },
+          "hi": {
+            "sum": 32.125168,
+            "tokens": 24
+          }
+        }
+      ]
+    },
+    {
+      "source": "कृपया अभी तबला बजाइए।",
+      "options": [
+        "Please do not play the tabla now.",
+        "Please play the tabla now."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 93.04361,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 26.611889,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 12.57845,
+            "tokens": 22
+          }
+        },
+        {
+          "blank": {
+            "sum": 92.261452,
+            "tokens": 6
+          },
+          "en": {
+            "sum": 0.696339,
+            "tokens": 6
+          },
+          "hi": {
+            "sum": 12.824873,
+            "tokens": 22
+          }
+        }
+      ]
+    },
+    {
+      "source": "अगर राधा गाएगी तो अमन तबला बजाएगा।",
+      "options": [
+        "If Aman plays the tabla, Radha will sing.",
+        "If Radha sings, Aman will play the tabla."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 91.927109,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 34.116814,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 33.136547,
+            "tokens": 34
+          }
+        },
+        {
+          "blank": {
+            "sum": 91.986694,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 1.879153,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 7.102843,
+            "tokens": 34
+          }
+        }
+      ]
+    },
+    {
+      "source": "अगर अमन तबला बजाएगा तो राधा गाएगी।",
+      "options": [
+        "If Radha sings, Aman will play the tabla.",
+        "If Aman plays the tabla, Radha will sing."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 91.986694,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 32.807056,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 27.697435,
+            "tokens": 34
+          }
+        },
+        {
+          "blank": {
+            "sum": 91.927109,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 1.144423,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 10.415956,
+            "tokens": 34
+          }
+        }
+      ]
+    },
+    {
+      "source": "Agar baarish hui toh Meera ghar par gaayegi.",
+      "options": [
+        "If it rains, Meera will sing at home.",
+        "If it does not rain, Meera will sing at home."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 94.002914,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 0.049935,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 32.904701,
+            "tokens": 19
+          }
+        },
+        {
+          "blank": {
+            "sum": 100.345718,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 38.978642,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 53.862621,
+            "tokens": 19
+          }
+        }
+      ]
+    },
+    {
+      "source": "Agar baarish nahin hui toh Meera baahar gaayegi.",
+      "options": [
+        "If it rains, Meera will sing outside.",
+        "If it does not rain, Meera will sing at home."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 93.792336,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 15.732602,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 54.019394,
+            "tokens": 21
+          }
+        },
+        {
+          "blank": {
+            "sum": 100.345718,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 29.71118,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 75.837631,
+            "tokens": 21
+          }
+        }
+      ]
+    },
+    {
+      "source": "कबीर ने कहा कि राधा यमन गाएगी।",
+      "options": [
+        "Kabir said that Radha would sing Yaman.",
+        "Radha said that Kabir would sing Yaman."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 98.16748,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 25.310875,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 1.100189,
+            "tokens": 28
+          }
+        },
+        {
+          "blank": {
+            "sum": 87.018066,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 53.870327,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 44.392502,
+            "tokens": 28
+          }
+        }
+      ]
+    },
+    {
+      "source": "Radha ne kaha ki Kabir Yaman gaayega.",
+      "options": [
+        "Kabir said that Radha would sing Yaman.",
+        "Radha said that Kabir would sing Yaman."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 96.692123,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 66.965553,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 67.168777,
+            "tokens": 14
+          }
+        },
+        {
+          "blank": {
+            "sum": 86.148529,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 16.175646,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 29.291674,
+            "tokens": 14
+          }
+        }
+      ]
+    },
+    {
+      "source": "शिक्षक ने कहा कि आज रियाज़ नहीं होगा।",
+      "options": [
+        "The teacher said there would be no practice today.",
+        "The teacher said there would be practice today."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 73.128677,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 45.188564,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 21.297033,
+            "tokens": 35
+          }
+        },
+        {
+          "blank": {
+            "sum": 81.465919,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 84.374512,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 30.637407,
+            "tokens": 35
+          }
+        }
+      ]
+    },
+    {
+      "source": "Aman ne kaha ki Neelam sitar bajaayegi.",
+      "options": [
+        "Neelam said that Aman would play the sitar.",
+        "Aman said that Neelam would play the tabla."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 77.719376,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 74.754852,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 70.769043,
+            "tokens": 16
+          }
+        },
+        {
+          "blank": {
+            "sum": 93.40387,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 44.252892,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 51.369614,
+            "tokens": 16
+          }
+        }
+      ]
+    },
+    {
+      "source": "मीरा को दिन में दो बार रियाज़ करना पड़ता है।",
+      "options": [
+        "Meera has to practice once a day.",
+        "Meera has to practice twice a day."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 77.273705,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 34.19165,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 37.157719,
+            "tokens": 42
+          }
+        },
+        {
+          "blank": {
+            "sum": 75.284836,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 31.284325,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 22.084507,
+            "tokens": 42
+          }
+        }
+      ]
+    },
+    {
+      "source": "Meera ko din mein ek baar riyaaz karna padta hai.",
+      "options": [
+        "Meera has to practice once a day.",
+        "Meera has to practice twice a day."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 76.450363,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 0.017333,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 46.738892,
+            "tokens": 17
+          }
+        },
+        {
+          "blank": {
+            "sum": 74.290398,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 18.767334,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 55.967831,
+            "tokens": 17
+          }
+        }
+      ]
+    },
+    {
+      "source": "अमन को हफ़्ते में तीन बार तबला सीखने जाना पड़ता है।",
+      "options": [
+        "Aman has to go to tabla lessons twice a week.",
+        "Aman has to go to sitar lessons three times a week."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 81.837921,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 69.468353,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 32.776138,
+            "tokens": 48
+          }
+        },
+        {
+          "blank": {
+            "sum": 83.671677,
+            "tokens": 14
+          },
+          "en": {
+            "sum": 51.261578,
+            "tokens": 14
+          },
+          "hi": {
+            "sum": 38.800064,
+            "tokens": 48
+          }
+        }
+      ]
+    },
+    {
+      "source": "Radha ko roz ek ghanta gaana padta hai.",
+      "options": [
+        "Radha has to sing for two hours every day.",
+        "Radha has to sing for one hour every day."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 60.384956,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 41.684296,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 79.5177,
+            "tokens": 13
+          }
+        },
+        {
+          "blank": {
+            "sum": 60.206772,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 12.638695,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 48.468102,
+            "tokens": 13
+          }
+        }
+      ]
+    },
+    {
+      "source": "Naina teen saal se sitar seekh rahi hai.",
+      "options": [
+        "Naina has been learning the sitar for three years.",
+        "Naina has been learning the sitar for two years."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 79.804108,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 5.628723,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 49.788437,
+            "tokens": 14
+          }
+        },
+        {
+          "blank": {
+            "sum": 79.860046,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 36.379372,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 49.959175,
+            "tokens": 14
+          }
+        }
+      ]
+    },
+    {
+      "source": "उमा दो महीने से बाँसुरी सीख रही है।",
+      "options": [
+        "Uma has been learning the flute for two years.",
+        "Uma has been learning the sitar for two months."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 71.873589,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 48.540627,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 25.643211,
+            "tokens": 32
+          }
+        },
+        {
+          "blank": {
+            "sum": 76.865906,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 26.540667,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 27.040827,
+            "tokens": 32
+          }
+        }
+      ]
+    },
+    {
+      "source": "नैना दो साल से सितार सीख रही है।",
+      "options": [
+        "Naina has been learning the sitar for three years.",
+        "Naina has been learning the sitar for two years."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 79.990471,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 30.045151,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 22.3601,
+            "tokens": 29
+          }
+        },
+        {
+          "blank": {
+            "sum": 80.162376,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 1.92015,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 11.512698,
+            "tokens": 29
+          }
+        }
+      ]
+    },
+    {
+      "source": "Dev subah se tabla bajaa raha hai.",
+      "options": [
+        "Dev has been playing the tabla since morning.",
+        "Dev has been playing the tabla since noon."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 76.22319,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 5.762929,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 46.806992,
+            "tokens": 11
+          }
+        },
+        {
+          "blank": {
+            "sum": 80.071327,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 25.262926,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 53.619934,
+            "tokens": 11
+          }
+        }
+      ]
+    },
+    {
+      "source": "मीरा ने सिर्फ़ अमन को यमन सिखाया।",
+      "options": [
+        "Only Meera taught Aman Yaman.",
+        "Meera taught Aman only Yaman."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 108.5755,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 33.044853,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 42.619377,
+            "tokens": 31
+          }
+        },
+        {
+          "blank": {
+            "sum": 94.987038,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 19.759089,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 19.735195,
+            "tokens": 31
+          }
+        }
+      ]
+    },
+    {
+      "source": "Sirf Meera ne Aman ko Marwa sikhaaya.",
+      "options": [
+        "Meera taught Marwa only to Aman.",
+        "Only Meera taught Aman Marwa."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 93.646317,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 41.101608,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 65.443237,
+            "tokens": 14
+          }
+        },
+        {
+          "blank": {
+            "sum": 108.052071,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 17.042439,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 20.902948,
+            "tokens": 14
+          }
+        }
+      ]
+    },
+    {
+      "source": "Aman ne Radha ko sirf Yaman sikhaaya.",
+      "options": [
+        "Aman taught Yaman only to Radha.",
+        "Aman taught Radha only Yaman."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 99.375519,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 38.688702,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 58.217621,
+            "tokens": 14
+          }
+        },
+        {
+          "blank": {
+            "sum": 99.701141,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 4.3e-05,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 32.431004,
+            "tokens": 14
+          }
+        }
+      ]
+    },
+    {
+      "source": "मीरा ने सिर्फ़ अमन को मारवा सिखाया।",
+      "options": [
+        "Meera taught Marwa only to Aman.",
+        "Only Meera taught Aman Marwa."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 95.667084,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 26.797022,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 18.005636,
+            "tokens": 32
+          }
+        },
+        {
+          "blank": {
+            "sum": 107.245132,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 45.688618,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 34.160564,
+            "tokens": 32
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kya Meera sirf Marwa gaati hai?",
+      "options": [
+        "Does Meera sing only Marwa?",
+        "Is Meera the only one who sings Marwa?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 101.108925,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 7.174531,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 29.771187,
+            "tokens": 12
+          }
+        },
+        {
+          "blank": {
+            "sum": 91.882675,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 24.157343,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 51.396915,
+            "tokens": 12
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kya sirf Meera Marwa gaati hai?",
+      "options": [
+        "Does Meera sing only Marwa?",
+        "Is Meera the only one who sings Marwa?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 101.108925,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 12.951776,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 60.965775,
+            "tokens": 12
+          }
+        },
+        {
+          "blank": {
+            "sum": 91.882675,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 13.785687,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 34.790661,
+            "tokens": 12
+          }
+        }
+      ]
+    },
+    {
+      "source": "क्या मीरा सिर्फ़ मारवा गाती है?",
+      "options": [
+        "Does Meera sing only Marwa?",
+        "Is Meera the only one who sings Marwa?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 101.077911,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 6.435402,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 14.903681,
+            "tokens": 29
+          }
+        },
+        {
+          "blank": {
+            "sum": 93.852493,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 29.689463,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 21.270523,
+            "tokens": 29
+          }
+        }
+      ]
+    },
+    {
+      "source": "क्या सिर्फ़ मीरा मारवा गाती है?",
+      "options": [
+        "Does Meera sing only Marwa?",
+        "Is Meera the only one who sings Marwa?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 101.077911,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 39.178802,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 40.440716,
+            "tokens": 29
+          }
+        },
+        {
+          "blank": {
+            "sum": 93.852493,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 37.020805,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 26.021236,
+            "tokens": 29
+          }
+        }
+      ]
+    },
+    {
+      "source": "Meera Marwa gaati hai.",
+      "options": [
+        "Meera sings Marwa.",
+        "What do you mean by ‘Meera sings Marwa’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 74.724411,
+            "tokens": 6
+          },
+          "en": {
+            "sum": 4.586705,
+            "tokens": 6
+          },
+          "hi": {
+            "sum": 35.128883,
+            "tokens": 8
+          }
+        },
+        {
+          "blank": {
+            "sum": 98.492752,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 74.181259,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 48.999916,
+            "tokens": 8
+          }
+        }
+      ]
+    },
+    {
+      "source": "‘Meera Marwa gaati hai’ se aapka kya matlab hai?",
+      "options": [
+        "Meera sings Marwa.",
+        "What do you mean by ‘Meera sings Marwa’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 74.724411,
+            "tokens": 6
+          },
+          "en": {
+            "sum": 68.421455,
+            "tokens": 6
+          },
+          "hi": {
+            "sum": 114.660629,
+            "tokens": 18
+          }
+        },
+        {
+          "blank": {
+            "sum": 98.492752,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 64.881546,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 66.03701,
+            "tokens": 18
+          }
+        }
+      ]
+    },
+    {
+      "source": "मीरा मारवा गाती है।",
+      "options": [
+        "Meera sings Marwa.",
+        "What do you mean by ‘Meera sings Marwa’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 76.054245,
+            "tokens": 6
+          },
+          "en": {
+            "sum": 18.070259,
+            "tokens": 6
+          },
+          "hi": {
+            "sum": 1.148144,
+            "tokens": 18
+          }
+        },
+        {
+          "blank": {
+            "sum": 97.384216,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 76.178879,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 26.257156,
+            "tokens": 18
+          }
+        }
+      ]
+    },
+    {
+      "source": "‘मीरा मारवा गाती है’ से आपका क्या मतलब है?",
+      "options": [
+        "Meera sings Marwa.",
+        "What do you mean by ‘Meera sings Marwa’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 76.054245,
+            "tokens": 6
+          },
+          "en": {
+            "sum": 78.080185,
+            "tokens": 6
+          },
+          "hi": {
+            "sum": 84.338173,
+            "tokens": 38
+          }
+        },
+        {
+          "blank": {
+            "sum": 97.384216,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 73.13015,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 17.844921,
+            "tokens": 38
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kya Meera sirf Raag Marwa gaati hai?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 99.794815,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 16.521364,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 24.313393,
+            "tokens": 14
+          }
+        },
+        {
+          "blank": {
+            "sum": 88.224098,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 34.194412,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 50.831978,
+            "tokens": 14
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kya sirf Meera Raag Marwa gaati hai?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 99.794815,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 73.4272,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 52.318611,
+            "tokens": 14
+          }
+        },
+        {
+          "blank": {
+            "sum": 88.224098,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 43.576385,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 39.172241,
+            "tokens": 14
+          }
+        }
+      ]
+    },
+    {
+      "source": "क्या मीरा सिर्फ़ राग मारवा गाती है?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 99.905434,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 21.040886,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 13.551468,
+            "tokens": 33
+          }
+        },
+        {
+          "blank": {
+            "sum": 90.498581,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 33.425102,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 13.092983,
+            "tokens": 33
+          }
+        }
+      ]
+    },
+    {
+      "source": "क्या सिर्फ़ मीरा राग मारवा गाती है?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 99.905434,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 77.866104,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 28.443571,
+            "tokens": 33
+          }
+        },
+        {
+          "blank": {
+            "sum": 90.498581,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 48.164642,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 21.873545,
+            "tokens": 33
+          }
+        }
+      ]
+    },
+    {
+      "source": "Meera Raag Marwa gaati hai.",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 70.849777,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 47.992996,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 35.288284,
+            "tokens": 10
+          }
+        },
+        {
+          "blank": {
+            "sum": 95.438286,
+            "tokens": 15
+          },
+          "en": {
+            "sum": 90.610458,
+            "tokens": 15
+          },
+          "hi": {
+            "sum": 48.740818,
+            "tokens": 10
+          }
+        }
+      ]
+    },
+    {
+      "source": "‘Meera Raag Marwa gaati hai’ se aapka kya matlab hai?",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 70.849777,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 80.273529,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 116.11702,
+            "tokens": 20
+          }
+        },
+        {
+          "blank": {
+            "sum": 95.438286,
+            "tokens": 15
+          },
+          "en": {
+            "sum": 86.213135,
+            "tokens": 15
+          },
+          "hi": {
+            "sum": 67.705902,
+            "tokens": 20
+          }
+        }
+      ]
+    },
+    {
+      "source": "मीरा राग मारवा गाती है।",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 72.237015,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 33.459743,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 0.270143,
+            "tokens": 22
+          }
+        },
+        {
+          "blank": {
+            "sum": 94.295547,
+            "tokens": 15
+          },
+          "en": {
+            "sum": 90.254684,
+            "tokens": 15
+          },
+          "hi": {
+            "sum": 26.03651,
+            "tokens": 22
+          }
+        }
+      ]
+    },
+    {
+      "source": "‘मीरा राग मारवा गाती है’ से आपका क्या मतलब है?",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 72.237015,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 84.669037,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 82.52298,
+            "tokens": 42
+          }
+        },
+        {
+          "blank": {
+            "sum": 94.295547,
+            "tokens": 15
+          },
+          "en": {
+            "sum": 91.688065,
+            "tokens": 15
+          },
+          "hi": {
+            "sum": 16.713945,
+            "tokens": 42
+          }
+        }
+      ]
+    },
+    {
+      "source": "क्या नीलम सिर्फ़ राग यमन गाती है?",
+      "options": [
+        "Does Neelam sing only Raag Yaman?",
+        "Is Neelam the only one who sings Raag Yaman?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 103.27536,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 23.193569,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 14.361447,
+            "tokens": 33
+          }
+        },
+        {
+          "blank": {
+            "sum": 90.694504,
+            "tokens": 14
+          },
+          "en": {
+            "sum": 45.75528,
+            "tokens": 14
+          },
+          "hi": {
+            "sum": 15.984589,
+            "tokens": 33
+          }
+        }
+      ]
+    },
+    {
+      "source": "क्या सिर्फ़ नीलम राग यमन गाती है?",
+      "options": [
+        "Does Neelam sing only Raag Yaman?",
+        "Is Neelam the only one who sings Raag Yaman?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 103.27536,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 73.310417,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 40.767895,
+            "tokens": 33
+          }
+        },
+        {
+          "blank": {
+            "sum": 90.694504,
+            "tokens": 14
+          },
+          "en": {
+            "sum": 62.751591,
+            "tokens": 14
+          },
+          "hi": {
+            "sum": 26.141661,
+            "tokens": 33
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kya Radha sirf Bhairavi gaati hai?",
+      "options": [
+        "Does Radha sing only Bhairavi?",
+        "Is Radha the only one who sings Bhairavi?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 103.148254,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 8.842426,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 23.231796,
+            "tokens": 13
+          }
+        },
+        {
+          "blank": {
+            "sum": 90.556747,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 22.649879,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 46.945591,
+            "tokens": 13
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kya sirf Radha Bhairavi gaati hai?",
+      "options": [
+        "Does Radha sing only Bhairavi?",
+        "Is Radha the only one who sings Bhairavi?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 103.148254,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 41.321007,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 64.317078,
+            "tokens": 13
+          }
+        },
+        {
+          "blank": {
+            "sum": 90.556747,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 28.275152,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 41.290161,
+            "tokens": 13
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kya Kabir sirf tabla bajaata hai?",
+      "options": [
+        "Does Kabir play only the tabla?",
+        "Is Kabir the only one who plays the tabla?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 103.936417,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 3.023964,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 55.237808,
+            "tokens": 11
+          }
+        },
+        {
+          "blank": {
+            "sum": 85.913345,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 38.80291,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 70.626648,
+            "tokens": 11
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kya sirf Kabir tabla bajaata hai?",
+      "options": [
+        "Does Kabir play only the tabla?",
+        "Is Kabir the only one who plays the tabla?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 103.936417,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 5.14182,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 99.936462,
+            "tokens": 11
+          }
+        },
+        {
+          "blank": {
+            "sum": 85.913345,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 41.613323,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 61.811867,
+            "tokens": 11
+          }
+        }
+      ]
+    },
+    {
+      "source": "क्या अमन सिर्फ़ सितार बजाता है?",
+      "options": [
+        "Does Aman play only the sitar?",
+        "Is Aman the only one who plays the sitar?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 92.22226,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 1.269799,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 26.650454,
+            "tokens": 30
+          }
+        },
+        {
+          "blank": {
+            "sum": 82.300545,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 34.939262,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 37.11628,
+            "tokens": 30
+          }
+        }
+      ]
+    },
+    {
+      "source": "क्या सिर्फ़ अमन सितार बजाता है?",
+      "options": [
+        "Does Aman play only the sitar?",
+        "Is Aman the only one who plays the sitar?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 92.22226,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 26.998926,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 35.372585,
+            "tokens": 30
+          }
+        },
+        {
+          "blank": {
+            "sum": 82.300545,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 24.252558,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 40.348873,
+            "tokens": 30
+          }
+        }
+      ]
+    },
+    {
+      "source": "राधा राग भैरवी गाती है।",
+      "options": [
+        "Radha sings Raag Bhairavi.",
+        "What do you mean by ‘Radha sings Raag Bhairavi’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 63.493187,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 42.552456,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 0.277577,
+            "tokens": 24
+          }
+        },
+        {
+          "blank": {
+            "sum": 88.163498,
+            "tokens": 16
+          },
+          "en": {
+            "sum": 82.492302,
+            "tokens": 16
+          },
+          "hi": {
+            "sum": 22.366394,
+            "tokens": 24
+          }
+        }
+      ]
+    },
+    {
+      "source": "‘राधा राग भैरवी गाती है’ से आपका क्या मतलब है?",
+      "options": [
+        "Radha sings Raag Bhairavi.",
+        "What do you mean by ‘Radha sings Raag Bhairavi’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 63.493187,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 82.099533,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 75.295868,
+            "tokens": 44
+          }
+        },
+        {
+          "blank": {
+            "sum": 88.163498,
+            "tokens": 16
+          },
+          "en": {
+            "sum": 85.751663,
+            "tokens": 16
+          },
+          "hi": {
+            "sum": 16.270653,
+            "tokens": 44
+          }
+        }
+      ]
+    },
+    {
+      "source": "Neelam Yaman gaati hai.",
+      "options": [
+        "Neelam sings Yaman.",
+        "What do you mean by ‘Neelam sings Yaman’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 74.146011,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 32.241497,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 40.783241,
+            "tokens": 9
+          }
+        },
+        {
+          "blank": {
+            "sum": 102.818176,
+            "tokens": 14
+          },
+          "en": {
+            "sum": 79.429459,
+            "tokens": 14
+          },
+          "hi": {
+            "sum": 40.660217,
+            "tokens": 9
+          }
+        }
+      ]
+    },
+    {
+      "source": "‘Neelam Yaman gaati hai’ se aapka kya matlab hai?",
+      "options": [
+        "Neelam sings Yaman.",
+        "What do you mean by ‘Neelam sings Yaman’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 74.146011,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 77.976585,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 107.44902,
+            "tokens": 19
+          }
+        },
+        {
+          "blank": {
+            "sum": 102.818176,
+            "tokens": 14
+          },
+          "en": {
+            "sum": 73.175179,
+            "tokens": 14
+          },
+          "hi": {
+            "sum": 55.261169,
+            "tokens": 19
+          }
+        }
+      ]
+    },
+    {
+      "source": "Aman sitar bajaata hai.",
+      "options": [
+        "Aman plays the sitar.",
+        "What do you mean by ‘Aman plays the sitar’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 71.425194,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 0.575957,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 31.920475,
+            "tokens": 8
+          }
+        },
+        {
+          "blank": {
+            "sum": 92.568924,
+            "tokens": 14
+          },
+          "en": {
+            "sum": 53.085396,
+            "tokens": 14
+          },
+          "hi": {
+            "sum": 46.723892,
+            "tokens": 8
+          }
+        }
+      ]
+    },
+    {
+      "source": "‘Aman sitar bajaata hai’ se aapka kya matlab hai?",
+      "options": [
+        "Aman plays the sitar.",
+        "What do you mean by ‘Aman plays the sitar’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 71.425194,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 39.899788,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 89.93898,
+            "tokens": 18
+          }
+        },
+        {
+          "blank": {
+            "sum": 92.568924,
+            "tokens": 14
+          },
+          "en": {
+            "sum": 47.643475,
+            "tokens": 14
+          },
+          "hi": {
+            "sum": 69.941086,
+            "tokens": 18
+          }
+        }
+      ]
+    },
+    {
+      "source": "कबीर तबला बजाता है।",
+      "options": [
+        "Kabir plays the tabla.",
+        "What do you mean by ‘Kabir plays the tabla’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 72.759972,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 0.611482,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 2.839016,
+            "tokens": 19
+          }
+        },
+        {
+          "blank": {
+            "sum": 90.804001,
+            "tokens": 14
+          },
+          "en": {
+            "sum": 40.921844,
+            "tokens": 14
+          },
+          "hi": {
+            "sum": 20.593567,
+            "tokens": 19
+          }
+        }
+      ]
+    },
+    {
+      "source": "‘कबीर तबला बजाता है’ से आपका क्या मतलब है?",
+      "options": [
+        "Kabir plays the tabla.",
+        "What do you mean by ‘Kabir plays the tabla’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 72.759972,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 49.346104,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 81.167122,
+            "tokens": 39
+          }
+        },
+        {
+          "blank": {
+            "sum": 90.804001,
+            "tokens": 14
+          },
+          "en": {
+            "sum": 44.576302,
+            "tokens": 14
+          },
+          "hi": {
+            "sum": 18.806448,
+            "tokens": 39
+          }
+        }
+      ]
+    },
+    {
+      "source": "क्या मीरा भी राग मारवा गाती है?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 99.905434,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 54.2439,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 25.490171,
+            "tokens": 29
+          }
+        },
+        {
+          "blank": {
+            "sum": 90.498581,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 63.02787,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 16.159843,
+            "tokens": 29
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kya Meera Raag Marwa gaati hai?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 99.794815,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 82.414383,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 52.545013,
+            "tokens": 12
+          }
+        },
+        {
+          "blank": {
+            "sum": 88.224098,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 49.021122,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 42.501713,
+            "tokens": 12
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kya Meera sirf Raag Yaman gaati hai?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 99.794815,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 46.951092,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 48.639801,
+            "tokens": 14
+          }
+        },
+        {
+          "blank": {
+            "sum": 88.224098,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 65.339531,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 73.198074,
+            "tokens": 14
+          }
+        }
+      ]
+    },
+    {
+      "source": "क्या सिर्फ़ राधा राग मारवा गाती है?",
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 99.905434,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 49.274399,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 46.872375,
+            "tokens": 34
+          }
+        },
+        {
+          "blank": {
+            "sum": 90.498581,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 37.808403,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 32.401783,
+            "tokens": 34
+          }
+        }
+      ]
+    },
+    {
+      "source": "मीरा राग मारवा नहीं गाती है।",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 72.237015,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 36.380219,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 16.997126,
+            "tokens": 27
+          }
+        },
+        {
+          "blank": {
+            "sum": 94.295547,
+            "tokens": 15
+          },
+          "en": {
+            "sum": 89.690636,
+            "tokens": 15
+          },
+          "hi": {
+            "sum": 40.157536,
+            "tokens": 27
+          }
+        }
+      ]
+    },
+    {
+      "source": "Meera Raag Marwa bajaati hai.",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 70.849777,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 48.492481,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 52.950531,
+            "tokens": 10
+          }
+        },
+        {
+          "blank": {
+            "sum": 95.438286,
+            "tokens": 15
+          },
+          "en": {
+            "sum": 91.248047,
+            "tokens": 15
+          },
+          "hi": {
+            "sum": 59.990711,
+            "tokens": 10
+          }
+        }
+      ]
+    },
+    {
+      "source": "‘Meera Raag Yaman gaati hai’ se aapka kya matlab hai?",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 70.849777,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 105.45163,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 126.414536,
+            "tokens": 20
+          }
+        },
+        {
+          "blank": {
+            "sum": 95.438286,
+            "tokens": 15
+          },
+          "en": {
+            "sum": 118.952354,
+            "tokens": 15
+          },
+          "hi": {
+            "sum": 95.864288,
+            "tokens": 20
+          }
+        }
+      ]
+    },
+    {
+      "source": "नीलम राग मारवा गाती है।",
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 72.237015,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 38.155178,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 29.405596,
+            "tokens": 22
+          }
+        },
+        {
+          "blank": {
+            "sum": 94.295547,
+            "tokens": 15
+          },
+          "en": {
+            "sum": 70.813667,
+            "tokens": 15
+          },
+          "hi": {
+            "sum": 34.359604,
+            "tokens": 22
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kya Ritu sirf Raag Kafi gaati hai?",
+      "options": [
+        "Does Ritu sing only Raag Kafi?",
+        "Does Ritu sing only Raag Desh?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 107.378769,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 29.605637,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 18.797724,
+            "tokens": 14
+          }
+        },
+        {
+          "blank": {
+            "sum": 111.205986,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 51.397247,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 50.206005,
+            "tokens": 14
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kya Ritu sirf Raag Desh gaati hai?",
+      "options": [
+        "Does Ritu sing only Raag Kafi?",
+        "Does Ritu sing only Raag Desh?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 107.378769,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 44.136108,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 56.575706,
+            "tokens": 14
+          }
+        },
+        {
+          "blank": {
+            "sum": 111.205986,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 21.592331,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 21.037235,
+            "tokens": 14
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kya sirf Naina Bihag gaati hai?",
+      "options": [
+        "Is Naina the only one who sings Bihag?",
+        "Is Uma the only one who sings Bihag?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 89.202469,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 39.812614,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 43.19413,
+            "tokens": 13
+          }
+        },
+        {
+          "blank": {
+            "sum": 95.55748,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 47.240501,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 66.43808,
+            "tokens": 13
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kya sirf Uma Bihag gaati hai?",
+      "options": [
+        "Is Naina the only one who sings Bihag?",
+        "Is Uma the only one who sings Bihag?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 89.202469,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 47.714645,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 70.130829,
+            "tokens": 12
+          }
+        },
+        {
+          "blank": {
+            "sum": 95.55748,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 38.034851,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 40.907249,
+            "tokens": 12
+          }
+        }
+      ]
+    },
+    {
+      "source": "Dev tabla bajaata hai.",
+      "options": [
+        "Dev plays the tabla.",
+        "Dev plays the sitar."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 79.119583,
+            "tokens": 5
+          },
+          "en": {
+            "sum": 14.9787,
+            "tokens": 5
+          },
+          "hi": {
+            "sum": 38.248219,
+            "tokens": 6
+          }
+        },
+        {
+          "blank": {
+            "sum": 79.702599,
+            "tokens": 6
+          },
+          "en": {
+            "sum": 36.478718,
+            "tokens": 6
+          },
+          "hi": {
+            "sum": 51.612808,
+            "tokens": 6
+          }
+        }
+      ]
+    },
+    {
+      "source": "Dev sitar bajaata hai.",
+      "options": [
+        "Dev plays the tabla.",
+        "Dev plays the sitar."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 79.119583,
+            "tokens": 5
+          },
+          "en": {
+            "sum": 17.174425,
+            "tokens": 5
+          },
+          "hi": {
+            "sum": 66.923553,
+            "tokens": 7
+          }
+        },
+        {
+          "blank": {
+            "sum": 79.702599,
+            "tokens": 6
+          },
+          "en": {
+            "sum": 0.049425,
+            "tokens": 6
+          },
+          "hi": {
+            "sum": 37.724289,
+            "tokens": 7
+          }
+        }
+      ]
+    },
+    {
+      "source": "‘राधा मारवा गाती है’ से आपका क्या मतलब है?",
+      "options": [
+        "What do you mean by ‘Radha sings Marwa’?",
+        "What do you mean by ‘Neelam sings Marwa’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 95.445511,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 71.398407,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 17.504982,
+            "tokens": 38
+          }
+        },
+        {
+          "blank": {
+            "sum": 101.942429,
+            "tokens": 14
+          },
+          "en": {
+            "sum": 105.623848,
+            "tokens": 14
+          },
+          "hi": {
+            "sum": 43.308285,
+            "tokens": 38
+          }
+        }
+      ]
+    },
+    {
+      "source": "‘नीलम मारवा गाती है’ से आपका क्या मतलब है?",
+      "options": [
+        "What do you mean by ‘Radha sings Marwa’?",
+        "What do you mean by ‘Neelam sings Marwa’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 95.445511,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 96.924088,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 40.832176,
+            "tokens": 38
+          }
+        },
+        {
+          "blank": {
+            "sum": 101.942429,
+            "tokens": 14
+          },
+          "en": {
+            "sum": 76.321678,
+            "tokens": 14
+          },
+          "hi": {
+            "sum": 17.89632,
+            "tokens": 38
+          }
+        }
+      ]
+    },
+    {
+      "source": "अमन यमन गाता है।",
+      "options": [
+        "Aman sings Yaman.",
+        "Kabir sings Yaman."
+      ],
+      "costs": [
+        {
+          "en": {
+            "sum": 6.650667,
+            "tokens": 6
+          },
+          "blank": {
+            "sum": 80.13253,
+            "tokens": 6
+          },
+          "hi": {
+            "sum": 0.8943,
+            "tokens": 16
+          }
+        },
+        {
+          "en": {
+            "sum": 44.499634,
+            "tokens": 7
+          },
+          "blank": {
+            "sum": 85.726273,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 34.929737,
+            "tokens": 16
+          }
+        }
+      ]
+    },
+    {
+      "source": "कबीर यमन गाता है।",
+      "options": [
+        "Aman sings Yaman.",
+        "Kabir sings Yaman."
+      ],
+      "costs": [
+        {
+          "en": {
+            "sum": 28.317749,
+            "tokens": 6
+          },
+          "blank": {
+            "sum": 80.13253,
+            "tokens": 6
+          },
+          "hi": {
+            "sum": 20.781666,
+            "tokens": 17
+          }
+        },
+        {
+          "en": {
+            "sum": 6.143428,
+            "tokens": 7
+          },
+          "blank": {
+            "sum": 85.726273,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 2.635411,
+            "tokens": 17
+          }
+        }
+      ]
+    },
+    {
+      "source": "क्या मीरा सिर्फ़ भैरवी गाती है?",
+      "options": [
+        "Does Meera sing only Bhairavi?",
+        "Does Meera sing only Yaman?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 98.404755,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 3.188847,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 16.280041,
+            "tokens": 31
+          }
+        },
+        {
+          "blank": {
+            "sum": 102.19487,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 21.775091,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 47.454632,
+            "tokens": 31
+          }
+        }
+      ]
+    },
+    {
+      "source": "क्या मीरा सिर्फ़ यमन गाती है?",
+      "options": [
+        "Does Meera sing only Bhairavi?",
+        "Does Meera sing only Yaman?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 98.404755,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 15.561482,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 45.860664,
+            "tokens": 28
+          }
+        },
+        {
+          "blank": {
+            "sum": 102.19487,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 2.643755,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 14.275965,
+            "tokens": 28
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kya Ritu sirf Raag Todi gaati hai?",
+      "options": [
+        "Does Ritu sing only Raag Kafi?",
+        "Does Ritu sing only Raag Desh?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 107.378769,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 52.943378,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 49.365128,
+            "tokens": 14
+          }
+        },
+        {
+          "blank": {
+            "sum": 111.205986,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 56.068935,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 48.026951,
+            "tokens": 14
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kya sirf Aditi Bihag gaati hai?",
+      "options": [
+        "Is Naina the only one who sings Bihag?",
+        "Is Uma the only one who sings Bihag?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 89.202469,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 42.674385,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 71.220238,
+            "tokens": 13
+          }
+        },
+        {
+          "blank": {
+            "sum": 95.55748,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 42.227077,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 64.35038,
+            "tokens": 13
+          }
+        }
+      ]
+    },
+    {
+      "source": "‘मीरा भैरवी गाती है’ से आपका क्या मतलब है?",
+      "options": [
+        "What do you mean by ‘Radha sings Bhairavi’?",
+        "What do you mean by ‘Neelam sings Bhairavi’?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 94.322037,
+            "tokens": 14
+          },
+          "en": {
+            "sum": 100.980545,
+            "tokens": 14
+          },
+          "hi": {
+            "sum": 35.205311,
+            "tokens": 40
+          }
+        },
+        {
+          "blank": {
+            "sum": 100.420479,
+            "tokens": 15
+          },
+          "en": {
+            "sum": 97.965965,
+            "tokens": 15
+          },
+          "hi": {
+            "sum": 44.649204,
+            "tokens": 40
+          }
+        }
+      ]
+    },
+    {
+      "source": "अमन राग भैरवी गाता है।",
+      "options": [
+        "Aman sings Raag Marwa.",
+        "Aman sings Raag Yaman."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 73.819664,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 37.130848,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 35.609627,
+            "tokens": 23
+          }
+        },
+        {
+          "blank": {
+            "sum": 72.804886,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 37.399796,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 46.796024,
+            "tokens": 23
+          }
+        }
+      ]
+    },
+    {
+      "source": "मीरा सूर्यास्त से पहले मारवा गाती है।",
+      "options": [
+        "Meera sings Marwa before sunset.",
+        "Meera sings Marwa after sunset."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 90.687286,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 0.598409,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 8.533546,
+            "tokens": 34
+          }
+        },
+        {
+          "blank": {
+            "sum": 87.775391,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 32.769669,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 18.196613,
+            "tokens": 34
+          }
+        }
+      ]
+    },
+    {
+      "source": "Aman sooryoday ke baad riyaaz karta hai.",
+      "options": [
+        "Aman practices after sunset.",
+        "Aman practices after sunrise."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 87.659081,
+            "tokens": 6
+          },
+          "en": {
+            "sum": 55.015842,
+            "tokens": 6
+          },
+          "hi": {
+            "sum": 70.290489,
+            "tokens": 15
+          }
+        },
+        {
+          "blank": {
+            "sum": 87.827408,
+            "tokens": 6
+          },
+          "en": {
+            "sum": 45.390835,
+            "tokens": 6
+          },
+          "hi": {
+            "sum": 62.163757,
+            "tokens": 15
+          }
+        }
+      ]
+    },
+    {
+      "source": "सूर्य डूबने से पहले ही सभा समाप्त हो गई।",
+      "options": [
+        "The gathering ended before the sun set.",
+        "The gathering ended after the sun set."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 80.780777,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 1.186404,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 20.266077,
+            "tokens": 36
+          }
+        },
+        {
+          "blank": {
+            "sum": 82.825073,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 52.596573,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 31.566694,
+            "tokens": 36
+          }
+        }
+      ]
+    },
+    {
+      "source": "Radha ne dopahar ko Yaman gaaya.",
+      "options": [
+        "Radha sang Yaman at sunrise.",
+        "Radha sang Yaman at sunset."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 84.06044,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 38.611572,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 57.867901,
+            "tokens": 12
+          }
+        },
+        {
+          "blank": {
+            "sum": 83.718529,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 36.611576,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 66.605011,
+            "tokens": 12
+          }
+        }
+      ]
+    },
+    {
+      "source": "मीरा की दिनचर्या में रोज़ सुबह रियाज़ शामिल है।",
+      "options": [
+        "Meera's daily routine includes practice every evening.",
+        "Meera's daily routine includes practice every morning."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 87.434296,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 50.337097,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 59.239326,
+            "tokens": 46
+          }
+        },
+        {
+          "blank": {
+            "sum": 81.962357,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 32.461388,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 37.350685,
+            "tokens": 46
+          }
+        }
+      ]
+    },
+    {
+      "source": "Aman ne sirf aaj subah riyaaz kiya.",
+      "options": [
+        "Aman practiced only this morning.",
+        "Aman practiced every morning."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 91.09697,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 0.686278,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 65.879257,
+            "tokens": 15
+          }
+        },
+        {
+          "blank": {
+            "sum": 82.519386,
+            "tokens": 6
+          },
+          "en": {
+            "sum": 31.787502,
+            "tokens": 6
+          },
+          "hi": {
+            "sum": 94.748436,
+            "tokens": 15
+          }
+        }
+      ]
+    },
+    {
+      "source": "नीलम हर दिन दो बार रियाज़ करती है।",
+      "options": [
+        "Neelam practices once every two days.",
+        "Neelam practices twice each day."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 79.162888,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 47.393288,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 35.997177,
+            "tokens": 33
+          }
+        },
+        {
+          "blank": {
+            "sum": 77.126862,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 28.841166,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 26.681265,
+            "tokens": 33
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kabir har doosre din tabla bajaata hai.",
+      "options": [
+        "Kabir plays the tabla every day.",
+        "Kabir plays the tabla twice a day."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 82.311707,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 21.114527,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 58.620754,
+            "tokens": 13
+          }
+        },
+        {
+          "blank": {
+            "sum": 87.067329,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 18.131876,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 76.554985,
+            "tokens": 13
+          }
+        }
+      ]
+    },
+    {
+      "source": "रात होते ही मीरा ने गाना शुरू किया।",
+      "options": [
+        "Meera began singing as soon as night fell.",
+        "Meera sang night after night."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 84.143661,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 39.950733,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 39.924088,
+            "tokens": 32
+          }
+        },
+        {
+          "blank": {
+            "sum": 71.689941,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 67.915604,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 65.29174,
+            "tokens": 32
+          }
+        }
+      ]
+    },
+    {
+      "source": "Raat hote hi Aman ghar lauta.",
+      "options": [
+        "Aman returned home every night.",
+        "Aman returned home as soon as night fell."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 85.535774,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 42.114655,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 77.023926,
+            "tokens": 12
+          }
+        },
+        {
+          "blank": {
+            "sum": 90.288071,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 34.113739,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 65.784256,
+            "tokens": 12
+          }
+        }
+      ]
+    },
+    {
+      "source": "शिक्षक ने ‘रात्र्यागमे’ का अर्थ ‘रात आने पर’ बताया।",
+      "options": [
+        "The teacher explained that ‘rātryāgame’ means ‘all night long’.",
+        "The teacher explained that ‘rātryāgame’ means ‘when night arrives’."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 148.156738,
+            "tokens": 17
+          },
+          "en": {
+            "sum": 76.002403,
+            "tokens": 17
+          },
+          "hi": {
+            "sum": 75.506638,
+            "tokens": 46
+          }
+        },
+        {
+          "blank": {
+            "sum": 153.843796,
+            "tokens": 17
+          },
+          "en": {
+            "sum": 45.04586,
+            "tokens": 17
+          },
+          "hi": {
+            "sum": 46.627502,
+            "tokens": 46
+          }
+        }
+      ]
+    },
+    {
+      "source": "Sooraj nikalte hi ghanti baji.",
+      "options": [
+        "The bell rang as soon as night fell.",
+        "The bell rang every night."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 85.382271,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 38.341034,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 57.497063,
+            "tokens": 11
+          }
+        },
+        {
+          "blank": {
+            "sum": 79.803177,
+            "tokens": 6
+          },
+          "en": {
+            "sum": 60.75293,
+            "tokens": 6
+          },
+          "hi": {
+            "sum": 69.375793,
+            "tokens": 11
+          }
+        }
+      ]
+    },
+    {
+      "source": "रात दर रात मीरा ने वही धुन सुनी।",
+      "options": [
+        "Meera heard the same tune night after night.",
+        "Meera heard the same tune only once."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 85.064095,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 21.733192,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 44.543896,
+            "tokens": 30
+          }
+        },
+        {
+          "blank": {
+            "sum": 84.068497,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 64.953529,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 76.50354,
+            "tokens": 30
+          }
+        }
+      ]
+    },
+    {
+      "source": "Aman har raat sitar bajaata hai.",
+      "options": [
+        "Aman plays the sitar every night.",
+        "Aman plays the sitar only at dawn."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 85.549835,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 0.002023,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 26.443119,
+            "tokens": 11
+          }
+        },
+        {
+          "blank": {
+            "sum": 91.766327,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 67.815125,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 69.348282,
+            "tokens": 11
+          }
+        }
+      ]
+    },
+    {
+      "source": "नीलम कल रात भर गाती रही।",
+      "options": [
+        "Neelam sang night after night.",
+        "Neelam kept singing all last night."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 75.086807,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 35.282944,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 35.903625,
+            "tokens": 23
+          }
+        },
+        {
+          "blank": {
+            "sum": 82.804977,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 40.577847,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 20.582718,
+            "tokens": 23
+          }
+        }
+      ]
+    },
+    {
+      "source": "Radha ne do raat tak gaaya.",
+      "options": [
+        "Radha sang for just one night.",
+        "Radha sang for three nights."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 69.144997,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 64.814957,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 50.999554,
+            "tokens": 10
+          }
+        },
+        {
+          "blank": {
+            "sum": 68.266869,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 26.126949,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 50.712349,
+            "tokens": 10
+          }
+        }
+      ]
+    },
+    {
+      "source": "इस अध्ययन में चूहों के मस्तिष्क में SIK3 की भूमिका जाँची गई।",
+      "options": [
+        "This study examined the role of SIK3 in the brains of mice.",
+        "This study examined the role of SIK3 in the brains of singers."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 157.221222,
+            "tokens": 15
+          },
+          "en": {
+            "sum": 16.962364,
+            "tokens": 15
+          },
+          "hi": {
+            "sum": 40.273876,
+            "tokens": 55
+          }
+        },
+        {
+          "blank": {
+            "sum": 161.936523,
+            "tokens": 15
+          },
+          "en": {
+            "sum": 46.133652,
+            "tokens": 15
+          },
+          "hi": {
+            "sum": 54.282722,
+            "tokens": 55
+          }
+        }
+      ]
+    },
+    {
+      "source": "इन चूहों में जागने का समय बदला, कुल नींद नहीं।",
+      "options": [
+        "The total amount of sleep changed in these mice, but wake time did not.",
+        "Wake time changed in these mice, but total sleep did not."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 115.412468,
+            "tokens": 16
+          },
+          "en": {
+            "sum": 90.589371,
+            "tokens": 16
+          },
+          "hi": {
+            "sum": 53.301697,
+            "tokens": 43
+          }
+        },
+        {
+          "blank": {
+            "sum": 105.855133,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 54.073494,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 36.590694,
+            "tokens": 43
+          }
+        }
+      ]
+    },
+    {
+      "source": "क्या यह लय हर चौबीस घंटे में दोहराती है?",
+      "options": [
+        "Does this rhythm repeat every twenty-four hours?",
+        "Does this rhythm repeat twenty-four times an hour?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 93.457993,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 19.75617,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 21.357208,
+            "tokens": 39
+          }
+        },
+        {
+          "blank": {
+            "sum": 105.312523,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 66.284065,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 45.527943,
+            "tokens": 39
+          }
+        }
+      ]
+    },
+    {
+      "source": "चूहों में यह चक्र लंबा हुआ।",
+      "options": [
+        "This cycle became shorter in mice.",
+        "This cycle became longer in humans."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 94.569344,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 49.184937,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 35.952007,
+            "tokens": 25
+          }
+        },
+        {
+          "blank": {
+            "sum": 91.853607,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 41.129551,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 43.065575,
+            "tokens": 25
+          }
+        }
+      ]
+    },
+    {
+      "source": "गाते समय मीरा को अपनी ही आवाज़ सुनाई दी।",
+      "options": [
+        "Meera heard someone else's voice while singing.",
+        "Meera heard her own voice while singing."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 89.24572,
+            "tokens": 10
+          },
+          "en": {
+            "sum": 64.894737,
+            "tokens": 10
+          },
+          "hi": {
+            "sum": 56.019852,
+            "tokens": 36
+          }
+        },
+        {
+          "blank": {
+            "sum": 82.221542,
+            "tokens": 9
+          },
+          "en": {
+            "sum": 20.129025,
+            "tokens": 9
+          },
+          "hi": {
+            "sum": 47.477226,
+            "tokens": 36
+          }
+        }
+      ]
+    },
+    {
+      "source": "Aman ne sirf ek recording suni, khud nahin gaaya.",
+      "options": [
+        "Aman only listened to a recording and did not sing himself.",
+        "Aman sang along with the recording."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 91.702118,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 18.725183,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 41.154831,
+            "tokens": 17
+          }
+        },
+        {
+          "blank": {
+            "sum": 88.701225,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 83.110184,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 91.608635,
+            "tokens": 17
+          }
+        }
+      ]
+    },
+    {
+      "source": "हेडफ़ोन में गायिका की अपनी आवाज़ थोड़ी देर से सुनाई दी।",
+      "options": [
+        "The singer heard her own voice a little louder through the headphones.",
+        "The singer heard her own voice with a short delay through the headphones."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 96.139679,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 66.044456,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 67.71785,
+            "tokens": 54
+          }
+        },
+        {
+          "blank": {
+            "sum": 103.805618,
+            "tokens": 14
+          },
+          "en": {
+            "sum": 65.253647,
+            "tokens": 14
+          },
+          "hi": {
+            "sum": 60.435646,
+            "tokens": 54
+          }
+        }
+      ]
+    },
+    {
+      "source": "गायक को दूसरे गायक की आवाज़ सुनाई दी।",
+      "options": [
+        "The singer heard his own voice.",
+        "The singer heard no voice at all."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 77.776146,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 38.785049,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 28.89138,
+            "tokens": 36
+          }
+        },
+        {
+          "blank": {
+            "sum": 81.521835,
+            "tokens": 8
+          },
+          "en": {
+            "sum": 61.62561,
+            "tokens": 8
+          },
+          "hi": {
+            "sum": 46.767704,
+            "tokens": 36
+          }
+        }
+      ]
+    },
+    {
+      "source": "सभा समुद्र तल से चार हज़ार मीटर ऊपर हुई।",
+      "options": [
+        "The gathering took place four thousand metres above sea level.",
+        "The gathering took place four hundred metres above sea level."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 99.599762,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 12.381021,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 8.620487,
+            "tokens": 35
+          }
+        },
+        {
+          "blank": {
+            "sum": 105.601524,
+            "tokens": 11
+          },
+          "en": {
+            "sum": 26.256111,
+            "tokens": 11
+          },
+          "hi": {
+            "sum": 12.75012,
+            "tokens": 35
+          }
+        }
+      ]
+    },
+    {
+      "source": "कमरे में ऑक्सीजन कम थी, लेकिन हवा का दबाव सामान्य था।",
+      "options": [
+        "The air pressure was low in the room, but the oxygen level was normal.",
+        "The oxygen level was low in the room, but the air pressure was normal."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 90.669807,
+            "tokens": 16
+          },
+          "en": {
+            "sum": 48.454655,
+            "tokens": 16
+          },
+          "hi": {
+            "sum": 36.745266,
+            "tokens": 48
+          }
+        },
+        {
+          "blank": {
+            "sum": 82.943115,
+            "tokens": 16
+          },
+          "en": {
+            "sum": 10.283692,
+            "tokens": 16
+          },
+          "hi": {
+            "sum": 20.688763,
+            "tokens": 48
+          }
+        }
+      ]
+    },
+    {
+      "source": "इस अध्ययन में दोनों ऊँचाइयों पर सुनने की परीक्षा के नतीजों में कोई अंतर नहीं मिला।",
+      "options": [
+        "This study found better listening test results at the higher altitude.",
+        "This study found no difference in listening test results at the two altitudes."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 127.313385,
+            "tokens": 12
+          },
+          "en": {
+            "sum": 131.284912,
+            "tokens": 12
+          },
+          "hi": {
+            "sum": 54.788677,
+            "tokens": 74
+          }
+        },
+        {
+          "blank": {
+            "sum": 123.248077,
+            "tokens": 15
+          },
+          "en": {
+            "sum": 89.057251,
+            "tokens": 15
+          },
+          "hi": {
+            "sum": 12.945751,
+            "tokens": 74
+          }
+        }
+      ]
+    },
+    {
+      "source": "गायिका ने ऊँचा सुर लगाया।",
+      "options": [
+        "The singer went up a mountain.",
+        "The singer sang a lower note."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 84.94104,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 44.707916,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 41.738075,
+            "tokens": 25
+          }
+        },
+        {
+          "blank": {
+            "sum": 82.610367,
+            "tokens": 7
+          },
+          "en": {
+            "sum": 32.834003,
+            "tokens": 7
+          },
+          "hi": {
+            "sum": 51.582329,
+            "tokens": 25
+          }
+        }
+      ]
+    }
+  ]
+}
