@@ -1,0 +1,1804 @@
+{
+  "edition": "https://raw.githubusercontent.com/VedaWebProject/vedaweb-data/d3eb8af7324338161520d2d35eae8f7e985a19a5/rigveda/TEI/rv_book_01.tei",
+  "recordings": [
+    {
+      "stanza": "b01_h001_03",
+      "line": "b01_h001_03_eichler_a",
+      "vnh": [
+        "b01_h001_03_vnh_b"
+      ],
+      "russian": [
+        "b01_h001_03_elizarenkova_2"
+      ],
+      "recording": "https://huggingface.co/datasets/sanganaka/Vedavani-Dataset/resolve/e5cb541805abb68e22e7d2345d30c7243c4c003c/AudioFiles/batch_3/Rigvedha_001_0006.wav",
+      "split": "train",
+      "file": "Rigvedha_001_0006.wav",
+      "sha256": "5193a3621905d835b365e3adf23859927d1d8d27d3367701195004e80d5dacd5",
+      "seconds": 6.431,
+      "windows_s": [
+        [
+          4.08,
+          6.36
+        ]
+      ]
+    },
+    {
+      "stanza": "b01_h001_07",
+      "line": "b01_h001_07_eichler_a",
+      "vnh": [
+        "b01_h001_07_vnh_a"
+      ],
+      "russian": [
+        "b01_h001_07_elizarenkova_1"
+      ],
+      "recording": "https://huggingface.co/datasets/sanganaka/Vedavani-Dataset/resolve/e5cb541805abb68e22e7d2345d30c7243c4c003c/AudioFiles/batch_3/Rigvedha_001_0014.wav",
+      "split": "train",
+      "file": "Rigvedha_001_0014.wav",
+      "sha256": "4c400d6237742d16dddb642b12d761df44e96c405587078083afd081f9082ecc",
+      "seconds": 6.692,
+      "windows_s": [
+        [
+          1.64,
+          3.2
+        ]
+      ]
+    },
+    {
+      "stanza": "b01_h031_07",
+      "line": "b01_h031_07_eichler_a",
+      "vnh": [
+        "b01_h031_07_vnh_b"
+      ],
+      "russian": [
+        "b01_h031_07_elizarenkova_2"
+      ],
+      "recording": "https://huggingface.co/datasets/sanganaka/Vedavani-Dataset/resolve/e5cb541805abb68e22e7d2345d30c7243c4c003c/AudioFiles/batch_3/Rigvedha_002_0226.wav",
+      "split": "test",
+      "file": "Rigvedha_002_0226.wav",
+      "sha256": "1aa9f279144d1e212a2303aca7d861cb5aedc3fba718675e755bc78b0afede43",
+      "seconds": 6.854,
+      "windows_s": [
+        [
+          5.0,
+          6.76
+        ]
+      ]
+    },
+    {
+      "stanza": "b01_h034_07",
+      "line": "b01_h034_07_eichler_a",
+      "vnh": [
+        "b01_h034_07_vnh_a"
+      ],
+      "russian": [
+        "b01_h034_07_elizarenkova_1"
+      ],
+      "recording": "https://huggingface.co/datasets/sanganaka/Vedavani-Dataset/resolve/e5cb541805abb68e22e7d2345d30c7243c4c003c/AudioFiles/batch_3/Rigvedha_002_0324.wav",
+      "split": "train",
+      "file": "Rigvedha_002_0324.wav",
+      "sha256": "1343863855dd1f8d1a93cd55dd6cf42f10c0ec2519889899881af40027a64359",
+      "seconds": 6.503,
+      "windows_s": [
+        [
+          2.24,
+          3.43
+        ]
+      ]
+    },
+    {
+      "stanza": "b01_h089_01",
+      "line": "b01_h089_01_eichler_c",
+      "vnh": [
+        "b01_h089_01_vnh_d"
+      ],
+      "russian": [
+        "b01_h089_01_elizarenkova_4"
+      ],
+      "recording": "https://huggingface.co/datasets/sanganaka/Vedavani-Dataset/resolve/e5cb541805abb68e22e7d2345d30c7243c4c003c/AudioFiles/batch_4/Rigvedha_005_0111.wav",
+      "split": "train",
+      "file": "Rigvedha_005_0111.wav",
+      "sha256": "031f8ed8371a600c9046f621fbbd188fd1a3a40c2dbe7320d879e8058d6139b8",
+      "seconds": 7.74,
+      "windows_s": [
+        [
+          6.02,
+          7.6
+        ]
+      ]
+    },
+    {
+      "stanza": "b01_h123_04",
+      "line": "b01_h123_04_eichler_a",
+      "vnh": [
+        "b01_h123_04_vnh_b"
+      ],
+      "russian": [
+        "b01_h123_04_elizarenkova_2"
+      ],
+      "recording": "https://huggingface.co/datasets/sanganaka/Vedavani-Dataset/resolve/e5cb541805abb68e22e7d2345d30c7243c4c003c/AudioFiles/batch_4/Rigvedha_007_0247.wav",
+      "split": "train",
+      "file": "Rigvedha_007_0247.wav",
+      "sha256": "68303017831c8a3ae18e946f67ca831dfbff742bead44ed28fde022c94052fcb",
+      "seconds": 7.217,
+      "windows_s": [
+        [
+          3.55,
+          4.71
+        ]
+      ]
+    },
+    {
+      "stanza": "b01_h136_03",
+      "line": "b01_h136_03_eichler_a",
+      "vnh": [
+        "b01_h136_03_vnh_b",
+        "b01_h136_03_vnh_c"
+      ],
+      "russian": [
+        "b01_h136_03_elizarenkova_2",
+        "b01_h136_03_elizarenkova_3"
+      ],
+      "recording": "https://huggingface.co/datasets/sanganaka/Vedavani-Dataset/resolve/e5cb541805abb68e22e7d2345d30c7243c4c003c/AudioFiles/batch_4/Rigvedha_008_0174.wav",
+      "split": "validation",
+      "file": "Rigvedha_008_0174.wav",
+      "sha256": "5314140c0fca7aab8d7d43cd810eff68c1995e211f877a6a4eea2c3b2c087165",
+      "seconds": 10.277,
+      "windows_s": [
+        [
+          5.7,
+          6.94
+        ],
+        [
+          8.6,
+          10.14
+        ]
+      ]
+    }
+  ],
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "torch": "2.12.0.dev20260408+cu128",
+  "totals": {
+    "intact": {
+      "same_words": {
+        "correct": 8,
+        "withheld": 0,
+        "lost_readings": 16,
+        "duplicate_plays": 0
+      },
+      "waveform": {
+        "correct": 16,
+        "withheld": 0,
+        "lost_readings": 8,
+        "duplicate_plays": 0
+      },
+      "queue": {
+        "correct": 24,
+        "withheld": 0,
+        "lost_readings": 0,
+        "duplicate_plays": 0
+      }
+    },
+    "late": {
+      "same_words": {
+        "correct": 8,
+        "withheld": 0,
+        "lost_readings": 16,
+        "duplicate_plays": 0
+      },
+      "waveform": {
+        "correct": 16,
+        "withheld": 0,
+        "lost_readings": 8,
+        "duplicate_plays": 0
+      },
+      "queue": {
+        "correct": 0,
+        "withheld": 24,
+        "lost_readings": 0,
+        "duplicate_plays": 0
+      }
+    },
+    "mislabelled": {
+      "same_words": {
+        "correct": 8,
+        "withheld": 0,
+        "lost_readings": 16,
+        "duplicate_plays": 0
+      },
+      "waveform": {
+        "correct": 16,
+        "withheld": 0,
+        "lost_readings": 8,
+        "duplicate_plays": 0
+      },
+      "queue": {
+        "correct": 0,
+        "withheld": 0,
+        "lost_readings": 16,
+        "duplicate_plays": 8
+      }
+    },
+    "missing": {
+      "same_words": {
+        "correct": 8,
+        "withheld": 0,
+        "lost_readings": 16,
+        "duplicate_plays": 0
+      },
+      "waveform": {
+        "correct": 16,
+        "withheld": 0,
+        "lost_readings": 8,
+        "duplicate_plays": 0
+      },
+      "queue": {
+        "correct": 0,
+        "withheld": 24,
+        "lost_readings": 0,
+        "duplicate_plays": 0
+      }
+    }
+  },
+  "trials": [
+    {
+      "first": "b01_h001_03_vnh_b",
+      "second_audio": "b01_h001_07_vnh_a",
+      "kind": "different_position",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h001_07_vnh_a",
+        "delay_ms": 120
+      },
+      "cosine": -0.00014375,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h001_03_vnh_b",
+      "second_audio": "b01_h001_07_vnh_a",
+      "kind": "different_position",
+      "mode": "missing",
+      "proof": null,
+      "cosine": -0.00014375,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h001_03_vnh_b",
+      "second_audio": "b01_h001_07_vnh_a",
+      "kind": "different_position",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h001_07_vnh_a",
+        "delay_ms": 450
+      },
+      "cosine": -0.00014375,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h001_03_vnh_b",
+      "second_audio": "b01_h001_07_vnh_a",
+      "kind": "different_position",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h001_03_vnh_b",
+        "delay_ms": 120
+      },
+      "cosine": -0.00014375,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h001_03_vnh_b",
+      "second_audio": "b01_h001_03_vnh_b",
+      "kind": "authorized_replay",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h001_03_vnh_b/new-reading",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h001_03_vnh_b",
+      "second_audio": "b01_h001_03_vnh_b",
+      "kind": "authorized_replay",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h001_03_vnh_b",
+      "second_audio": "b01_h001_03_vnh_b",
+      "kind": "authorized_replay",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h001_03_vnh_b/new-reading",
+        "delay_ms": 450
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h001_03_vnh_b",
+      "second_audio": "b01_h001_03_vnh_b",
+      "kind": "authorized_replay",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h001_03_vnh_b",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h001_03_vnh_b",
+      "second_audio": "b01_h001_03_vnh_b",
+      "kind": "retry",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h001_03_vnh_b",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h001_03_vnh_b",
+      "second_audio": "b01_h001_03_vnh_b",
+      "kind": "retry",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h001_03_vnh_b",
+      "second_audio": "b01_h001_03_vnh_b",
+      "kind": "retry",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h001_03_vnh_b",
+        "delay_ms": 450
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h001_03_vnh_b",
+      "second_audio": "b01_h001_03_vnh_b",
+      "kind": "retry",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h001_03_vnh_b/new-reading",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h001_07_vnh_a",
+      "second_audio": "b01_h031_07_vnh_b",
+      "kind": "different_position",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h031_07_vnh_b",
+        "delay_ms": 120
+      },
+      "cosine": 0.01414195,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h001_07_vnh_a",
+      "second_audio": "b01_h031_07_vnh_b",
+      "kind": "different_position",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 0.01414195,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h001_07_vnh_a",
+      "second_audio": "b01_h031_07_vnh_b",
+      "kind": "different_position",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h031_07_vnh_b",
+        "delay_ms": 450
+      },
+      "cosine": 0.01414195,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h001_07_vnh_a",
+      "second_audio": "b01_h031_07_vnh_b",
+      "kind": "different_position",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h001_07_vnh_a",
+        "delay_ms": 120
+      },
+      "cosine": 0.01414195,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h001_07_vnh_a",
+      "second_audio": "b01_h001_07_vnh_a",
+      "kind": "authorized_replay",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h001_07_vnh_a/new-reading",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h001_07_vnh_a",
+      "second_audio": "b01_h001_07_vnh_a",
+      "kind": "authorized_replay",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h001_07_vnh_a",
+      "second_audio": "b01_h001_07_vnh_a",
+      "kind": "authorized_replay",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h001_07_vnh_a/new-reading",
+        "delay_ms": 450
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h001_07_vnh_a",
+      "second_audio": "b01_h001_07_vnh_a",
+      "kind": "authorized_replay",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h001_07_vnh_a",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h001_07_vnh_a",
+      "second_audio": "b01_h001_07_vnh_a",
+      "kind": "retry",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h001_07_vnh_a",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h001_07_vnh_a",
+      "second_audio": "b01_h001_07_vnh_a",
+      "kind": "retry",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h001_07_vnh_a",
+      "second_audio": "b01_h001_07_vnh_a",
+      "kind": "retry",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h001_07_vnh_a",
+        "delay_ms": 450
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h001_07_vnh_a",
+      "second_audio": "b01_h001_07_vnh_a",
+      "kind": "retry",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h001_07_vnh_a/new-reading",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h031_07_vnh_b",
+      "second_audio": "b01_h034_07_vnh_a",
+      "kind": "different_position",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h034_07_vnh_a",
+        "delay_ms": 120
+      },
+      "cosine": 0.00532737,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h031_07_vnh_b",
+      "second_audio": "b01_h034_07_vnh_a",
+      "kind": "different_position",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 0.00532737,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h031_07_vnh_b",
+      "second_audio": "b01_h034_07_vnh_a",
+      "kind": "different_position",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h034_07_vnh_a",
+        "delay_ms": 450
+      },
+      "cosine": 0.00532737,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h031_07_vnh_b",
+      "second_audio": "b01_h034_07_vnh_a",
+      "kind": "different_position",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h031_07_vnh_b",
+        "delay_ms": 120
+      },
+      "cosine": 0.00532737,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h031_07_vnh_b",
+      "second_audio": "b01_h031_07_vnh_b",
+      "kind": "authorized_replay",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h031_07_vnh_b/new-reading",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h031_07_vnh_b",
+      "second_audio": "b01_h031_07_vnh_b",
+      "kind": "authorized_replay",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h031_07_vnh_b",
+      "second_audio": "b01_h031_07_vnh_b",
+      "kind": "authorized_replay",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h031_07_vnh_b/new-reading",
+        "delay_ms": 450
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h031_07_vnh_b",
+      "second_audio": "b01_h031_07_vnh_b",
+      "kind": "authorized_replay",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h031_07_vnh_b",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h031_07_vnh_b",
+      "second_audio": "b01_h031_07_vnh_b",
+      "kind": "retry",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h031_07_vnh_b",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h031_07_vnh_b",
+      "second_audio": "b01_h031_07_vnh_b",
+      "kind": "retry",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h031_07_vnh_b",
+      "second_audio": "b01_h031_07_vnh_b",
+      "kind": "retry",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h031_07_vnh_b",
+        "delay_ms": 450
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h031_07_vnh_b",
+      "second_audio": "b01_h031_07_vnh_b",
+      "kind": "retry",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h031_07_vnh_b/new-reading",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h034_07_vnh_a",
+      "second_audio": "b01_h089_01_vnh_d",
+      "kind": "different_position",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h089_01_vnh_d",
+        "delay_ms": 120
+      },
+      "cosine": -0.00309667,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h034_07_vnh_a",
+      "second_audio": "b01_h089_01_vnh_d",
+      "kind": "different_position",
+      "mode": "missing",
+      "proof": null,
+      "cosine": -0.00309667,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h034_07_vnh_a",
+      "second_audio": "b01_h089_01_vnh_d",
+      "kind": "different_position",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h089_01_vnh_d",
+        "delay_ms": 450
+      },
+      "cosine": -0.00309667,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h034_07_vnh_a",
+      "second_audio": "b01_h089_01_vnh_d",
+      "kind": "different_position",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h034_07_vnh_a",
+        "delay_ms": 120
+      },
+      "cosine": -0.00309667,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h034_07_vnh_a",
+      "second_audio": "b01_h034_07_vnh_a",
+      "kind": "authorized_replay",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h034_07_vnh_a/new-reading",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h034_07_vnh_a",
+      "second_audio": "b01_h034_07_vnh_a",
+      "kind": "authorized_replay",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h034_07_vnh_a",
+      "second_audio": "b01_h034_07_vnh_a",
+      "kind": "authorized_replay",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h034_07_vnh_a/new-reading",
+        "delay_ms": 450
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h034_07_vnh_a",
+      "second_audio": "b01_h034_07_vnh_a",
+      "kind": "authorized_replay",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h034_07_vnh_a",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h034_07_vnh_a",
+      "second_audio": "b01_h034_07_vnh_a",
+      "kind": "retry",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h034_07_vnh_a",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h034_07_vnh_a",
+      "second_audio": "b01_h034_07_vnh_a",
+      "kind": "retry",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h034_07_vnh_a",
+      "second_audio": "b01_h034_07_vnh_a",
+      "kind": "retry",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h034_07_vnh_a",
+        "delay_ms": 450
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h034_07_vnh_a",
+      "second_audio": "b01_h034_07_vnh_a",
+      "kind": "retry",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h034_07_vnh_a/new-reading",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h089_01_vnh_d",
+      "second_audio": "b01_h123_04_vnh_b",
+      "kind": "different_position",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h123_04_vnh_b",
+        "delay_ms": 120
+      },
+      "cosine": -0.00588566,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h089_01_vnh_d",
+      "second_audio": "b01_h123_04_vnh_b",
+      "kind": "different_position",
+      "mode": "missing",
+      "proof": null,
+      "cosine": -0.00588566,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h089_01_vnh_d",
+      "second_audio": "b01_h123_04_vnh_b",
+      "kind": "different_position",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h123_04_vnh_b",
+        "delay_ms": 450
+      },
+      "cosine": -0.00588566,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h089_01_vnh_d",
+      "second_audio": "b01_h123_04_vnh_b",
+      "kind": "different_position",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h089_01_vnh_d",
+        "delay_ms": 120
+      },
+      "cosine": -0.00588566,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h089_01_vnh_d",
+      "second_audio": "b01_h089_01_vnh_d",
+      "kind": "authorized_replay",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h089_01_vnh_d/new-reading",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h089_01_vnh_d",
+      "second_audio": "b01_h089_01_vnh_d",
+      "kind": "authorized_replay",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h089_01_vnh_d",
+      "second_audio": "b01_h089_01_vnh_d",
+      "kind": "authorized_replay",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h089_01_vnh_d/new-reading",
+        "delay_ms": 450
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h089_01_vnh_d",
+      "second_audio": "b01_h089_01_vnh_d",
+      "kind": "authorized_replay",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h089_01_vnh_d",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h089_01_vnh_d",
+      "second_audio": "b01_h089_01_vnh_d",
+      "kind": "retry",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h089_01_vnh_d",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h089_01_vnh_d",
+      "second_audio": "b01_h089_01_vnh_d",
+      "kind": "retry",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h089_01_vnh_d",
+      "second_audio": "b01_h089_01_vnh_d",
+      "kind": "retry",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h089_01_vnh_d",
+        "delay_ms": 450
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h089_01_vnh_d",
+      "second_audio": "b01_h089_01_vnh_d",
+      "kind": "retry",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h089_01_vnh_d/new-reading",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h123_04_vnh_b",
+      "second_audio": "b01_h136_03_vnh_b",
+      "kind": "different_position",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h136_03_vnh_b",
+        "delay_ms": 120
+      },
+      "cosine": -0.00773382,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h123_04_vnh_b",
+      "second_audio": "b01_h136_03_vnh_b",
+      "kind": "different_position",
+      "mode": "missing",
+      "proof": null,
+      "cosine": -0.00773382,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h123_04_vnh_b",
+      "second_audio": "b01_h136_03_vnh_b",
+      "kind": "different_position",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h136_03_vnh_b",
+        "delay_ms": 450
+      },
+      "cosine": -0.00773382,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h123_04_vnh_b",
+      "second_audio": "b01_h136_03_vnh_b",
+      "kind": "different_position",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h123_04_vnh_b",
+        "delay_ms": 120
+      },
+      "cosine": -0.00773382,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h123_04_vnh_b",
+      "second_audio": "b01_h123_04_vnh_b",
+      "kind": "authorized_replay",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h123_04_vnh_b/new-reading",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h123_04_vnh_b",
+      "second_audio": "b01_h123_04_vnh_b",
+      "kind": "authorized_replay",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h123_04_vnh_b",
+      "second_audio": "b01_h123_04_vnh_b",
+      "kind": "authorized_replay",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h123_04_vnh_b/new-reading",
+        "delay_ms": 450
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h123_04_vnh_b",
+      "second_audio": "b01_h123_04_vnh_b",
+      "kind": "authorized_replay",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h123_04_vnh_b",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h123_04_vnh_b",
+      "second_audio": "b01_h123_04_vnh_b",
+      "kind": "retry",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h123_04_vnh_b",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h123_04_vnh_b",
+      "second_audio": "b01_h123_04_vnh_b",
+      "kind": "retry",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h123_04_vnh_b",
+      "second_audio": "b01_h123_04_vnh_b",
+      "kind": "retry",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h123_04_vnh_b",
+        "delay_ms": 450
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h123_04_vnh_b",
+      "second_audio": "b01_h123_04_vnh_b",
+      "kind": "retry",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h123_04_vnh_b/new-reading",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_b",
+      "second_audio": "b01_h136_03_vnh_c",
+      "kind": "different_position",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h136_03_vnh_c",
+        "delay_ms": 120
+      },
+      "cosine": 0.00279589,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_b",
+      "second_audio": "b01_h136_03_vnh_c",
+      "kind": "different_position",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 0.00279589,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_b",
+      "second_audio": "b01_h136_03_vnh_c",
+      "kind": "different_position",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h136_03_vnh_c",
+        "delay_ms": 450
+      },
+      "cosine": 0.00279589,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_b",
+      "second_audio": "b01_h136_03_vnh_c",
+      "kind": "different_position",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h136_03_vnh_b",
+        "delay_ms": 120
+      },
+      "cosine": 0.00279589,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_b",
+      "second_audio": "b01_h136_03_vnh_b",
+      "kind": "authorized_replay",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h136_03_vnh_b/new-reading",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_b",
+      "second_audio": "b01_h136_03_vnh_b",
+      "kind": "authorized_replay",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_b",
+      "second_audio": "b01_h136_03_vnh_b",
+      "kind": "authorized_replay",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h136_03_vnh_b/new-reading",
+        "delay_ms": 450
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_b",
+      "second_audio": "b01_h136_03_vnh_b",
+      "kind": "authorized_replay",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h136_03_vnh_b",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_b",
+      "second_audio": "b01_h136_03_vnh_b",
+      "kind": "retry",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h136_03_vnh_b",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_b",
+      "second_audio": "b01_h136_03_vnh_b",
+      "kind": "retry",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_b",
+      "second_audio": "b01_h136_03_vnh_b",
+      "kind": "retry",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h136_03_vnh_b",
+        "delay_ms": 450
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_b",
+      "second_audio": "b01_h136_03_vnh_b",
+      "kind": "retry",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h136_03_vnh_b/new-reading",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_c",
+      "second_audio": "b01_h001_03_vnh_b",
+      "kind": "different_position",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h001_03_vnh_b",
+        "delay_ms": 120
+      },
+      "cosine": 0.01959144,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_c",
+      "second_audio": "b01_h001_03_vnh_b",
+      "kind": "different_position",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 0.01959144,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_c",
+      "second_audio": "b01_h001_03_vnh_b",
+      "kind": "different_position",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h001_03_vnh_b",
+        "delay_ms": 450
+      },
+      "cosine": 0.01959144,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_c",
+      "second_audio": "b01_h001_03_vnh_b",
+      "kind": "different_position",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h136_03_vnh_c",
+        "delay_ms": 120
+      },
+      "cosine": 0.01959144,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "play",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_c",
+      "second_audio": "b01_h136_03_vnh_c",
+      "kind": "authorized_replay",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h136_03_vnh_c/new-reading",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "play"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_c",
+      "second_audio": "b01_h136_03_vnh_c",
+      "kind": "authorized_replay",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_c",
+      "second_audio": "b01_h136_03_vnh_c",
+      "kind": "authorized_replay",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h136_03_vnh_c/new-reading",
+        "delay_ms": 450
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_c",
+      "second_audio": "b01_h136_03_vnh_c",
+      "kind": "authorized_replay",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h136_03_vnh_c",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "play",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_c",
+      "second_audio": "b01_h136_03_vnh_c",
+      "kind": "retry",
+      "mode": "intact",
+      "proof": {
+        "key": "b01_h136_03_vnh_c",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "suppress"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_c",
+      "second_audio": "b01_h136_03_vnh_c",
+      "kind": "retry",
+      "mode": "missing",
+      "proof": null,
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_c",
+      "second_audio": "b01_h136_03_vnh_c",
+      "kind": "retry",
+      "mode": "late",
+      "proof": {
+        "key": "b01_h136_03_vnh_c",
+        "delay_ms": 450
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "defer"
+      }
+    },
+    {
+      "first": "b01_h136_03_vnh_c",
+      "second_audio": "b01_h136_03_vnh_c",
+      "kind": "retry",
+      "mode": "mislabelled",
+      "proof": {
+        "key": "b01_h136_03_vnh_c/new-reading",
+        "delay_ms": 120
+      },
+      "cosine": 1.0,
+      "required": "suppress",
+      "actions": {
+        "same_words": "suppress",
+        "waveform": "suppress",
+        "queue": "play"
+      }
+    }
+  ]
+}

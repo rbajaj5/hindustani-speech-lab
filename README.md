@@ -1,124 +1,101 @@
-# Hindustani Speech Lab · हिन्दुस्तानी · ہندوستانی
+# Rig Veda | When “day by day” belongs twice
 
-## Did the reader say it twice?
+[**Listen to RV 1.136.3, opening lines**](https://huggingface.co/datasets/sanganaka/Vedavani-Dataset/blob/e5cb541805abb68e22e7d2345d30c7243c4c003c/AudioFiles/batch_4/Rigvedha_008_0174.wav)
+· [All seven recordings](#listening-guide) · [Reproduce](#reproduce) · [Trial ledger](rigveda/results.json)
 
-[![Hear human Sanskrit readings and compare a simulated retry](videos/ritual-preview.png)](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4)
+Listen at **5.7 s** and again at **8.6 s**. The reciters say *divé-dive*
+(दिवेदिवे, “day by day”) twice, with *jāgr̥vā́ṁsā* between the two.
+Both occurrences belong in the passage. Suppressing the second one as a
+network retry would change the text.
 
-**[Watch the narrated MP4 · 10:51](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/ritual-hindi.mp4)** · [English captions](videos/ritual-hindi.srt) · [Source recordings, timestamps and results](ritual/README.md) · [PyTorch port and transfer experiment](ritual/transfer.py)
+**How should a speech player tell a legitimate repeat from a duplicate delivery?**
+Start with the recorded phrase. Now imagine the player receives the exact same
+audio a second time. A listener may have requested another reading, or the
+network may simply have retried. The two histories sound identical.
 
-**[New: can the waveform clear a false alarm?](ritual/FUSION.md)** · Start at **04:30**. Hear the untouched **प्रतितिष्ठति प्रतितिष्ठति** ending at **04:39**, then see how seven short waveform comparisons check the two passages that Whisper found.
+## Listening guide
 
-The combined rule located **24/24** pitch-preserving edits and cleared the one false alarm on the replay used to choose its cutoff. At **05:24**, eight different recordings tell a more cautious story: **22/24** edits located and **1/8** originals flagged, exactly the same as embeddings alone. [Matched scores and decisions](ritual/fusion_result.json).
+We matched seven Vedavani audio excerpts to seven stanzas in Book 1 of
+VedaWeb's Rigveda. The links open the dataset's WAV pages, **not complete
+hymns**. Times are approximate listening windows from the start of each clip.
+Letters identify the matching pāda in the van Nooten and Holland text.
 
-**[Speech embeddings or raw audio?](ritual/EMBEDDINGS.md)** · Start at **02:54**. Hear the unedited **युगे युगे** ending and its pitch-preserving edit back to back at **03:43**. Early Whisper features passed the original and flagged the edit without word positions. The fourth encoder block missed that edit.
+| Stanza and target line | Recording | Listen at (s) |
+|---|---|---:|
+| 1.1.3b | [Agni, wealth and thriving][r1] | 4.08–6.36 |
+| 1.1.7a | [Approaching Agni][r2] | 1.64–3.20 |
+| 1.31.7b | [Lasting renown][r3] | 5.00–6.76 |
+| 1.34.7a | [The Aśvins][r4] | 2.24–3.43 |
+| 1.89.1d | [Protection][r5] | 6.02–7.60 |
+| 1.123.4b | [Dawn][r6] | 3.55–4.71 |
+| **1.136.3b and c** | [**Two occurrences in one clip**][r7] | **5.70–6.94 and 8.60–10.14** |
 
-At **04:16**, see what happened on eight different recordings. Early features with dynamic time warping located **24/24** pitch-preserving edits versus **17/24** for raw audio, but flagged **1/8** untouched clips versus **0/8**. Fixed timing on the same features already flagged 23/24. These are simulated edits on a small corpus, not evidence of speaker intent.
+These are the eight Book 1 lines with the exact spelling *divé-dive* in
+the pinned `vnh` edition. This is not a search for all forms of repetition.
+The alignment checks the **whole** Vedavani transcript against Eichler's
+Devanagari line after removing spacing and Vedic accent marks. It checks
+the matching stanza for the Latin-script form and a Russian rendering
+of “day by day” in Elizarenkova's **Rig Veda** translation. These are
+textual checks, not automatic phoneme alignment or independent translations.
 
-**[Earlier: dynamic time warping on the GPU](ritual/DTW.md)** · At **01:37** hear a slower copy of विनश्यति. At **01:46** watch the alignment drift by 5.75 ms. At **02:33** hear the false alarm on an unedited reading with युगे युगे.
+## What the player did
 
-We fixed the cutoff before testing eight new recordings. DTW flagged **18/24** resampled copies versus **0/24** with a fixed delay. With pitch preservation enabled it flagged **11/24** versus **8/24**. It also flagged **1/8** untouched readings. The queue sends suspect clips for review. It never deletes speech on this evidence alone.
+For each of eight recorded windows, simulate three second deliveries: the next
+textual occurrence (wrapping at eight), a requested replay of identical sound,
+and an accidental retry of that same sound. The first two should play. The third
+should not. The 24 cases per condition are constructed, not independent reciters.
 
-**[Original audio-only GPU experiment](ritual/HUMAN.md)** · Hear a human reading with **तत्र तत्र** at 00:23, a reading with **विनश्यति** once at 00:38, then an edited retry at 00:55. These are other Sanskrit verses from [Su-śrotā](https://huggingface.co/datasets/prathoshap/sushrota-sanskrit-asr-data) (Prathosh A P, IISc, CC BY 4.0). A complete human reading of Kumārila’s verse 49 remains unverified.
+| Policy with on-time, correct identifiers | Correct / 24 | Wanted readings lost | Retries played |
+|---|---:|---:|---:|
+| Suppress repeated words | 8 | 16 | 0 |
+| Suppress near-identical waveforms | 16 | 8 | 0 |
+| Check reading request and text position | 24 | 0 | 0 |
 
-Without word positions, the original correlation check passed 8/8 natural repetitions and flagged 11/11 exact copies. It missed 11/11 copies lengthened by 3% and flagged 3/3 deliberate reuses. **Sound alone cannot tell why identical audio was repeated.** The system asks for review, not automatic deletion.
+**The cost of waiting:** the queue needs a trusted identifier. At 120 ms it
+acts; if proof is missing or arrives at 450 ms, it defers all 24 at the
+300 ms deadline, including 16 wanted readings. In an adversarial control,
+reversing the same/new label on every delivery flips all 24 decisions.
+This is not an estimate of real network reliability.
 
-[Original 53 cases](ritual/blind.json) · [Detector](ritual/blind.py) · [Sources and limitations](ritual/HUMAN.md#recordings-and-rights)
-
-### Repetition or retry?
-
-**[Hear विनश्यति विनश्यति at 07:37 and the retry at 07:48](ritual/README.md#repetition-or-retry).** Both histories received the same synthetic sound twice. In [Kumārila’s verse](ritual/README.md#the-lamp-and-its-light) those words belong to positions 4 and 5. In the retry, both deliveries belong to position 4. Only the sender can supply that distinction here.
-
-With reliable, on-time positions the queue played the intended count in all 4,096 schedules per history. With delayed or lost positions it played the right count in **2,939** and withheld **1,157** per history. It decided **230 ms sooner** on average than checking at the deadline, with the same counts. A falsely renumbered retry fooled it every time. These are matched network simulations, not independent speakers or a test of Sanskrit comprehension.
-
-[CUDA replay and CPU check](ritual/repeat.py) · [Results](ritual/repeat.json) · [Qwen's four text responses](ritual/probe.json)
-
-### Hindi translation and playback
-
-A teacher explains a lamp offering. The translator reads **दीपक** as a person's name and turns an instruction into a report. Can a queue solve that? We tested 16 Hindi excerpts from four recorded lectures by two teachers on an RTX 5070 Ti Laptop GPU. The film uses original English commentary. Listen to the Hindi at the linked archives; their recordings are not redistributed here.
-
-The existing verifier withheld everything. A small classifier fitted on the earlier Bengali study admitted three distinct clips. One changed **stomach** to **house**. Here is what happened with that transferred verifier over 24,576 paired synthetic schedules per policy:
-
-| Routine timing | Timer | Queue-aware |
-|---|---:|---:|
-| Stale playback starts | 1,136 | 201 |
-| Final intended option selected and started | 3,776 | 3,951 |
-| No start by the deadline | 18,501 | 19,261 |
-| Revised only after start | 1,163 | 1,163 |
-| Current but wrong option ID | 0 | 0 |
-
-**All 175 additional final matches came from one pair.** Withholding the stomach/house example in a follow-up removed the entire gain (2,813 each), though stale starts still fell from 764 to 117. The queue improved freshness here. This is not evidence of better translation quality.
-
-[GPU comparisons](ritual/results.json) · [Follow-up checks](ritual/veto.json) · [Frozen classifier](ritual/frozen.json) · [Haskell source for the gradient](https://github.com/vladfi1/hs-nn/blob/0b1ee88ed8d02acf723086e12905998ce0f4532c/src/GenericTensor.hs)
-
-## Hyderabad and Lucknow: can a correct translation arrive too late?
-
-[![Watch the narrated Urdu comparison with English captions](videos/urdu-preview.png)](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/urdu-playback.mp4)
-
-**[Watch or download the MP4](https://github.com/rbajaj5/hindustani-speech-lab/raw/refs/heads/main/videos/urdu-playback.mp4)** · [English captions](videos/urdu-playback.srt) · [Listen at the sources and inspect the experiment](urdu/README.md) · [Results by pair](urdu/results.json)
-
-Hear the **original Urdu voices** from two talks in India, with English narration. In Lucknow, “What did you teach us?” came out as “Did you teach me?” A meaning check withheld that clip. A different check asks whether a message that passed is **still the one requested** when playback starts.
-
-We ran speech translation, English choice verification and playback decisions on an RTX 5070 Ti Laptop GPU. Eight excerpts, four per talk, produced 12 within-talk pairs. The editing decisions and delays are simulated. The two policies use identical timing draws, meaning checks and 1.2-second waits.
-
-| Routine simulation · 12,288 schedules per policy | Timer | Queue-aware |
-|---|---:|---:|
-| Already superseded at playback | 1,586 | 274 |
-| Final intended option played | 4,758 | 5,144 |
-| No playback by 9.5 seconds | 4,426 | 5,352 |
-| Revised only after playback began | 1,518 | 1,518 |
-| Current but wrong option | 0 | 0 |
-
-**Of 1,312 prevented stale starts, 386 became final matches and 926 became silence.** All gains in final matches came from one pair per talk. When all replacement payloads were lost, both policies delivered 3,014 final matches. Queue awareness changes timing, not translation accuracy. These are repeated schedules over two talks, not a city or dialect ranking.
-
-## About the lab
-
-**Can a translator deliver the latest message without changing what the speaker meant?** This independent research repository brings the [assured translation experiments](https://github.com/rbajaj5/assured-speech-translation/tree/6cf5f4b04d248b61833b7444ef42becd319f44e5/semantic) to Hindi, Urdu and regional speech. Its first priorities are **Indian Urdu in Hyderabad and Uttar Pradesh**, and **Hindi explanations during Vedic rituals**.
-
-[Listen to Hindi and Urdu](audio/README.md) · [Indian Urdu and Dakhini directory](sources/README.md) · [Ritual Hindi](RITUAL_HINDI.md) · [All 40 text cases](results/README.md) · [Coverage register](sources/coverage.csv)
-
-## Start by listening
-
-| Source | What to listen for | Evidence here |
-|---|---|---|
-| [Hyderabad, Telangana: Urdu bulletin](https://newsonair.gov.in/share-bulletin/?id=2046572) | A formal Urdu broadcast from India. Compare with [Hyderabad Dakhini](https://boli.unreal-tece.co.in/showcase/boli-dakhini-translation). | 12 Urdu bulletin links and 100 Dakhini record links, not scored |
-| [Lucknow, Uttar Pradesh: Urdu bulletin](https://newsonair.gov.in/share-bulletin/?id=2046167) | Compare Urdu and Hindi from the same broadcaster, without assuming the same speaker or story. | 12 Urdu and 12 Hindi bulletin links, not scored |
-| [Hindi: hi_in](audio/hi_in_1531.wav) · [Urdu: ur_pk](audio/ur_pk_1531.wav) | Listen for singular versus plural in the island example. The source transcripts already differ. | Four parallel FLEURS items, eight complete recordings, 78.12 seconds total, translated on GPU |
-| [Hindi lectures on ritual](ritual/README.md) · [Fieldwork plan](RITUAL_HINDI.md) | Separate recitation, quotation, explanation and instruction. | 16 archival excerpts analyzed separately from the 16 authored prompts. No live field study. |
-
-The **Brahmin practitioner** collection is a priority, with opt-in participation and explicit permission. Do not infer caste from titles, surnames, language or ritual role. An officiant's Hindi explanation and a Sanskrit recitation are different kinds of speech. [Collection plan, Hindi invitation and annotation rules](RITUAL_HINDI.md).
-
-## Earlier pilots
-
-**1. Recorded speech → English text.** [Listen and compare](audio/README.md) includes the Hindi and Urdu originals, source transcripts, parallel English references and actual [SeamlessM4T outputs](results/speech.json). This is an exploratory speech-to-text translation check, not a dialect leaderboard or an end-to-end speech synthesis trial. The FLEURS language configurations are not city labels. The regional broadcast and BoLI links are not part of the model run.
-
-**2. Authored text → English option → simulated queue.** In a draft intended to mean “don't stop here,” Qwen produced **“Stop here now.”** The verifier selected the wrong option. The queue then replaced a stale message with a **newer but wrong** one on 93 schedules. These are repetitions of one constructed failure, not 93 speakers. The Dakhini-inspired prompts need review by speakers in Hyderabad. They cannot support conclusions about a dialect.
-
-| Authored prompts | Intended / wrong / withheld | Schedules | Final intended: timer → queue | Stale: timer → queue | Current wrong: timer → queue |
-|---|---:|---:|---:|---:|---:|
-| Hindi | 8 / 0 / 0 | 4,096 | 2,087 → 2,840 | 1,005 → 203 | 0 → 0 |
-| Urdu | 8 / 0 / 0 | 4,096 | 2,087 → 2,840 | 1,005 → 203 | 0 → 0 |
-| Dakhini-inspired draft | 5 / 1 / 2 | 4,096 | 1,302 → 1,774 | 753 → 152 | 270 → 363 |
-| Hindi ritual explanations | 14 / 0 / 2 | 8,192 | 4,075 → 5,259 | 1,791 → 329 | 0 → 0 |
-
-**A fresh message can still be wrong.** The queue checks recency, not source fidelity. Even matching the intended option does not certify the translation. For example, “take” versus “bring” can matter even when a water-container choice is correct. In the ritual track the queue avoided 1,462 stale releases: 1,184 became intended selections and 278 became silence. When all replacement payloads were lost, **no track gained final intended selections**. [Full outcomes, including silence and later revisions](results/queue.json).
-
-## Coverage and scope
-
-[249 UN M49 countries and areas](sources/coverage.csv) form the **checklist**, not a claim of exhaustive data. Counts include four clips per FLEURS locale and eight Urdu excerpts from two talks in India. The 16 Hindi lecture excerpts are reported separately because their recording venues were not verified. [Source leads](sources/README.md#further-leads) include South Asia, Fiji, the Caribbean, Mauritius, the Netherlands, South Africa and other diaspora settings. "Not surveyed" never means "not spoken." Country, locality, community name, language, script and speaking context are separate fields.
-
-Hindi and Urdu are not confined to national borders. Do not reduce their differences to script, or label every neighboring language a dialect of standard Hindi. The [Linguistic Survey of India: Uttar Pradesh](https://censusindia.gov.in/nada/index.php/catalog/45240/download/48950/LSI_UTTAR_PRADESH.pdf) and [research on Hindi-Urdu and Dakani](https://doi.org/10.1515/jsall-2025-0006) motivate distinguishing regional histories. The [directory](sources/README.md) also indexes 100 Awadhi and 100 Braj Bhasha records for **separate** comparison.
-
-Next recruitment targets: Delhi and western UP Khari Boli, Lucknow and other UP Urdu speech beyond news, Urdu and Dakhini across Hyderabad and the Deccan, Mumbai contact speech, and city-specific Pakistani Urdu including Karachi and Lahore. Keep neighboring Haryanvi, Kannauji, Bundeli, Bagheli and Bhojpuri, as well as Fiji Hindi and Caribbean Hindustani, separately labeled pending community guidance. Do not manufacture an accent, infer an identity, or turn a country flag into a dialect label.
+The waveform rule compares signed cosine similarity at a fixed 0.999 cutoff
+after linear resampling to 16,000 points and centering. It tests exact copies,
+not robustness to changes in pitch, speed or noise. No speech recognizer
+inferred the words or positions. CUDA computed waveform similarities on an
+RTX 5070 Ti Laptop GPU. Queue logic ran on CPU; independent CPU replay
+matched all decisions. **The queue uses additional information**, not a better ear.
 
 ## Reproduce
 
-Run from the repository root. Audit the supplied artifacts offline with standard Python 3.12, assertions enabled:
+From the repository root, with Python 3.12 and PyTorch:
 
-```shell
-python -X utf8 -m unittest -v test_lab
-python -X utf8 replay.py
+```sh
+python rigveda/study.py --fetch --device cpu
+python rigveda/study.py --device cuda
+python -m unittest rigveda.test_study
 ```
 
-[Methods, model setup, GPU commands, collection sources and rights](METHODS.md) · [Translation environment](results/environment.json) · [Raw text outputs and scores](results/translations.json) · [Recording attribution](audio/README.md#attribution)
+The first command retrieves pinned public data into ignored `private/`, then
+checks the ledger. The second is optional. Use `--write` only to generate a
+new ledger where none exists. [Source code](rigveda/study.py) ·
+[WAV hashes, textual IDs, windows and 96 matched scenarios](rigveda/results.json).
+No old thresholds, model scores, or non-Rigvedic sound files enter this study.
 
-This is a research pilot. It does not authorize redistribution of linked archive or ceremonial recordings, nor validate use for live interpretation.
+**Sources.** [VedaWeb, University of Cologne][text] provides the TEI text
+and [edition-specific credits and licenses][header], including Detlef Eichler,
+van Nooten and Holland, and Tatyana Elizarenkova. Audio and transcripts:
+[Sanganaka, IIT Kharagpur, Vedavani][audio] ([paper](https://arxiv.org/abs/2506.00145)).
+Only Rigveda records are used. Original recordings and Russian translations
+are not bundled. No Gāthā comparison has been made.
+
+[Earlier Hindi, Urdu and other Sanskrit experiments, archived separately](ARCHIVE.md)
+
+[text]: https://github.com/VedaWebProject/vedaweb-data/tree/d3eb8af7324338161520d2d35eae8f7e985a19a5/rigveda/TEI
+[header]: https://github.com/VedaWebProject/vedaweb-data/blob/d3eb8af7324338161520d2d35eae8f7e985a19a5/rigveda/TEI/vedaweb_corpus.tei
+[audio]: https://huggingface.co/datasets/sanganaka/Vedavani-Dataset
+[r1]: https://huggingface.co/datasets/sanganaka/Vedavani-Dataset/blob/e5cb541805abb68e22e7d2345d30c7243c4c003c/AudioFiles/batch_3/Rigvedha_001_0006.wav
+[r2]: https://huggingface.co/datasets/sanganaka/Vedavani-Dataset/blob/e5cb541805abb68e22e7d2345d30c7243c4c003c/AudioFiles/batch_3/Rigvedha_001_0014.wav
+[r3]: https://huggingface.co/datasets/sanganaka/Vedavani-Dataset/blob/e5cb541805abb68e22e7d2345d30c7243c4c003c/AudioFiles/batch_3/Rigvedha_002_0226.wav
+[r4]: https://huggingface.co/datasets/sanganaka/Vedavani-Dataset/blob/e5cb541805abb68e22e7d2345d30c7243c4c003c/AudioFiles/batch_3/Rigvedha_002_0324.wav
+[r5]: https://huggingface.co/datasets/sanganaka/Vedavani-Dataset/blob/e5cb541805abb68e22e7d2345d30c7243c4c003c/AudioFiles/batch_4/Rigvedha_005_0111.wav
+[r6]: https://huggingface.co/datasets/sanganaka/Vedavani-Dataset/blob/e5cb541805abb68e22e7d2345d30c7243c4c003c/AudioFiles/batch_4/Rigvedha_007_0247.wav
+[r7]: https://huggingface.co/datasets/sanganaka/Vedavani-Dataset/blob/e5cb541805abb68e22e7d2345d30c7243c4c003c/AudioFiles/batch_4/Rigvedha_008_0174.wav
