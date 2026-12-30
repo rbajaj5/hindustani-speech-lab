@@ -1,0 +1,290 @@
+[
+  {
+    "family": "without_phrase",
+    "source": "Dono raagiyon ne gurdware mein bina harmonium ke kirtan kiya.",
+    "options": [
+      "Both ragis played the harmonium during kirtan at the gurdwara.",
+      "One of the two ragis played the harmonium during kirtan at the gurdwara."
+    ],
+    "target": null
+  },
+  {
+    "family": "without_phrase",
+    "source": "रागियों ने गुरुद्वारे में बिना माइक के कीर्तन किया।",
+    "options": [
+      "The ragis used a microphone for kirtan at the gurdwara.",
+      "The ragis performed kirtan at the gurdwara without a microphone."
+    ],
+    "target": 1
+  },
+  {
+    "family": "without_phrase",
+    "source": "Gurdware mein dono raagiyon ne bina ruke kirtan kiya.",
+    "options": [
+      "The two ragis performed kirtan at the gurdwara without a break.",
+      "The two ragis took a short break during kirtan at the gurdwara."
+    ],
+    "target": 0
+  },
+  {
+    "family": "without_phrase",
+    "source": "दोनों रागियों ने बिना किसी वाद्ययंत्र के कीर्तन किया।",
+    "options": [
+      "The two ragis performed kirtan without any instruments.",
+      "The two ragis performed kirtan with just one instrument."
+    ],
+    "target": 0
+  },
+  {
+    "family": "embedded_question",
+    "source": "मुझे नहीं पता कि इस गुरुद्वारे में आज कौन से रागी कीर्तन करेंगे।",
+    "options": [
+      "I do not know which ragis will perform kirtan at this gurdwara today.",
+      "I do not know when the ragis will perform kirtan at this gurdwara today."
+    ],
+    "target": 0
+  },
+  {
+    "family": "embedded_question",
+    "source": "Kya aap jaante hain ki dono raagi kis gurdware mein kirtan karenge?",
+    "options": [
+      "Do you know which two ragis will perform kirtan at the gurdwara?",
+      "Do you know which gurdwara the two ragis will perform kirtan at?"
+    ],
+    "target": 1
+  },
+  {
+    "family": "embedded_question",
+    "source": "क्या आपको पता है कि दोनों रागी गुरुद्वारे में कितने बजे कीर्तन शुरू करेंगे?",
+    "options": [
+      "Do you know what time the two ragis will finish the kirtan at the gurdwara?",
+      "Do you know which gurdwara the two ragis will perform kirtan at?"
+    ],
+    "target": null
+  },
+  {
+    "family": "embedded_question",
+    "source": "Mujhe yaad nahin ki us din gurdware mein kis raagi ne tabla bajaaya tha.",
+    "options": [
+      "I cannot remember which ragi played the harmonium at the gurdwara that day.",
+      "I cannot remember which ragi played the tabla at the gurdwara that day."
+    ],
+    "target": 1
+  },
+  {
+    "family": "partitive",
+    "source": "चार रागियों में से तीन ने गुरुद्वारे में कीर्तन किया।",
+    "options": [
+      "Two of the four ragis performed kirtan at the gurdwara.",
+      "Three of the four ragis performed kirtan at the gurdwara."
+    ],
+    "target": 1
+  },
+  {
+    "family": "partitive",
+    "source": "गुरुद्वारे में कीर्तन के दौरान पाँच रागियों में से दो ने हारमोनियम बजाया।",
+    "options": [
+      "Two of the five ragis played the harmonium during kirtan at the gurdwara.",
+      "Three of the five ragis played the harmonium during kirtan at the gurdwara."
+    ],
+    "target": 0
+  },
+  {
+    "family": "partitive",
+    "source": "Dono raagiyon mein se sirf ek ne gurdware mein kirtan ke dauraan tabla bajaaya.",
+    "options": [
+      "Only one of the two ragis played the tabla during kirtan at the gurdwara.",
+      "Both ragis played the tabla during kirtan at the gurdwara."
+    ],
+    "target": 0
+  },
+  {
+    "family": "partitive",
+    "source": "Chhah raagiyon mein se chaar ne shaam ke kirtan mein hissa liya.",
+    "options": [
+      "Three of the six ragis took part in the evening kirtan.",
+      "Five of the six ragis took part in the evening kirtan."
+    ],
+    "target": null
+  },
+  {
+    "family": "purpose_clause",
+    "source": "Raagiyon ne mic ki aawaaz badhaayi taaki peechhe baithe log bhi kirtan sun saken.",
+    "options": [
+      "The ragis turned down the microphone so that people sitting at the back could hear the kirtan too.",
+      "The ragis turned up the microphone so that people sitting at the back could hear the kirtan too."
+    ],
+    "target": 1
+  },
+  {
+    "family": "purpose_clause",
+    "source": "दोनों रागी गुरुद्वारे में जल्दी आए ताकि कीर्तन से पहले साज़ मिला सकें।",
+    "options": [
+      "The two ragis came to the gurdwara early to tune their instruments after the kirtan.",
+      "The two ragis came to the gurdwara early to teach the children before the kirtan."
+    ],
+    "target": null
+  },
+  {
+    "family": "purpose_clause",
+    "source": "गुरुद्वारे में रागियों ने शबद दोहराया ताकि बच्चे भी साथ गा सकें।",
+    "options": [
+      "The ragis repeated the shabad at the gurdwara so the children could sing it on their own.",
+      "The ragis repeated the shabad at the gurdwara so the children could sing along too."
+    ],
+    "target": 1
+  },
+  {
+    "family": "purpose_clause",
+    "source": "Dono raagi jaldi nikle taaki kirtan ke liye samay par gurdware pahunch saken.",
+    "options": [
+      "The two ragis left early so they could reach the gurdwara in time for kirtan.",
+      "The two ragis left the gurdwara early so they could reach home in time for kirtan."
+    ],
+    "target": 0
+  },
+  {
+    "family": "alternative_question",
+    "source": "Aaj dono raagi gurdware mein subah kirtan karenge ya shaam ko?",
+    "options": [
+      "Will the two ragis perform kirtan at the gurdwara this morning or this evening?",
+      "Will the two ragis perform kirtan at the gurdwara this afternoon or this evening?"
+    ],
+    "target": 0
+  },
+  {
+    "family": "alternative_question",
+    "source": "क्या तीनों रागी गुरुद्वारे में कीर्तन के लिए शनिवार को आएँगे या रविवार को?",
+    "options": [
+      "Will all three ragis come to the gurdwara for kirtan on Saturday or Sunday?",
+      "Will all three ragis come to the gurdwara for kirtan on Friday or Sunday?"
+    ],
+    "target": 0
+  },
+  {
+    "family": "alternative_question",
+    "source": "गुरुद्वारे में आज दो रागी कीर्तन करेंगे या तीन?",
+    "options": [
+      "Will one or two ragis perform kirtan at the gurdwara today?",
+      "Will three or four ragis perform kirtan at the gurdwara today?"
+    ],
+    "target": null
+  },
+  {
+    "family": "alternative_question",
+    "source": "Gurdware mein raagiyon ka kirtan chhah baje shuru hoga ya saat baje?",
+    "options": [
+      "Will the ragis begin kirtan at the gurdwara at seven or eight?",
+      "Will the ragis begin kirtan at the gurdwara at six or seven?"
+    ],
+    "target": 1
+  },
+  {
+    "family": "reciprocal",
+    "source": "गुरुद्वारे में कीर्तन शुरू करने से पहले दोनों रागियों ने एक-दूसरे को इशारा किया।",
+    "options": [
+      "The two ragis signaled to the congregation before starting the kirtan at the gurdwara.",
+      "The two ragis signaled to each other before starting the kirtan at the gurdwara."
+    ],
+    "target": 1
+  },
+  {
+    "family": "reciprocal",
+    "source": "Kirtan ke dauraan dono raagi ek doosre ki taraf dekh rahe the.",
+    "options": [
+      "Both ragis were looking at the congregation during the kirtan.",
+      "Both ragis were looking at their instruments during the kirtan."
+    ],
+    "target": null
+  },
+  {
+    "family": "reciprocal",
+    "source": "कीर्तन के लिए दोनों रागी गुरुद्वारे में एक-दूसरे के बगल में बैठे।",
+    "options": [
+      "The two ragis sat side by side for kirtan at the gurdwara.",
+      "The two ragis sat opposite each other for kirtan at the gurdwara."
+    ],
+    "target": 0
+  },
+  {
+    "family": "reciprocal",
+    "source": "Kirtan ke baad dono raagiyon ne ek doosre ko dhanyavaad diya.",
+    "options": [
+      "The two ragis thanked the congregation after the kirtan.",
+      "The two ragis thanked each other after the kirtan."
+    ],
+    "target": 1
+  },
+  {
+    "family": "substitution",
+    "source": "Dono raagiyon ne aaj gurdware mein subah ki jagah shaam ko kirtan kiya.",
+    "options": [
+      "The two ragis performed kirtan at the gurdwara this evening instead of this morning.",
+      "The two ragis performed kirtan at the gurdwara this morning instead of this evening."
+    ],
+    "target": 0
+  },
+  {
+    "family": "substitution",
+    "source": "गुरुद्वारे में कीर्तन के लिए दोनों रागी मंगलवार की जगह बुधवार को आए।",
+    "options": [
+      "The two ragis came to the gurdwara for kirtan on Tuesday instead of Wednesday.",
+      "The two ragis came to the gurdwara for kirtan on Thursday instead of Tuesday."
+    ],
+    "target": null
+  },
+  {
+    "family": "substitution",
+    "source": "गुरुद्वारे में रागियों ने कीर्तन के दौरान हारमोनियम की जगह सारंगी बजाई।",
+    "options": [
+      "The ragis played the harmonium instead of the sarangi during kirtan at the gurdwara.",
+      "The ragis played the sarangi instead of the harmonium during kirtan at the gurdwara."
+    ],
+    "target": 1
+  },
+  {
+    "family": "substitution",
+    "source": "Kirtan ke liye teen ki jagah do raagi gurdware aaye.",
+    "options": [
+      "Two ragis came to the gurdwara for kirtan instead of three.",
+      "Three ragis came to the gurdwara for kirtan instead of two."
+    ],
+    "target": 0
+  },
+  {
+    "family": "possibility",
+    "source": "Ho sakta hai ki dono raagi ravivaar ko gurdware mein kirtan karein.",
+    "options": [
+      "The two ragis may perform kirtan at the gurdwara on Saturday.",
+      "The two ragis may perform kirtan at the gurdwara on Sunday."
+    ],
+    "target": 1
+  },
+  {
+    "family": "possibility",
+    "source": "शायद इस बार गुरुद्वारे में चार रागी कीर्तन करें।",
+    "options": [
+      "Four ragis may perform kirtan at the gurdwara this time.",
+      "Four ragis will definitely perform kirtan at the gurdwara this time."
+    ],
+    "target": 0
+  },
+  {
+    "family": "possibility",
+    "source": "संभव है कि गुरुद्वारे में रागियों का कीर्तन थोड़ी देर से शुरू हो।",
+    "options": [
+      "The ragis may begin kirtan a little early at the gurdwara.",
+      "The ragis may begin kirtan a little late at the gurdwara."
+    ],
+    "target": 1
+  },
+  {
+    "family": "possibility",
+    "source": "Ho sakta hai ki dono raagi is gurdware mein dopahar ko kirtan karein.",
+    "options": [
+      "The two ragis may perform kirtan at this gurdwara in the morning.",
+      "The two ragis may perform kirtan at this gurdwara in the evening."
+    ],
+    "target": null
+  }
+]

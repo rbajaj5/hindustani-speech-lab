@@ -1,5 +1,7 @@
 # What could we recover from the 27 abstentions?
 
+[Next experiment](../transfer/README.md) · The follow-up recovered all 14 answerable kirtan abstentions and tested the revised method on eight new sentence patterns.
+
 **All 19 that had a valid answer.** On the [previous 32 cases across eight sentence patterns](../recovery/unseen.json), the earlier method answered five correctly and withheld 27. The new method kept the five, recovered 19 and withheld the eight where neither English choice fit. Those 32 sentences are now development data.
 
 **On a fresh test about rāgīs performing kirtan at gurdwaras, correct answers rose from 6 to 10 out of 24 answerable cases.** The system withheld 14 answerable cases and all eight where neither choice fit. We observed zero false positives. The small, related set of examples leaves future error rates uncertain.
