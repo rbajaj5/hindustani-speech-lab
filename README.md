@@ -87,7 +87,10 @@ van Nooten and Holland, and Tatyana Elizarenkova. Audio and transcripts:
 Only Rigveda records are used. Original recordings and Russian translations
 are not bundled. No Gāthā comparison has been made.
 
-[Earlier Hindi, Urdu and other Sanskrit experiments, archived separately](ARCHIVE.md)
+## More from the Hindustani Speech Lab
+
+- [Judeo-Urdu in Hebrew script](urdu/judeo_urdu/README.md) · Look up two spellings of *Indar Sabha* across four scripts. This is a text study.
+- [Earlier Hindi, Urdu and other Sanskrit experiments](ARCHIVE.md)
 
 [text]: https://github.com/VedaWebProject/vedaweb-data/tree/d3eb8af7324338161520d2d35eae8f7e985a19a5/rigveda/TEI
 [header]: https://github.com/VedaWebProject/vedaweb-data/blob/d3eb8af7324338161520d2d35eae8f7e985a19a5/rigveda/TEI/vedaweb_corpus.tei

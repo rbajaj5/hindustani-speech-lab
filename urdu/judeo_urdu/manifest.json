@@ -1,0 +1,93 @@
+{
+  "dialect_id": "judeo_urdu",
+  "name": "Judeo-Urdu",
+  "language_tag": "ur-Hebr",
+  "direction": "rtl",
+  "modality": "text",
+  "scope": "historical_written",
+  "sources": {
+    "bl-or-13287": {
+      "citation": "British Library, Or 13287, title field",
+      "url": "https://searcharchives.bl.uk/catalog/032-003380138"
+    },
+    "rubin-1": {
+      "citation": "Aaron D. Rubin, A Unique Hebrew Glossary from India (2016), p. 1",
+      "url": "https://api.pageplace.de/preview/DT0400.9781463237349_A38591309/preview-9781463237349_A38591309.pdf#page=13"
+    },
+    "rubin-2": {
+      "citation": "Aaron D. Rubin, A Unique Hebrew Glossary from India (2016), p. 2",
+      "url": "https://api.pageplace.de/preview/DT0400.9781463237349_A38591309/preview-9781463237349_A38591309.pdf#page=14"
+    }
+  },
+  "items": [
+    {
+      "id": "indar-sabha",
+      "kind": "play_title",
+      "reading": "Indar Sabhā",
+      "forms": [
+        {
+          "text": "אנדר צבא",
+          "source": "bl-or-13287"
+        },
+        {
+          "text": "אינדר סבהא",
+          "source": "rubin-1"
+        }
+      ],
+      "search_aliases": [
+        "Indar Sabha",
+        "اندر سبھا",
+        "इंदर सभा",
+        "इंद्र सभा"
+      ]
+    },
+    {
+      "id": "laila-majnu",
+      "kind": "play_title",
+      "reading": "Laila Majnu",
+      "forms": [
+        {
+          "text": "לילי מגנו",
+          "source": "rubin-1"
+        }
+      ],
+      "search_aliases": [
+        "لیلیٰ مجنوں",
+        "लैला मजनू"
+      ]
+    },
+    {
+      "id": "bol",
+      "kind": "title",
+      "reading": "Bol",
+      "forms": [
+        {
+          "text": "בול",
+          "source": "rubin-2"
+        }
+      ],
+      "search_aliases": [
+        "بول",
+        "बोल"
+      ]
+    },
+    {
+      "id": "bol-12",
+      "kind": "phrase",
+      "reading": "sambūsak garam he",
+      "gloss": "The samosa is hot.",
+      "forms": [
+        {
+          "text": "סַמְבּוּסַךּ גַּרַם הֵי",
+          "source": "rubin-2",
+          "locator": "note 3, quoting Bol, p. 12"
+        }
+      ],
+      "search_aliases": [
+        "sambusak garam he",
+        "سموسہ گرم ہے",
+        "समोसा गरम है"
+      ]
+    }
+  ]
+}

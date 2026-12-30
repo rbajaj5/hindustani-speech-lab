@@ -4,6 +4,9 @@
 
 An editor picks one of two excerpts for an English playback channel, then may change the selection. Should the player start the old message if the replacement is still in transit? **One policy checks elapsed time, the other also checks for pending work.** We simulate the start decision only, not playing through or interrupting a clip.
 
+For written Urdu, see the [Judeo-Urdu text collection](judeo_urdu/README.md).
+It has a separate search tool and contributes no clips to this experiment.
+
 ## Hear the sources
 
 - **HYD · [Hyderabad recording](https://archive.org/details/AllahKiNafarmaniAurUsKeSangeenAsrat)**. Mohammed Azam Nadwi, Banjara Hills. Standard Bearers Academy, archive date 17 May 2014. The uploader lists a [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/), a status assertion, not a new license.

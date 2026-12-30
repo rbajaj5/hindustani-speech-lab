@@ -53,6 +53,8 @@ def write():
          f"The [coverage register](coverage.csv) starts from [UN M49]({UN}) countries and areas. "
          "It is a research checklist, not a distribution map. Zero is not evidence of absence. "
          "A broadcast location is not a speaker's birthplace, accent, caste or nationality.","",
+         "[Judeo-Urdu in Hebrew script](../urdu/judeo_urdu/README.md) is a separate text collection. "
+         "Its entries do not count toward recorded speech coverage.","",
          "## Indian Urdu and Hindi","",
          "Links to Akashvani audio bulletins, indexed by the broadcaster's city and language. "
          "Audio is not copied or scored. Broadcast Urdu is not automatically Dakhini or Lucknowi colloquial speech.",

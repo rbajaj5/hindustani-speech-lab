@@ -4,6 +4,7 @@
 
 | Evidence | Included | Use |
 |---|---|---|
+| [Judeo-Urdu](urdu/judeo_urdu/README.md) | Three titles and one phrase in Hebrew script | Text lookup with source spellings and editorial aliases. No speech, model inference or replay. |
 | [Hindi lecture experiment](ritual/README.md) | 16 archived speech excerpts, four talks | GPU translation, Bengali-trained option scorer vs fixed gate, matched CUDA timing and veto checks. No venue counts or live-ceremony claims. |
 | [Hyderabad and Lucknow](urdu/README.md) | 8 speech clips, 2 talks | GPU speech-to-English, candidate checks and simulated queue replay; not a dialect comparison |
 | [FLEURS validation](audio/manifest.json) | 4 prompt IDs × 2 locale configurations | GPU speech-to-English-text, no replay or dialect classification |
