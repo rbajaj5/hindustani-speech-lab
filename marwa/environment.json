@@ -1,0 +1,30 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227, 0, 0",
+  "models": {
+    "Qwen3-4B-Instruct-2507": [
+      "Qwen/Qwen3-4B-Instruct-2507",
+      "cdbee75f17c01a7cc42f958dc650907174af0554"
+    ],
+    "nli-deberta-v3-base": [
+      "cross-encoder/nli-deberta-v3-base",
+      "6c749ce3425cd33b46d187e45b92bbf96ee12ec7"
+    ]
+  },
+  "torch": "2.12.0.dev20260408+cu128",
+  "cuda": "12.8",
+  "transformers": "5.3.0",
+  "peak_allocated_mib": [
+    7782.8,
+    762.1
+  ],
+  "weights": {
+    "model-00001-of-00003.safetensors": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+    "model-00002-of-00003.safetensors": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+    "model-00003-of-00003.safetensors": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d",
+    "model.safetensors": "d8148c6d49e0a7925134294c56326c71fe0ab1dc390e37355e00c7efbb488afa"
+  },
+  "code": {
+    "inference.py": "2d8e4af54f7bcd13780418e0ae9f46bd6537fc0a30422a2d45a1705d842eed56",
+    "prompts.py": "a5f989514f8d6624bb05ad1144db7e48253f55936df0648e38831b0c9ca5983c"
+  }
+}

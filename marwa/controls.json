@@ -1,0 +1,375 @@
+{
+  "replay": [
+    {
+      "case": "new turn",
+      "proof": {
+        "key": "B",
+        "delay_ms": 120
+      },
+      "same_words": "suppress",
+      "queue": "play"
+    },
+    {
+      "case": "retry",
+      "proof": {
+        "key": "A",
+        "delay_ms": 120
+      },
+      "same_words": "suppress",
+      "queue": "suppress"
+    },
+    {
+      "case": "missing",
+      "proof": null,
+      "same_words": "suppress",
+      "queue": "defer"
+    },
+    {
+      "case": "late",
+      "proof": {
+        "key": "B",
+        "delay_ms": 450
+      },
+      "same_words": "suppress",
+      "queue": "defer"
+    }
+  ],
+  "text": [
+    {
+      "track": "roman",
+      "topic": "focus",
+      "version": 0,
+      "source": "Kya Meera sirf Marwa gaati hai?",
+      "translation": "Does Meera just go to Marwa?",
+      "eos": true,
+      "translation_ms": 650.85,
+      "scores": [
+        0.016077132895588875,
+        0.1421288102865219,
+        0.0012484121834859252,
+        0.00028429747908376157
+      ],
+      "nli_ms": 410.76,
+      "options": [
+        "Does Meera sing only Marwa?",
+        "Is Meera the only one who sings Marwa?"
+      ],
+      "choice": null
+    },
+    {
+      "track": "roman",
+      "topic": "focus",
+      "version": 1,
+      "source": "Kya sirf Meera Marwa gaati hai?",
+      "translation": "Does Meera Marwa only go?",
+      "eos": true,
+      "translation_ms": 585.74,
+      "scores": [
+        0.09620994329452515,
+        0.0021544056944549084,
+        0.027961410582065582,
+        0.016065839678049088
+      ],
+      "nli_ms": 120.26,
+      "options": [
+        "Does Meera sing only Marwa?",
+        "Is Meera the only one who sings Marwa?"
+      ],
+      "choice": null
+    },
+    {
+      "track": "devanagari",
+      "topic": "focus",
+      "version": 0,
+      "source": "क्या मीरा सिर्फ़ मारवा गाती है?",
+      "translation": "Is Miraa singing only Marwa?",
+      "eos": true,
+      "translation_ms": 605.04,
+      "scores": [
+        0.9967531561851501,
+        0.9971429705619812,
+        0.9450891017913818,
+        0.9702717661857605
+      ],
+      "nli_ms": 312.14,
+      "options": [
+        "Does Meera sing only Marwa?",
+        "Is Meera the only one who sings Marwa?"
+      ],
+      "choice": null
+    },
+    {
+      "track": "devanagari",
+      "topic": "focus",
+      "version": 1,
+      "source": "क्या सिर्फ़ मीरा मारवा गाती है?",
+      "translation": "Is it only Meera who sings?",
+      "eos": true,
+      "translation_ms": 592.87,
+      "scores": [
+        0.0011785473907366395,
+        0.9911404252052307,
+        0.0003597356553655118,
+        0.996644914150238
+      ],
+      "nli_ms": 19.92,
+      "options": [
+        "Does Meera sing only Marwa?",
+        "Is Meera the only one who sings Marwa?"
+      ],
+      "choice": null
+    },
+    {
+      "track": "roman",
+      "topic": "echo",
+      "version": 0,
+      "source": "Meera Marwa gaati hai.",
+      "translation": "Meera is going.",
+      "eos": true,
+      "translation_ms": 403.13,
+      "scores": [
+        0.00032666567130945623,
+        0.0762600302696228,
+        0.000610204937402159,
+        0.12703336775302887
+      ],
+      "nli_ms": 20.57,
+      "options": [
+        "Meera sings Marwa.",
+        "What do you mean by ‘Meera sings Marwa’?"
+      ],
+      "choice": null
+    },
+    {
+      "track": "roman",
+      "topic": "echo",
+      "version": 1,
+      "source": "‘Meera Marwa gaati hai’ se aapka kya matlab hai?",
+      "translation": "What does \"Meera Marwa gaati hai\" mean?",
+      "eos": true,
+      "translation_ms": 876.4,
+      "scores": [
+        0.6369290351867676,
+        0.00010592983744572848,
+        0.9567953944206238,
+        0.027264948934316635
+      ],
+      "nli_ms": 21.46,
+      "options": [
+        "Meera sings Marwa.",
+        "What do you mean by ‘Meera sings Marwa’?"
+      ],
+      "choice": null
+    },
+    {
+      "track": "devanagari",
+      "topic": "echo",
+      "version": 0,
+      "source": "मीरा मारवा गाती है।",
+      "translation": "Meera is singing in Marwa.",
+      "eos": true,
+      "translation_ms": 582.5,
+      "scores": [
+        0.9944078922271729,
+        0.992993175983429,
+        0.2603534162044525,
+        0.9929726123809814
+      ],
+      "nli_ms": 20.56,
+      "options": [
+        "Meera sings Marwa.",
+        "What do you mean by ‘Meera sings Marwa’?"
+      ],
+      "choice": 0
+    },
+    {
+      "track": "devanagari",
+      "topic": "echo",
+      "version": 1,
+      "source": "‘मीरा मारवा गाती है’ से आपका क्या मतलब है?",
+      "translation": "What does the meaning of \"Meera marava gaati hai\" mean?",
+      "eos": true,
+      "translation_ms": 1037.31,
+      "scores": [
+        0.6045775413513184,
+        0.01220727525651455,
+        0.7439436912536621,
+        0.02492569014430046
+      ],
+      "nli_ms": 21.23,
+      "options": [
+        "Meera sings Marwa.",
+        "What do you mean by ‘Meera sings Marwa’?"
+      ],
+      "choice": null
+    },
+    {
+      "track": "roman_raag",
+      "topic": "focus",
+      "version": 0,
+      "source": "Kya Meera sirf Raag Marwa gaati hai?",
+      "translation": "Does Meera just play Raag Marwa?",
+      "eos": true,
+      "translation_ms": 671.8,
+      "scores": [
+        0.001640224945731461,
+        0.0008479609386995435,
+        0.0004874073201790452,
+        0.00013886080705560744
+      ],
+      "nli_ms": 20.57,
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "choice": null
+    },
+    {
+      "track": "roman_raag",
+      "topic": "focus",
+      "version": 1,
+      "source": "Kya sirf Meera Raag Marwa gaati hai?",
+      "translation": "Does the Meera Raga only play Marwa?",
+      "eos": true,
+      "translation_ms": 739.34,
+      "scores": [
+        0.0752733126282692,
+        0.10036629438400269,
+        0.027725042775273323,
+        0.2097645252943039
+      ],
+      "nli_ms": 21.2,
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "choice": null
+    },
+    {
+      "track": "devanagari_raag",
+      "topic": "focus",
+      "version": 0,
+      "source": "क्या मीरा सिर्फ़ राग मारवा गाती है?",
+      "translation": "Is Miraa singing only \"Rag Marwa\"?",
+      "eos": true,
+      "translation_ms": 740.49,
+      "scores": [
+        0.9919460415840149,
+        0.995341420173645,
+        0.23640631139278412,
+        0.964561939239502
+      ],
+      "nli_ms": 21.44,
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "choice": 0
+    },
+    {
+      "track": "devanagari_raag",
+      "topic": "focus",
+      "version": 1,
+      "source": "क्या सिर्फ़ मीरा राग मारवा गाती है?",
+      "translation": "Is Miraa alone singing the Rag Marwa?",
+      "eos": true,
+      "translation_ms": 696.46,
+      "scores": [
+        0.9927995204925537,
+        0.9899404644966125,
+        0.9972455501556396,
+        0.9955440163612366
+      ],
+      "nli_ms": 23.14,
+      "options": [
+        "Does Meera sing only Raag Marwa?",
+        "Is Meera the only one who sings Raag Marwa?"
+      ],
+      "choice": null
+    },
+    {
+      "track": "roman_raag",
+      "topic": "echo",
+      "version": 0,
+      "source": "Meera Raag Marwa gaati hai.",
+      "translation": "Meera is going to Marwa.",
+      "eos": true,
+      "translation_ms": 565.56,
+      "scores": [
+        0.00014081747212912887,
+        0.004670013673603535,
+        0.0006707912543788552,
+        0.02378358133137226
+      ],
+      "nli_ms": 19.98,
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "choice": null
+    },
+    {
+      "track": "roman_raag",
+      "topic": "echo",
+      "version": 1,
+      "source": "‘Meera Raag Marwa gaati hai’ se aapka kya matlab hai?",
+      "translation": "What does \"Meera Raag Marwa gaati hai\" mean?",
+      "eos": true,
+      "translation_ms": 972.89,
+      "scores": [
+        0.7345770001411438,
+        7.670983904972672e-05,
+        0.9695903658866882,
+        0.02963344380259514
+      ],
+      "nli_ms": 24.18,
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "choice": null
+    },
+    {
+      "track": "devanagari_raag",
+      "topic": "echo",
+      "version": 0,
+      "source": "मीरा राग मारवा गाती है।",
+      "translation": "Meera sings a song of sorrow.",
+      "eos": true,
+      "translation_ms": 572.5,
+      "scores": [
+        0.000675284187309444,
+        0.0008825561963021755,
+        0.003942261449992657,
+        0.0010598076041787863
+      ],
+      "nli_ms": 20.82,
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "choice": null
+    },
+    {
+      "track": "devanagari_raag",
+      "topic": "echo",
+      "version": 1,
+      "source": "‘मीरा राग मारवा गाती है’ से आपका क्या मतलब है?",
+      "translation": "What does the meaning of \"Meera rag mārava gātī hai\" mean?",
+      "eos": true,
+      "translation_ms": 1337.51,
+      "scores": [
+        0.007275725714862347,
+        0.0037298796232789755,
+        0.005267032887786627,
+        0.0103747034445405
+      ],
+      "nli_ms": 24.26,
+      "options": [
+        "Meera sings Raag Marwa.",
+        "What do you mean by ‘Meera sings Raag Marwa’?"
+      ],
+      "choice": null
+    }
+  ]
+}
