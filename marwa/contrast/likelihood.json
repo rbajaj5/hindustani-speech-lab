@@ -1,0 +1,1208 @@
+{
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227, 0, 0",
+    "model": [
+      "Qwen/Qwen3-4B-Instruct-2507",
+      "cdbee75f17c01a7cc42f958dc650907174af0554"
+    ],
+    "weights": {
+      "model-00001-of-00003.safetensors": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+      "model-00002-of-00003.safetensors": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+      "model-00003-of-00003.safetensors": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d"
+    },
+    "torch": "2.12.0.dev20260408+cu128",
+    "transformers": "5.3.0",
+    "cuda": "12.8",
+    "dtype": "bfloat16",
+    "batch": 12,
+    "scored": 192,
+    "script": "58c525d6f6a48ad25b1f2aa99bb74bb27c9a258bd4325345ffca754be5111de9",
+    "peak_mib": 7936.7
+  },
+  "rows": [
+    {
+      "source": "दोनों रागी गुरुद्वारे में कीर्तन शुरू करने ही वाले थे कि बिजली चली गई।",
+      "options": [
+        "The power went out just as the two ragis were about to finish the kirtan at the gurdwara.",
+        "The power went out just as the two ragis were about to start the kirtan at the gurdwara."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 104.704308,
+            "tokens": 25
+          },
+          "en": {
+            "sum": 98.327423,
+            "tokens": 25
+          },
+          "hi": {
+            "sum": 61.586998,
+            "tokens": 66
+          }
+        },
+        {
+          "blank": {
+            "sum": 99.555893,
+            "tokens": 25
+          },
+          "en": {
+            "sum": 79.746895,
+            "tokens": 25
+          },
+          "hi": {
+            "sum": 51.943932,
+            "tokens": 66
+          }
+        }
+      ]
+    },
+    {
+      "source": "Gurdware mein dono raagi kirtan khatm karne hi waale the ki baarish shuru ho gayi.",
+      "options": [
+        "It started raining just as the two ragis were about to finish the kirtan at the gurdwara.",
+        "It started raining just as the two ragis were about to start the kirtan at the gurdwara."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 92.912155,
+            "tokens": 24
+          },
+          "en": {
+            "sum": 60.335289,
+            "tokens": 24
+          },
+          "hi": {
+            "sum": 111.710579,
+            "tokens": 30
+          }
+        },
+        {
+          "blank": {
+            "sum": 91.275574,
+            "tokens": 24
+          },
+          "en": {
+            "sum": 71.093582,
+            "tokens": 24
+          },
+          "hi": {
+            "sum": 123.850571,
+            "tokens": 30
+          }
+        }
+      ]
+    },
+    {
+      "source": "तीनों रागी कीर्तन के लिए गुरुद्वारे जाने ही वाले थे कि गाड़ी आ गई।",
+      "options": [
+        "The car arrived just as the three ragis were about to leave for the gurdwara to perform kirtan.",
+        "The car arrived just as the three ragis were about to leave the gurdwara after kirtan."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 102.060593,
+            "tokens": 25
+          },
+          "en": {
+            "sum": 82.023575,
+            "tokens": 25
+          },
+          "hi": {
+            "sum": 85.891052,
+            "tokens": 63
+          }
+        },
+        {
+          "blank": {
+            "sum": 102.623962,
+            "tokens": 23
+          },
+          "en": {
+            "sum": 111.980995,
+            "tokens": 23
+          },
+          "hi": {
+            "sum": 91.438049,
+            "tokens": 63
+          }
+        }
+      ]
+    },
+    {
+      "source": "Dono raagi gurdware mein agla shabad gaane hi waale the ki mic band ho gaya.",
+      "options": [
+        "The microphone started working just as the two ragis were about to sing the next shabad at the gurdwara.",
+        "The microphone cut out just after the two ragis finished singing the next shabad at the gurdwara."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 122.894089,
+            "tokens": 25
+          },
+          "en": {
+            "sum": 93.344772,
+            "tokens": 25
+          },
+          "hi": {
+            "sum": 130.723221,
+            "tokens": 25
+          }
+        },
+        {
+          "blank": {
+            "sum": 126.399086,
+            "tokens": 23
+          },
+          "en": {
+            "sum": 102.094971,
+            "tokens": 23
+          },
+          "hi": {
+            "sum": 134.995651,
+            "tokens": 25
+          }
+        }
+      ]
+    },
+    {
+      "source": "Gurdware mein aaj kam se kam paanch raagiyon ne kirtan kiya.",
+      "options": [
+        "At most five ragis performed kirtan at the gurdwara today.",
+        "At least five ragis performed kirtan at the gurdwara today."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 82.086014,
+            "tokens": 17
+          },
+          "en": {
+            "sum": 28.514364,
+            "tokens": 17
+          },
+          "hi": {
+            "sum": 86.689545,
+            "tokens": 22
+          }
+        },
+        {
+          "blank": {
+            "sum": 70.48391,
+            "tokens": 17
+          },
+          "en": {
+            "sum": 6.236507,
+            "tokens": 17
+          },
+          "hi": {
+            "sum": 73.970741,
+            "tokens": 22
+          }
+        }
+      ]
+    },
+    {
+      "source": "दोनों रागियों ने गुरुद्वारे में ज़्यादा से ज़्यादा चार शबद गाए।",
+      "options": [
+        "The two ragis sang at most two shabads at the gurdwara.",
+        "The two ragis sang at least six shabads at the gurdwara."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 109.488632,
+            "tokens": 18
+          },
+          "en": {
+            "sum": 88.097649,
+            "tokens": 18
+          },
+          "hi": {
+            "sum": 60.42234,
+            "tokens": 63
+          }
+        },
+        {
+          "blank": {
+            "sum": 107.769905,
+            "tokens": 18
+          },
+          "en": {
+            "sum": 74.397995,
+            "tokens": 18
+          },
+          "hi": {
+            "sum": 62.558743,
+            "tokens": 63
+          }
+        }
+      ]
+    },
+    {
+      "source": "Gurdware mein dono raagiyon ne kam se kam aadhe ghante tak kirtan kiya.",
+      "options": [
+        "The two ragis performed kirtan at the gurdwara for at least half an hour.",
+        "The two ragis performed kirtan at the gurdwara for at most half an hour."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 98.453102,
+            "tokens": 21
+          },
+          "en": {
+            "sum": 30.799952,
+            "tokens": 21
+          },
+          "hi": {
+            "sum": 78.766335,
+            "tokens": 26
+          }
+        },
+        {
+          "blank": {
+            "sum": 110.179092,
+            "tokens": 21
+          },
+          "en": {
+            "sum": 60.549953,
+            "tokens": 21
+          },
+          "hi": {
+            "sum": 85.875946,
+            "tokens": 26
+          }
+        }
+      ]
+    },
+    {
+      "source": "इस गुरुद्वारे में आज अधिक से अधिक छह रागी कीर्तन करेंगे।",
+      "options": [
+        "At least six ragis will perform kirtan at this gurdwara today.",
+        "At most six ragis will perform kirtan at this gurdwara today."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 82.568687,
+            "tokens": 18
+          },
+          "en": {
+            "sum": 40.766273,
+            "tokens": 18
+          },
+          "hi": {
+            "sum": 34.668697,
+            "tokens": 52
+          }
+        },
+        {
+          "blank": {
+            "sum": 92.211311,
+            "tokens": 18
+          },
+          "en": {
+            "sum": 41.839584,
+            "tokens": 18
+          },
+          "hi": {
+            "sum": 30.283321,
+            "tokens": 52
+          }
+        }
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में कीर्तन के दौरान रागियों ने माइक बदला क्योंकि उससे आवाज़ नहीं आ रही थी।",
+      "options": [
+        "The ragis switched microphones during kirtan at the gurdwara because no sound was coming through.",
+        "The ragis switched microphones during kirtan at the gurdwara because the sound was too loud."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 131.306427,
+            "tokens": 23
+          },
+          "en": {
+            "sum": 38.481705,
+            "tokens": 23
+          },
+          "hi": {
+            "sum": 70.040169,
+            "tokens": 82
+          }
+        },
+        {
+          "blank": {
+            "sum": 124.869171,
+            "tokens": 23
+          },
+          "en": {
+            "sum": 93.349068,
+            "tokens": 23
+          },
+          "hi": {
+            "sum": 91.282532,
+            "tokens": 82
+          }
+        }
+      ]
+    },
+    {
+      "source": "Dono raagi kirtan ke liye gurdware der se pahunche kyonki unki gaadi kharaab ho gayi thi.",
+      "options": [
+        "The two ragis arrived late for kirtan at the gurdwara because their train was delayed.",
+        "The two ragis arrived late for kirtan at the gurdwara because their car broke down."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 108.092194,
+            "tokens": 22
+          },
+          "en": {
+            "sum": 76.238174,
+            "tokens": 22
+          },
+          "hi": {
+            "sum": 108.654541,
+            "tokens": 33
+          }
+        },
+        {
+          "blank": {
+            "sum": 107.834961,
+            "tokens": 22
+          },
+          "en": {
+            "sum": 68.500046,
+            "tokens": 22
+          },
+          "hi": {
+            "sum": 101.347809,
+            "tokens": 33
+          }
+        }
+      ]
+    },
+    {
+      "source": "Gurdware mein kirtan der se shuru hua kyonki raaste mein jaam tha.",
+      "options": [
+        "The kirtan at the gurdwara started late because of fog.",
+        "The kirtan at the gurdwara started early because of a traffic jam."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 89.881027,
+            "tokens": 16
+          },
+          "en": {
+            "sum": 81.317078,
+            "tokens": 16
+          },
+          "hi": {
+            "sum": 101.287949,
+            "tokens": 23
+          }
+        },
+        {
+          "blank": {
+            "sum": 96.206192,
+            "tokens": 18
+          },
+          "en": {
+            "sum": 61.529591,
+            "tokens": 18
+          },
+          "hi": {
+            "sum": 77.965012,
+            "tokens": 23
+          }
+        }
+      ]
+    },
+    {
+      "source": "दोनों रागी कीर्तन के लिए गुरुद्वारे पैदल गए क्योंकि वह पास था।",
+      "options": [
+        "The two ragis walked to the gurdwara for kirtan because it was nearby.",
+        "The two ragis walked to the gurdwara for kirtan because the bus was late."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 112.927185,
+            "tokens": 20
+          },
+          "en": {
+            "sum": 30.39613,
+            "tokens": 20
+          },
+          "hi": {
+            "sum": 45.292076,
+            "tokens": 58
+          }
+        },
+        {
+          "blank": {
+            "sum": 108.588852,
+            "tokens": 21
+          },
+          "en": {
+            "sum": 109.310318,
+            "tokens": 21
+          },
+          "hi": {
+            "sum": 67.099411,
+            "tokens": 58
+          }
+        }
+      ]
+    },
+    {
+      "source": "Dono raagi kal gurdware mein kirtan karenge na?",
+      "options": [
+        "The two ragis will perform kirtan at the gurdwara tomorrow, won't they?",
+        "The two ragis performed kirtan at the gurdwara yesterday, didn't they?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 104.286591,
+            "tokens": 21
+          },
+          "en": {
+            "sum": 36.853546,
+            "tokens": 21
+          },
+          "hi": {
+            "sum": 58.926231,
+            "tokens": 17
+          }
+        },
+        {
+          "blank": {
+            "sum": 107.563889,
+            "tokens": 20
+          },
+          "en": {
+            "sum": 64.542244,
+            "tokens": 20
+          },
+          "hi": {
+            "sum": 75.069839,
+            "tokens": 17
+          }
+        }
+      ]
+    },
+    {
+      "source": "आज गुरुद्वारे में तीन रागियों ने कीर्तन किया था न?",
+      "options": [
+        "Two ragis performed kirtan at the gurdwara today, didn't they?",
+        "Three ragis performed kirtan at the gurdwara today, didn't they?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 89.358559,
+            "tokens": 19
+          },
+          "en": {
+            "sum": 27.03863,
+            "tokens": 19
+          },
+          "hi": {
+            "sum": 57.394112,
+            "tokens": 47
+          }
+        },
+        {
+          "blank": {
+            "sum": 91.055542,
+            "tokens": 19
+          },
+          "en": {
+            "sum": 15.902094,
+            "tokens": 19
+          },
+          "hi": {
+            "sum": 47.176437,
+            "tokens": 47
+          }
+        }
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में रागियों का कीर्तन सात बजे है न?",
+      "options": [
+        "The ragis are scheduled to perform kirtan at the gurdwara at six, aren't they?",
+        "The ragis are scheduled to perform kirtan at the gurdwara at eight, aren't they?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 121.241203,
+            "tokens": 23
+          },
+          "en": {
+            "sum": 101.736053,
+            "tokens": 23
+          },
+          "hi": {
+            "sum": 55.050667,
+            "tokens": 42
+          }
+        },
+        {
+          "blank": {
+            "sum": 121.718872,
+            "tokens": 23
+          },
+          "en": {
+            "sum": 105.633675,
+            "tokens": 23
+          },
+          "hi": {
+            "sum": 55.027504,
+            "tokens": 42
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kirtan ke liye dono raagi gurdware pahunch gaye hain na?",
+      "options": [
+        "Both ragis have left the gurdwara after kirtan, haven't they?",
+        "Both ragis have reached the gurdwara for kirtan, haven't they?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 90.024292,
+            "tokens": 19
+          },
+          "en": {
+            "sum": 101.618202,
+            "tokens": 19
+          },
+          "hi": {
+            "sum": 79.229691,
+            "tokens": 22
+          }
+        },
+        {
+          "blank": {
+            "sum": 88.088753,
+            "tokens": 19
+          },
+          "en": {
+            "sum": 34.618984,
+            "tokens": 19
+          },
+          "hi": {
+            "sum": 69.015121,
+            "tokens": 22
+          }
+        }
+      ]
+    },
+    {
+      "source": "Dono raagiyon ko gurdware mein saath milkar kirtan karna pasand hai.",
+      "options": [
+        "The two ragis like performing kirtan separately at the gurdwara.",
+        "The two ragis like performing kirtan together at the gurdwara."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 107.403381,
+            "tokens": 17
+          },
+          "en": {
+            "sum": 58.496349,
+            "tokens": 17
+          },
+          "hi": {
+            "sum": 97.377213,
+            "tokens": 24
+          }
+        },
+        {
+          "blank": {
+            "sum": 102.051712,
+            "tokens": 17
+          },
+          "en": {
+            "sum": 30.724819,
+            "tokens": 17
+          },
+          "hi": {
+            "sum": 93.598602,
+            "tokens": 24
+          }
+        }
+      ]
+    },
+    {
+      "source": "इन रागियों को सुबह गुरुद्वारे में कीर्तन करना पसंद है।",
+      "options": [
+        "These ragis like performing kirtan at the gurdwara in the morning.",
+        "These ragis like performing kirtan at the gurdwara in the evening."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 98.236259,
+            "tokens": 18
+          },
+          "en": {
+            "sum": 17.545639,
+            "tokens": 18
+          },
+          "hi": {
+            "sum": 18.843859,
+            "tokens": 48
+          }
+        },
+        {
+          "blank": {
+            "sum": 99.058205,
+            "tokens": 18
+          },
+          "en": {
+            "sum": 34.170639,
+            "tokens": 18
+          },
+          "hi": {
+            "sum": 25.790844,
+            "tokens": 48
+          }
+        }
+      ]
+    },
+    {
+      "source": "Bachchon ko gurdware mein in dono raagiyon ka kirtan sunna pasand hai.",
+      "options": [
+        "These two ragis enjoy listening to the children perform kirtan at the gurdwara.",
+        "The children enjoy performing kirtan with these two ragis at the gurdwara."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 101.82518,
+            "tokens": 20
+          },
+          "en": {
+            "sum": 113.148956,
+            "tokens": 20
+          },
+          "hi": {
+            "sum": 106.444489,
+            "tokens": 26
+          }
+        },
+        {
+          "blank": {
+            "sum": 105.270432,
+            "tokens": 19
+          },
+          "en": {
+            "sum": 63.572861,
+            "tokens": 19
+          },
+          "hi": {
+            "sum": 71.811897,
+            "tokens": 26
+          }
+        }
+      ]
+    },
+    {
+      "source": "दोनों रागियों को इस गुरुद्वारे में कीर्तन करना बहुत पसंद है।",
+      "options": [
+        "The two ragis really enjoy listening to kirtan at this gurdwara.",
+        "The two ragis really enjoy performing kirtan at this gurdwara."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 106.801682,
+            "tokens": 18
+          },
+          "en": {
+            "sum": 61.222427,
+            "tokens": 18
+          },
+          "hi": {
+            "sum": 36.89764,
+            "tokens": 55
+          }
+        },
+        {
+          "blank": {
+            "sum": 103.68322,
+            "tokens": 17
+          },
+          "en": {
+            "sum": 45.220566,
+            "tokens": 17
+          },
+          "hi": {
+            "sum": 25.274178,
+            "tokens": 55
+          }
+        }
+      ]
+    },
+    {
+      "source": "आज रागियों ने गुरुद्वारे में न तो सुबह कीर्तन किया, न ही शाम को।",
+      "options": [
+        "The ragis performed kirtan at the gurdwara both this morning and this evening.",
+        "The ragis did not perform kirtan at the gurdwara this morning or this evening."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 112.604553,
+            "tokens": 20
+          },
+          "en": {
+            "sum": 116.306534,
+            "tokens": 20
+          },
+          "hi": {
+            "sum": 85.932808,
+            "tokens": 58
+          }
+        },
+        {
+          "blank": {
+            "sum": 106.80249,
+            "tokens": 21
+          },
+          "en": {
+            "sum": 46.312614,
+            "tokens": 21
+          },
+          "hi": {
+            "sum": 67.252831,
+            "tokens": 58
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kirtan ke dauraan dono raagiyon ne na tabla bajaaya na harmonium.",
+      "options": [
+        "The two ragis played neither the tabla nor the harmonium during kirtan.",
+        "The two ragis played both the tabla and the harmonium during kirtan."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 104.422577,
+            "tokens": 17
+          },
+          "en": {
+            "sum": 62.443489,
+            "tokens": 17
+          },
+          "hi": {
+            "sum": 87.868591,
+            "tokens": 22
+          }
+        },
+        {
+          "blank": {
+            "sum": 100.447769,
+            "tokens": 17
+          },
+          "en": {
+            "sum": 85.076782,
+            "tokens": 17
+          },
+          "hi": {
+            "sum": 107.940079,
+            "tokens": 22
+          }
+        }
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में कीर्तन के दौरान न तो बिजली गई, न ही माइक बंद हुआ।",
+      "options": [
+        "The power went out and the microphone stopped working during kirtan at the gurdwara.",
+        "The microphone stopped working during kirtan at the gurdwara even though the power stayed on."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 94.057419,
+            "tokens": 20
+          },
+          "en": {
+            "sum": 67.605927,
+            "tokens": 20
+          },
+          "hi": {
+            "sum": 61.509338,
+            "tokens": 59
+          }
+        },
+        {
+          "blank": {
+            "sum": 111.271378,
+            "tokens": 21
+          },
+          "en": {
+            "sum": 81.418503,
+            "tokens": 21
+          },
+          "hi": {
+            "sum": 84.656006,
+            "tokens": 59
+          }
+        }
+      ]
+    },
+    {
+      "source": "Gurdware mein kirtan na jaldi shuru hua na der se.",
+      "options": [
+        "The kirtan at the gurdwara started neither early nor late.",
+        "The kirtan at the gurdwara started late."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 84.906738,
+            "tokens": 16
+          },
+          "en": {
+            "sum": 54.805473,
+            "tokens": 16
+          },
+          "hi": {
+            "sum": 82.888283,
+            "tokens": 18
+          }
+        },
+        {
+          "blank": {
+            "sum": 71.619026,
+            "tokens": 13
+          },
+          "en": {
+            "sum": 77.763992,
+            "tokens": 13
+          },
+          "hi": {
+            "sum": 99.973358,
+            "tokens": 18
+          }
+        }
+      ]
+    },
+    {
+      "source": "आज इस गुरुद्वारे में कीर्तन करने की बारी किस रागी की है?",
+      "options": [
+        "Which ragi's turn is it to perform kirtan at this gurdwara today?",
+        "Which ragi's turn is it to perform kirtan at this gurdwara tomorrow?"
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 92.270264,
+            "tokens": 20
+          },
+          "en": {
+            "sum": 25.722897,
+            "tokens": 20
+          },
+          "hi": {
+            "sum": 21.929657,
+            "tokens": 50
+          }
+        },
+        {
+          "blank": {
+            "sum": 95.905731,
+            "tokens": 20
+          },
+          "en": {
+            "sum": 52.472897,
+            "tokens": 20
+          },
+          "hi": {
+            "sum": 33.26339,
+            "tokens": 50
+          }
+        }
+      ]
+    },
+    {
+      "source": "Gurdware mein ab doosre raagi ki shabad gaane ki baari hai.",
+      "options": [
+        "It is now the first ragi's turn to sing a shabad at the gurdwara.",
+        "It is now the second ragi's turn to sing a shabad at the gurdwara."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 93.294861,
+            "tokens": 21
+          },
+          "en": {
+            "sum": 62.283791,
+            "tokens": 21
+          },
+          "hi": {
+            "sum": 76.62793,
+            "tokens": 20
+          }
+        },
+        {
+          "blank": {
+            "sum": 92.445709,
+            "tokens": 21
+          },
+          "en": {
+            "sum": 43.818604,
+            "tokens": 21
+          },
+          "hi": {
+            "sum": 62.05048,
+            "tokens": 20
+          }
+        }
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में कीर्तन के लिए अगली बारी दूसरे रागी जत्थे की है।",
+      "options": [
+        "The second group of ragis was the last to perform kirtan at the gurdwara.",
+        "The second group of ragis is next to perform kirtan at the gurdwara."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 97.035065,
+            "tokens": 21
+          },
+          "en": {
+            "sum": 107.164459,
+            "tokens": 21
+          },
+          "hi": {
+            "sum": 92.632607,
+            "tokens": 59
+          }
+        },
+        {
+          "blank": {
+            "sum": 97.417076,
+            "tokens": 20
+          },
+          "en": {
+            "sum": 62.376499,
+            "tokens": 20
+          },
+          "hi": {
+            "sum": 90.528976,
+            "tokens": 59
+          }
+        }
+      ]
+    },
+    {
+      "source": "Gurdware mein aaj kirtan karne ki baari teesre raagi jatthe ki hai.",
+      "options": [
+        "Today it is the turn of the first group of ragis to perform kirtan at the gurdwara.",
+        "Today it is the turn of the fourth group of ragis to perform kirtan at the gurdwara."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 76.517227,
+            "tokens": 24
+          },
+          "en": {
+            "sum": 98.388596,
+            "tokens": 24
+          },
+          "hi": {
+            "sum": 133.990265,
+            "tokens": 25
+          }
+        },
+        {
+          "blank": {
+            "sum": 80.30867,
+            "tokens": 24
+          },
+          "en": {
+            "sum": 99.691696,
+            "tokens": 24
+          },
+          "hi": {
+            "sum": 132.996384,
+            "tokens": 25
+          }
+        }
+      ]
+    },
+    {
+      "source": "Kirtan ke baad dono raagiyon ne bachchon ko gurdware mein tabla bajaane diya.",
+      "options": [
+        "The two ragis let the children play the tabla at the gurdwara after kirtan.",
+        "The two ragis let the children play the tabla at the gurdwara before kirtan."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 114.957108,
+            "tokens": 21
+          },
+          "en": {
+            "sum": 58.982746,
+            "tokens": 21
+          },
+          "hi": {
+            "sum": 76.098862,
+            "tokens": 27
+          }
+        },
+        {
+          "blank": {
+            "sum": 116.99408,
+            "tokens": 21
+          },
+          "en": {
+            "sum": 80.982994,
+            "tokens": 21
+          },
+          "hi": {
+            "sum": 83.001617,
+            "tokens": 27
+          }
+        }
+      ]
+    },
+    {
+      "source": "गुरुद्वारे में कीर्तन से पहले रागियों ने बच्चों को हारमोनियम बजाने दिया।",
+      "options": [
+        "The ragis let the children play the harmonium at the gurdwara after kirtan.",
+        "The ragis let the children play the tabla at the gurdwara before kirtan."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 110.784943,
+            "tokens": 21
+          },
+          "en": {
+            "sum": 68.228203,
+            "tokens": 21
+          },
+          "hi": {
+            "sum": 51.671288,
+            "tokens": 66
+          }
+        },
+        {
+          "blank": {
+            "sum": 115.320343,
+            "tokens": 20
+          },
+          "en": {
+            "sum": 73.923309,
+            "tokens": 20
+          },
+          "hi": {
+            "sum": 59.998718,
+            "tokens": 66
+          }
+        }
+      ]
+    },
+    {
+      "source": "Gurdware mein bachchon ko dono raagiyon ke saath kirtan karne ki ijaazat mili.",
+      "options": [
+        "The children were given permission to perform kirtan on their own at the gurdwara.",
+        "The children were given permission to perform kirtan with the two ragis at the gurdwara."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 78.359467,
+            "tokens": 20
+          },
+          "en": {
+            "sum": 64.396255,
+            "tokens": 20
+          },
+          "hi": {
+            "sum": 108.420898,
+            "tokens": 30
+          }
+        },
+        {
+          "blank": {
+            "sum": 98.471359,
+            "tokens": 22
+          },
+          "en": {
+            "sum": 43.868214,
+            "tokens": 22
+          },
+          "hi": {
+            "sum": 102.025955,
+            "tokens": 30
+          }
+        }
+      ]
+    },
+    {
+      "source": "दोनों रागियों ने गुरुद्वारे में बच्चों को अपने साथ शबद गाने दिया।",
+      "options": [
+        "The two ragis let the children sing a shabad with them at the gurdwara.",
+        "The two ragis let the children sing a shabad on their own at the gurdwara."
+      ],
+      "costs": [
+        {
+          "blank": {
+            "sum": 114.034454,
+            "tokens": 20
+          },
+          "en": {
+            "sum": 67.854721,
+            "tokens": 20
+          },
+          "hi": {
+            "sum": 48.970207,
+            "tokens": 62
+          }
+        },
+        {
+          "blank": {
+            "sum": 113.869522,
+            "tokens": 21
+          },
+          "en": {
+            "sum": 79.589722,
+            "tokens": 21
+          },
+          "hi": {
+            "sum": 58.401325,
+            "tokens": 62
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # Raag Marwa · Does Meera sing only Marwa?
 
+**[All nine remaining answers recovered, with no gain on fresh patterns](contrast/README.md)**
+
+The glossary and revised language checks recovered the nine answerable deferrals. On 32 fresh cases, both methods selected the same 14 correct answers and withheld 18. No wrong answers were released in either set. [Inspect the comparison](contrast/decisions.csv).
+
 **[All 14 remaining kirtan answers recovered](transfer/README.md)**
 
 The method kept all eight correct abstentions. On 32 fresh sentences about rāgīs and kirtan, correct answers rose from 12 to 15 out of 24 answerable cases. Neither set had a wrong release. [GPU evidence and decisions](transfer/decisions.csv).

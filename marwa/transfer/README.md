@@ -1,5 +1,7 @@
 # Can we recover the 14 deferred kirtan answers?
 
+[Next experiment](../contrast/README.md) · The nine remaining answers were recovered. On a separate set of eight new sentence patterns, both methods answered 14 of 24 answerable cases correctly.
+
 **Yes, on the examples used to develop the rules.** The earlier method chose 10 of the 24 valid answers. The revised method recovered all 14 remaining answers and continued to abstain on all eight cases with no suitable English choice. **On 32 fresh sentences**, correct choices rose from 12 to 15. Nine answerable cases remain unresolved.
 
 [All 180 decisions](decisions.csv) · [Frozen plan](PLAN.md) · [Fresh Hindi sentences](unseen.json) · [Rules](policy.py) · [Previous results](../kirtan/README.md)
